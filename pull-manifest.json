@@ -1,0 +1,31 @@
+{
+  "name": "Signature Anything Maker 2.0",
+  "role": "system builder for Muse and the system to make modern top-level websites",
+  "not": [
+    "ELF",
+    "Singularity"
+  ],
+  "pull_on_demand": {
+    "router": "skills-store/skill-router.py",
+    "skills_store": "skills-store/",
+    "kit": "kit/",
+    "blueprint_maker": "blueprint-maker/",
+    "templates": "templates.js",
+    "design_system": [
+      "design-tokens.css",
+      "design-system.css",
+      "components.css",
+      "animations.css",
+      "responsive.css",
+      "accessibility.css"
+    ],
+    "rule": "router picks top skills per task; pull only needed templates/design pieces; never dump all tools into the product"
+  },
+  "first_product": {
+    "name": "ELF 2.0",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/",
+    "built_from": "old ELF classic + pieces pulled from Anything Maker 2.0"
+  },
+  "by": "Anonymous of Peace",
+  "free": true
+}

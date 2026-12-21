@@ -2,6 +2,8 @@
 
 By Anonymous of Peace. Free forever.
 
+System builder: how Muse and the system make modern top-level websites. Pull skills/templates/design pieces on demand via the Skill Router; never dump all tools into a product. First product built with it: ELF 2.0 (legal only).
+
 The 2.0 anything maker: website, app, database, generator, calculator, AI model, document and blueprint templates with all website-build skills.
 
 Live:
