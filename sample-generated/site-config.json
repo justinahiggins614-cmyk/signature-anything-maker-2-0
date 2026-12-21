@@ -1,0 +1,39 @@
+{
+  "name": "Singularity 2.0",
+  "slug": "singularity-2-0",
+  "type": "ai",
+  "personality": "jah-n-boundless",
+  "accent": "#2b8cff",
+  "accent2": "#38e1ff",
+  "accent3": "#f6b73c",
+  "description": "A conversational AI front door that answers first, then builds on yes. Free forever.",
+  "theme": "dark",
+  "features": [
+    "search",
+    "stats",
+    "charts",
+    "cards",
+    "breadcrumbs",
+    "help",
+    "settings",
+    "animations",
+    "print",
+    "keyboard"
+  ],
+  "identity": "JAH-N Boundless Ecosystem",
+  "stackDecision": {
+    "kit": "JAH-N Web Development Kit",
+    "type": "ai",
+    "stack": [
+      "Static chat shell (labelled local demo brain)",
+      "Cloudflare Worker + encrypted server-side key ONLY when a cloud brain is connected"
+    ],
+    "why": "The shell works free and offline today; a real model needs a backend so the key never ships in public source — browser-only is never pretended to be a cloud AI.",
+    "notYet": "No key in the page, no fake cloud claim, no auth until accounts exist.",
+    "rule": "Smallest appropriate set; do not install everything. Learn principles, never copy; licensing checked before adopting any library."
+  },
+  "author": "Anonymous of Peace",
+  "free": true,
+  "generator": "Website Maker 2.0",
+  "version": "2.0"
+}

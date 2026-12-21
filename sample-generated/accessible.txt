@@ -1,0 +1,47 @@
+SINGULARITY 2.0 — PLAIN-TEXT VERSION
+=====================================
+
+Type: AI Chat
+Description: A conversational AI front door that answers first, then builds on yes. Free forever.
+
+WHAT THIS SITE DOES
+Conversational chat shell. Local demo replies, honestly labelled.
+
+FEATURES SWITCHED ON
+- Site search
+- Live stat cards
+- Data chart (sample, labelled)
+- Feature cards
+- Breadcrumbs
+- Help dialog
+- Settings dialog
+- Motion / animation
+- Print stylesheet
+- Keyboard shortcuts
+
+HOW TO USE
+Open index.html in any browser. Use the workspace section, search,
+help and settings. Dark/light is remembered on your device.
+Keyboard: / searches, ? opens help, Esc closes dialogs, Tab moves.
+
+FILES
+index.html, design-tokens.css, design-system.css, components.css,
+animations.css, responsive.css, accessibility.css, theme.js,
+navigation.js, app.js, favicon.svg, site-config.json, README.txt,
+accessible.txt (this file).
+
+IDENTITY
+JAH-N Boundless Ecosystem identity by default: navy/blue/gold,
+infinity logo and favicon, orbit-globe hero, bento cards, and a
+stats strip labelled verified snapshot (not live) when stats are on.
+Personality: jah-n-boundless.
+
+STACK DECISION — JAH-N WEB DEVELOPMENT KIT
+Chosen (smallest set): Static chat shell (labelled local demo brain); Cloudflare Worker + encrypted server-side key ONLY when a cloud brain is connected
+Why: The shell works free and offline today; a real model needs a backend so the key never ships in public source — browser-only is never pretended to be a cloud AI.
+Not yet: No key in the page, no fake cloud claim, no auth until accounts exist.
+Smallest appropriate set; do not install everything. Learn principles, never copy; licensing checked before adopting any library.
+
+PRIVACY AND PRICE
+No backend, no external calls, no account. Free forever.
+By Anonymous of Peace. Built with Website Maker 2.0.

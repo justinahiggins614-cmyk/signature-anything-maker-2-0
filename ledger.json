@@ -1,0 +1,203 @@
+{
+  "title": "Website Maker 2.0 \u2014 package ledger",
+  "author": "Anonymous of Peace",
+  "free": true,
+  "date": "2026-12-20",
+  "state": "package-only; coordinator integrates into technological-singularity/website-maker-2-0/; no repo pushed by this build",
+  "counts": {
+    "siteTypes": 9,
+    "templates": 18,
+    "personalities": 7,
+    "features": 10,
+    "acceptanceChecks": 13,
+    "generatedFilesPerSite": 14,
+    "recordsPublic": 8,
+    "recordsSignature": 33,
+    "recordsTotal": 41,
+    "packageFilesExcludingLedgerTotals": 39,
+    "defaultPersonality": "jah-n-boundless",
+    "packageBytesExcludingLedgerTotals": 320906,
+    "snapshot": {
+      "date": "2026-12-20",
+      "label": "Verified snapshot (not live)",
+      "databasesMain": 88336,
+      "databasesLiveShell": 88154,
+      "websitesMain": 92247,
+      "recordsMain": 15215211
+    }
+  },
+  "tests": {
+    "command": "node tests/test-maker.js",
+    "passed": 882,
+    "failed": 0,
+    "linksChecked": 319,
+    "buttonsChecked": 113,
+    "sampleSite": "sample-generated/ 14 files, 43890 bytes, acceptance 13/13, zip 45338 bytes, unzip -t clean"
+  },
+  "qualityTargets": {
+    "label": "TARGETS, not measured claims",
+    "lighthousePerformance": "95+",
+    "lighthouseAccessibility": "100",
+    "lcp": "under 2.5s mid-range phone"
+  },
+  "files": [
+    {
+      "file": "README.txt",
+      "bytes": 2974
+    },
+    {
+      "file": "accessibility.css",
+      "bytes": 897
+    },
+    {
+      "file": "accessible.txt",
+      "bytes": 3040
+    },
+    {
+      "file": "ai-model-card.txt",
+      "bytes": 1608
+    },
+    {
+      "file": "animations.css",
+      "bytes": 1184
+    },
+    {
+      "file": "calculator.py",
+      "bytes": 3415
+    },
+    {
+      "file": "components.css",
+      "bytes": 12591
+    },
+    {
+      "file": "design-preview.html",
+      "bytes": 15546
+    },
+    {
+      "file": "design-system.css",
+      "bytes": 2528
+    },
+    {
+      "file": "design-tokens.css",
+      "bytes": 2167
+    },
+    {
+      "file": "favicon.svg",
+      "bytes": 518
+    },
+    {
+      "file": "generator.py",
+      "bytes": 2658
+    },
+    {
+      "file": "index.html",
+      "bytes": 18379
+    },
+    {
+      "file": "maker-ui.js",
+      "bytes": 17150
+    },
+    {
+      "file": "maker.js",
+      "bytes": 58029
+    },
+    {
+      "file": "navigation.js",
+      "bytes": 7907
+    },
+    {
+      "file": "patent-draft.txt",
+      "bytes": 2955
+    },
+    {
+      "file": "records.json",
+      "bytes": 11621
+    },
+    {
+      "file": "responsive.css",
+      "bytes": 1651
+    },
+    {
+      "file": "sample-generated/README.txt",
+      "bytes": 1761
+    },
+    {
+      "file": "sample-generated/accessibility.css",
+      "bytes": 600
+    },
+    {
+      "file": "sample-generated/accessible.txt",
+      "bytes": 1862
+    },
+    {
+      "file": "sample-generated/animations.css",
+      "bytes": 684
+    },
+    {
+      "file": "sample-generated/app.js",
+      "bytes": 1523
+    },
+    {
+      "file": "sample-generated/components.css",
+      "bytes": 8128
+    },
+    {
+      "file": "sample-generated/design-system.css",
+      "bytes": 2195
+    },
+    {
+      "file": "sample-generated/design-tokens.css",
+      "bytes": 1154
+    },
+    {
+      "file": "sample-generated/favicon.svg",
+      "bytes": 518
+    },
+    {
+      "file": "sample-generated/index.html",
+      "bytes": 14270
+    },
+    {
+      "file": "sample-generated/navigation.js",
+      "bytes": 6256
+    },
+    {
+      "file": "sample-generated/responsive.css",
+      "bytes": 1135
+    },
+    {
+      "file": "sample-generated/singularity-2-0-website.zip",
+      "bytes": 45338
+    },
+    {
+      "file": "sample-generated/site-config.json",
+      "bytes": 1286
+    },
+    {
+      "file": "sample-generated/theme.js",
+      "bytes": 2518
+    },
+    {
+      "file": "sample-plan.json",
+      "bytes": 864
+    },
+    {
+      "file": "site-config.json",
+      "bytes": 1736
+    },
+    {
+      "file": "templates.js",
+      "bytes": 34573
+    },
+    {
+      "file": "tests/test-maker.js",
+      "bytes": 24567
+    },
+    {
+      "file": "theme.js",
+      "bytes": 3120
+    }
+  ],
+  "totalBytesExcludingLedgerTotals": 254318,
+  "phase": "Phase 2 identity upgrade 2026-12-20: JAH-N Boundless default, orbit hero, bento, command palette, snapshot stats, stack decisions"
+}

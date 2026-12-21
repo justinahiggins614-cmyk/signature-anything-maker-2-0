@@ -1,0 +1,56 @@
+{
+  "accent": "#2b8cff",
+  "accent2": "#38e1ff",
+  "accent3": "#f6b73c",
+  "author": "Anonymous of Peace",
+  "description": "Build a complete standalone 2.0 website in your browser: design system, working workspace, accessible plain text, config and README. Free forever.",
+  "features": [
+    "search",
+    "stats",
+    "charts",
+    "cards",
+    "breadcrumbs",
+    "help",
+    "settings",
+    "animations",
+    "print",
+    "keyboard"
+  ],
+  "free": true,
+  "generator": "Website Maker 2.0",
+  "identity": "JAH-N Boundless Ecosystem",
+  "name": "Website Maker 2.0",
+  "personality": "jah-n-boundless",
+  "qualityTargets": {
+    "externalAssets": 0,
+    "lcp": "under 2.5s target on mid-range phone",
+    "lighthouseAccessibility": "100 target",
+    "lighthousePerformance": "95+ target",
+    "note": "TARGETS, not measured claims. Measure on device before quoting scores."
+  },
+  "slug": "website-maker-2-0",
+  "snapshot": {
+    "acceptanceChecks": 13,
+    "databasesLiveShell": 88154,
+    "databasesMain": 88336,
+    "date": "2026-12-20",
+    "label": "Verified snapshot 2026-12-20 (not live)",
+    "recordsMain": 15215211,
+    "templates": 18,
+    "websitesMain": 92247
+  },
+  "stackDecision": {
+    "kit": "JAH-N Web Development Kit",
+    "notYet": "No upload service (UploadThing/Uppy) until files must actually move.",
+    "rule": "Smallest appropriate set; do not install everything. Learn principles, never copy; licensing checked before adopting any library.",
+    "stack": [
+      "Static HTML/CSS/JS",
+      "Local text processing only"
+    ],
+    "type": "tool",
+    "why": "Text never leaves the device \u2014 privacy by architecture, smallest possible set."
+  },
+  "theme": "dark",
+  "type": "tool",
+  "version": "2.0"
+}

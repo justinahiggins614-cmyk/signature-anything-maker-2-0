@@ -1,0 +1,37 @@
+WEBSITE MAKER 2.0 — AI SPEC / MODEL CARD
+========================================
+
+WHAT THE AI IS
+The maker itself is deterministic software, not a language model:
+config in, complete website files out, same config = same site.
+AI-type sites it generates contain a LOCAL DEMO BRAIN: rule-based
+replies in app.js (greeting, free/cost, help, what-does-this-do,
+honest fallback). It is labelled "Local demo brain — honest label,
+no cloud claim" inside the generated page itself.
+
+WHAT IT IS NOT
+- Not a cloud model. No backend, no API key, no external calls.
+- Not sentient, not self-aware. Any such wording anywhere in the
+  network is a design claim, never established fact.
+- It does not learn from visitors and stores nothing server-side;
+  theme/settings preferences stay in the visitor's own browser.
+
+HOW TO UPGRADE HONESTLY
+Connect a real cloud brain behind your own backend (for example a
+Cloudflare Worker holding one encrypted provider key that serves all
+users; users never enter or see a key), then swap the reply()
+function in the generated app.js for a fetch to that backend and
+update the in-page label to match reality.
+
+INPUTS / OUTPUTS
+Maker inputs: name, type (9), personality/colours, description,
+theme, 10 feature toggles, or an imported config JSON.
+Outputs: 14 standalone files + ZIP, live preview, 13-point
+acceptance report with evidence.
+
+LIMITS
+Generated sample data is labelled sample and must be replaced with
+real records. Quality scores are targets until measured on device.
+The demo brain answers only its scripted topics and says so.
+
+By Anonymous of Peace. Free forever.

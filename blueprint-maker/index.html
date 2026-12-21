@@ -1,0 +1,85 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Official blueprint editor — Signature Drawscape Blueprint Maker</title><meta name="description" content="Original Signature blueprint maker: draw rooms, walls, paths and landscape, dimensions, area, export PNG SVG JSON. Free.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 50'><path d='M25 25c0-12 20-12 25 0 5-12 25-12 25 0S55 37 50 25c-5 12-25 12-25 0' fill='none' stroke='%23ffc94d' stroke-width='6'/></svg>">
+<style>:root{--bg:#050b1e;--panel:#0b1738;--panel2:#101f4a;--blue:#2ea8ff;--gold:#ffc94d;--text:#eef4ff;--muted:#a9bde0;--line:#24407c}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Roboto,sans-serif;background:radial-gradient(1000px 600px at 80% -10%,#123a7a,var(--bg));color:var(--text)}
+header,main,footer{max-width:1180px;margin:auto;padding:16px}h1{margin:.2em 0}.gold{color:var(--gold)}.muted{color:var(--muted)}
+.card{background:linear-gradient(160deg,rgba(46,168,255,.14),rgba(11,23,56,.92));border:1px solid var(--line);border-radius:18px;padding:16px;margin:12px 0;backdrop-filter:blur(8px)}
+button,select,input{background:#0d1d45;color:var(--text);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:3px;min-height:44px}
+button:hover,button:focus{border-color:var(--gold);outline:2px solid rgba(255,201,77,.35)}button.on{background:linear-gradient(90deg,#1266c9,#0d3f8f);border-color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}canvas{width:100%;height:auto;background:#071331;border:1px solid var(--line);border-radius:16px;touch-action:none}
+a{color:var(--blue)}table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid var(--line);padding:8px;text-align:left}
+@media(max-width:640px){header,main,footer{padding:10px}button{padding:9px}}
+</style></head><body><header><div class="muted">JAH-N · Boundless Ecosystem · by Anonymous of Peace · Free forever</div>
+<h1>Signature <span class="gold">Drawscape</span> Blueprint Maker</h1><p class="muted">Official blueprint editor. Original Signature tool — layout inspiration only, no brand assets. Estimates labeled; not a licensed architect/engineer stamp.</p></header>
+<main>
+<section class="card" aria-label="Blueprint editor">
+<div role="toolbar" aria-label="Tools">
+<button data-tool="select">Select / move</button><button data-tool="room" class="on">Room</button><button data-tool="wall">Wall</button>
+<button data-tool="path">Path</button><button data-tool="tree">Tree</button><button data-tool="water">Water</button><button data-tool="door">Door</button>
+<label><input type="checkbox" id="snap" checked> Grid snap (2 ft)</label>
+<label><input type="checkbox" id="layer-structure" checked> Structure layer</label>
+<label><input type="checkbox" id="layer-landscape" checked> Landscape layer</label></div>
+<div><select id="template" aria-label="Template"><option value="">Template…</option><option value="house">House</option><option value="garden">Garden</option><option value="site">Site</option><option value="lab">Lab</option></select>
+<button id="gen">Generate layout</button><button id="undo">Undo (Ctrl+Z)</button><button id="redo">Redo</button>
+<button id="rename">Rename selected</button><button id="del">Delete selected</button></div>
+<canvas id="cv" width="960" height="600" aria-label="Blueprint canvas. Draw with mouse or touch. Arrow keys move selected element."></canvas>
+<p id="stats" aria-live="polite"></p><p id="msg" class="muted" aria-live="polite">Scale 10 px = 1 ft. Keyboard: arrows move selected, Delete removes, Ctrl+Z/Y undo/redo.</p>
+<div><button id="png">Export PNG</button><button id="svg">Export SVG</button><button id="json">Export JSON</button>
+<label>Import JSON <input type="file" id="import" accept="application/json"></label></div></section>
+<section class="grid"><div class="card"><h2>Draw</h2><p>Rooms, walls, paths, trees, water, doors on a snapped grid, mouse or touch.</p></div>
+<div class="card"><h2>Measure</h2><p>Live dimensions, room area, perimeter, materials estimate labeled as estimate.</p></div>
+<div class="card"><h2>Keep</h2><p>Templates house/garden/site/lab, layers, undo/redo, PNG/SVG/JSON export, JSON import.</p></div></section>
+</main><footer class="muted">Accessible plain version: accessible.txt · State 3 Implemented (executed tests) · Quality scores are targets, not claims.</footer><script>
+const $=id=>document.getElementById(id);
+let els=[],sel=null,tool='room',undoStack=[],redoStack=[],drag=null,nextId=1;
+const cv=$('cv'),ctx=cv.getContext('2d');const W=960,H=600,GRID=20;
+const colors={room:'#2ea8ff',wall:'#ffc94d',path:'#8ee6a8',tree:'#3ddc84',water:'#35c4ff',door:'#ff9f6e',label:'#eef4ff'};
+function snap(v){return $('snap').checked?Math.round(v/GRID)*GRID:v}
+function pushUndo(){undoStack.push(JSON.stringify(els));if(undoStack.length>80)undoStack.shift();redoStack=[]}
+function area(e){return Math.abs(e.w*e.h)/100} // 10px = 1 ft, so 100px2=1ft2
+function stats(){let a=els.filter(e=>e.type==='room').reduce((s,e)=>s+area(e),0);let p=els.reduce((s,e)=>s+2*(Math.abs(e.w)+Math.abs(e.h))/10,0);
+ $('stats').textContent=`Elements ${els.length} · Room area ${a.toFixed(1)} sq ft · Total perimeter ${p.toFixed(1)} ft · Materials est. (labeled estimate): wall studs ~${Math.ceil(p/1.33)}, floor sq ft ${Math.ceil(a*1.1)} incl. 10% waste`;
+ return{a,p}}
+function draw(){ctx.clearRect(0,0,W,H);ctx.strokeStyle='rgba(46,168,255,.16)';for(let x=0;x<=W;x+=GRID){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,H);ctx.stroke()}for(let y=0;y<=H;y+=GRID){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke()}
+ for(const e of els){if(!$('layer-'+e.layer)?.checked&&e.layer!=='base')continue;ctx.strokeStyle=colors[e.type]||'#fff';ctx.fillStyle=(colors[e.type]||'#fff')+'33';ctx.lineWidth=e===sel?4:2;
+  if(e.type==='tree'){ctx.beginPath();ctx.arc(e.x+e.w/2,e.y+e.h/2,Math.abs(e.w)/2,0,7);ctx.fill();ctx.stroke()}
+  else{ctx.fillRect(e.x,e.y,e.w,e.h);ctx.strokeRect(e.x,e.y,e.w,e.h)}
+  ctx.fillStyle='#eef4ff';ctx.font='13px system-ui';ctx.fillText(`${e.label} ${Math.abs(e.w)/10}x${Math.abs(e.h)/10}ft`,e.x+4,e.y+16)}
+ stats()}
+function pos(ev){const r=cv.getBoundingClientRect();return{x:snap((ev.clientX-r.left)*W/r.width),y:snap((ev.clientY-r.top)*H/r.height)}}
+cv.addEventListener('pointerdown',ev=>{cv.setPointerCapture(ev.pointerId);const p=pos(ev);
+ if(tool==='select'){sel=[...els].reverse().find(e=>p.x>=Math.min(e.x,e.x+e.w)&&p.x<=Math.max(e.x,e.x+e.w)&&p.y>=Math.min(e.y,e.y+e.h)&&p.y<=Math.max(e.y,e.y+e.h))||null;drag=sel?{dx:p.x-sel.x,dy:p.y-sel.y,moved:false}:null;draw();return}
+ pushUndo();const layer=tool==='tree'||tool==='water'||tool==='path'?'landscape':'structure';
+ sel={id:nextId++,type:tool,x:p.x,y:p.y,w:GRID,h:GRID,label:tool[0].toUpperCase()+tool.slice(1),layer};els.push(sel);drag={draw:true};draw()});
+cv.addEventListener('pointermove',ev=>{if(!drag||!sel)return;const p=pos(ev);
+ if(drag.draw){sel.w=p.x-sel.x;sel.h=p.y-sel.y}else{if(!drag.moved){pushUndo();drag.moved=true}sel.x=p.x-drag.dx;sel.y=p.y-drag.dy}draw()});
+cv.addEventListener('pointerup',()=>{drag=null;draw()});
+document.querySelectorAll('[data-tool]').forEach(b=>b.onclick=()=>{tool=b.dataset.tool;document.querySelectorAll('[data-tool]').forEach(x=>x.classList.toggle('on',x===b))});
+$('undo').onclick=()=>{if(!undoStack.length)return;redoStack.push(JSON.stringify(els));els=JSON.parse(undoStack.pop());sel=null;draw()};
+$('redo').onclick=()=>{if(!redoStack.length)return;undoStack.push(JSON.stringify(els));els=JSON.parse(redoStack.pop());sel=null;draw()};
+$('del').onclick=()=>{if(sel){pushUndo();els=els.filter(e=>e!==sel);sel=null;draw()}};
+$('rename').onclick=()=>{if(sel){const v=prompt('Label',sel.label);if(v){pushUndo();sel.label=v.slice(0,40);draw()}}};
+document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||e.target.tagName==='SELECT')return;
+ if((e.ctrlKey||e.metaKey)&&e.key==='z')$('undo').click();else if((e.ctrlKey||e.metaKey)&&e.key==='y')$('redo').click();
+ else if(sel&&e.key.startsWith('Arrow')){e.preventDefault();pushUndo();const d=$('snap').checked?GRID:5;if(e.key==='ArrowLeft')sel.x-=d;if(e.key==='ArrowRight')sel.x+=d;if(e.key==='ArrowUp')sel.y-=d;if(e.key==='ArrowDown')sel.y+=d;draw()}
+ else if(sel&&(e.key==='Delete'||e.key==='Backspace'))$('del').click()});
+const TEMPLATES={
+ house:[['room',80,80,320,240,'Living'],['room',400,80,240,180,'Kitchen'],['room',400,260,240,180,'Bedroom'],['room',80,320,180,120,'Bath'],['door',380,180,40,20,'Door'],['path',80,480,560,40,'Walkway'],['tree',720,120,80,80,'Tree']],
+ garden:[['path',80,280,800,60,'Main path'],['room',120,80,260,160,'Beds'],['room',520,80,260,160,'Herbs'],['water',380,400,200,120,'Pond'],['tree',140,420,90,90,'Oak'],['tree',720,420,90,90,'Pine']],
+ site:[['room',120,100,420,300,'Building'],['path',120,440,720,50,'Drive'],['water',650,100,220,160,'Retention'],['tree',80,480,70,70,'Tree'],['wall',120,60,760,20,'Fence']],
+ lab:[['room',80,80,360,260,'Wet lab'],['room',440,80,360,180,'Dry lab'],['room',440,260,200,180,'Storage'],['room',80,340,240,140,'Office'],['door',420,180,40,20,'Door']]};
+$('template').onchange=e=>{const t=TEMPLATES[e.target.value];if(!t)return;pushUndo();els=t.map(a=>({id:nextId++,type:a[0],x:a[1],y:a[2],w:a[3],h:a[4],label:a[5],layer:['tree','water','path'].includes(a[0])?'landscape':'structure'}));sel=null;draw()};
+function download(name,blob){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+$('png').onclick=()=>cv.toBlob(b=>download('blueprint.png',b));
+$('json').onclick=()=>download('blueprint.json',new Blob([JSON.stringify({version:1,unit:'10px=1ft',elements:els},null,2)],{type:'application/json'}));
+$('svg').onclick=()=>{let s=`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><rect width="100%" height="100%" fill="#071331"/>`;
+ for(const e of els)s+=`<rect x="${e.x}" y="${e.y}" width="${e.w}" height="${e.h}" fill="${colors[e.type]}33" stroke="${colors[e.type]}"/><text x="${e.x+4}" y="${e.y+16}" fill="#eef4ff" font-family="sans-serif" font-size="13">${e.label.replace(/[<>&"]/g,'')}</text>`;
+ download('blueprint.svg',new Blob([s+'</svg>'],{type:'image/svg+xml'}))};
+$('import').onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{try{const d=JSON.parse(t);if(!Array.isArray(d.elements))throw 0;pushUndo();els=d.elements.filter(x=>x&&colors[x.type]).map(x=>({...x,id:nextId++,label:String(x.label||x.type).slice(0,40)}));draw();$('msg').textContent='Imported '+els.length+' elements.'}catch(_){$('msg').textContent='Import failed: not a blueprint JSON.'}})};
+$('gen').onclick=()=>{pushUndo();els=[];let x=80;const names=['Living','Kitchen','Bed','Bath','Office','Studio'];
+ for(let i=0;i<5;i++){const ww=160+Math.floor(Math.random()*5)*40,hh=140+Math.floor(Math.random()*4)*40;els.push({id:nextId++,type:'room',x,y:100,w:ww,h:hh,label:names[i],layer:'structure'});x+=ww+20;if(x>760){x=80}}
+ els.push({id:nextId++,type:'path',x:80,y:460,w:800,h:40,label:'Path',layer:'landscape'});draw();$('msg').textContent='Generated layout. Edit freely.'};
+['structure','landscape'].forEach(l=>$('layer-'+l).onchange=draw);$('snap').onchange=draw;
+$('template').value='house';$('template').dispatchEvent(new Event('change'));undoStack=[];
+</script></body></html>

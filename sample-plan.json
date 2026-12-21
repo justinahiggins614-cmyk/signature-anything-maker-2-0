@@ -1,0 +1,42 @@
+{
+  "name": "Singularity 2.0",
+  "slug": "singularity-2-0",
+  "type": "ai",
+  "personality": "jah-n-boundless",
+  "seed": 1100918676,
+  "files": [
+    "index.html",
+    "design-tokens.css",
+    "design-system.css",
+    "components.css",
+    "animations.css",
+    "responsive.css",
+    "accessibility.css",
+    "theme.js",
+    "navigation.js",
+    "app.js",
+    "favicon.svg",
+    "accessible.txt",
+    "site-config.json",
+    "README.txt"
+  ],
+  "fileCount": 14,
+  "features": [
+    "search",
+    "stats",
+    "charts",
+    "cards",
+    "breadcrumbs",
+    "help",
+    "settings",
+    "animations",
+    "print",
+    "keyboard"
+  ],
+  "acceptanceChecks": 13,
+  "standalone": true,
+  "externalCalls": 0,
+  "author": "Anonymous of Peace",
+  "free": true,
+  "note": "Plan only. Generate the real files with index.html (Website Maker 2.0) or maker.js generateSite()."
+}

@@ -1,0 +1,20 @@
+WEBSITE MAKER 2.0 — TOTALS (Phase 2 identity, 2026-12-20)
+=========================================================
+
+Site types: 9 (database, calculator, generator, ai, lab, command, math, tool, docs)
+Templates: 18 (2 per type) · Personalities: 7 (default jah-n-boundless,
+navy/blue/gold infinity) · Feature toggles: 10
+Acceptance checks: 13, auto-run with evidence, 13/13 all 9 types
+Generated site: 14 files; sample (Singularity 2.0, ai) 43,890 bytes,
+acceptance 13/13, ZIP 45,338 bytes
+Snapshot stats (verified 2026-12-20, not live): 88,336 databases main,
+88,154 live shell, 92,247 websites main, 15,215,211 records main
+Command palette: 18 templates + 11 actions, Ctrl/Cmd+K
+Stack decisions: 9 types, JAH-N Web Development Kit, smallest set
+Records: 8 public + 33 Signature = 41
+Tests: 882 passed, 0 failed (319 links, 113 buttons) — node tests/test-maker.js
+Package files (excluding ledger.json + totals.txt): 39
+Package bytes (excluding ledger.json + totals.txt): 320,906
+Quality figures are TARGETS until measured on device.
+Visual/phone judgement unproven: no headless browser in this VM.
+By Anonymous of Peace. Free forever.

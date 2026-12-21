@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-personality="jah-n-boundless">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JAH 2.0 Design System — Preview</title>
+<meta name="description" content="Live preview of the shared JAH 2.0 design system: tokens, glass components, motion, data-viz, personalities. One system, own personality per site.">
+<meta name="theme-color" content="#02081c">
+<meta property="og:title" content="JAH 2.0 Design System — Preview">
+<meta property="og:description" content="Tokens, glassmorphism, cards, motion, charts, icons. One master system reused, own personality each.">
+<meta property="og:type" content="website">
+<meta name="author" content="Anonymous of Peace">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="design-tokens.css">
+<link rel="stylesheet" href="design-system.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="animations.css">
+<link rel="stylesheet" href="responsive.css">
+<link rel="stylesheet" href="accessibility.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="i-help" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></symbol>
+<symbol id="i-settings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></symbol>
+<symbol id="i-db" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+</defs></svg>
+
+<header class="nav"><div class="nav-in">
+<a class="logo" href="index.html" aria-label="Website Maker 2.0 home"><span class="logo-mark" aria-hidden="true">2.0</span><span>Design System</span></a>
+<nav class="nav-links" data-nav-links aria-label="Main">
+<a href="index.html">Maker</a>
+<a href="#tokens" aria-current="page">Tokens</a>
+<a href="#components">Components</a>
+<a href="#viz">Data-viz</a>
+<a href="accessible.txt">Plain text</a>
+</nav>
+<button class="icon-btn" type="button" data-open-dialog="help-dialog" aria-label="Help"><svg aria-hidden="true"><use href="#i-help"/></svg></button>
+<button class="icon-btn" type="button" data-open-dialog="settings-dialog" aria-label="Settings"><svg aria-hidden="true"><use href="#i-settings"/></svg></button>
+<button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme"><svg aria-hidden="true"><use href="#i-sun"/></svg></button>
+<button class="icon-btn menu-btn" type="button" data-menu-btn aria-label="Menu" aria-expanded="false"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
+</div></header>
+
+<main id="main" class="wrap">
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Maker</a><span aria-hidden="true">›</span><span aria-current="page">Design system preview</span></nav>
+<section class="hero reveal">
+<span class="eyebrow">One master system · Own personality each</span>
+<h1>The <span class="grad-text">2.0 look</span>, live.</h1>
+<p class="lede">Glassmorphism, layered blur, modern cards, real hierarchy and spacing, purposeful motion, data-viz, mobile-first. Switch personalities and theme — everything on this page is the shared system, no page-specific styling.</p>
+<div class="hero-cta" role="group" aria-label="Personality">
+<button class="btn btn-ghost btn-sm" type="button" data-personality-btn="jah-n-boundless">JAH-N Boundless (default)</button>
+<button class="btn btn-ghost btn-sm" type="button" data-personality-btn="singularity">Singularity</button>
+<button class="btn btn-ghost btn-sm" type="button" data-personality-btn="elf">ELF Legal</button>
+<button class="btn btn-ghost btn-sm" type="button" data-personality-btn="lab">Lab</button>
+<button class="btn btn-ghost btn-sm" type="button" data-personality-btn="sunset">Sunset</button>
+<button class="btn btn-ghost btn-sm" type="button" data-personality-btn="forest">Forest</button>
+<button class="btn btn-ghost btn-sm" type="button" data-personality-btn="mono">Mono</button>
+</div>
+</section>
+
+<section id="tokens" aria-labelledby="tokens-h">
+<h2 id="tokens-h">Tokens</h2>
+<div class="grid">
+<article class="card"><span class="tag">Colour</span><h3>Accent gradient</h3>
+<p>Three personality accents drive gradients, glows, charts and focus. Dark and light token sets swap whole.</p>
+<div class="progress" aria-hidden="true"><i style="width:100%"></i></div></article>
+<article class="card"><span class="tag">Type</span><h3>System typography</h3>
+<p>No webfonts, instant text. Fluid clamp() headings, tight tracking, 16px inputs so phones never zoom-jump.</p></article>
+<article class="card"><span class="tag">Space</span><h3>Spacing &amp; radius</h3>
+<p>4–72px spacing scale, 10–28px radii plus pill. Cards float on glass: translucent, blurred, layered over aurora gradients.</p></article>
+</div>
+<div class="table-wrap"><table>
+<thead><tr><th>Token</th><th>Value</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td class="mono">--accent / --accent2 / --accent3</td><td>Personality colours</td><td>Gradient, glow, charts, focus</td></tr>
+<tr><td class="mono">--surface / --line</td><td>Translucent + hairline</td><td>Glass cards, nav, dialogs</td></tr>
+<tr><td class="mono">--s1 … --s8</td><td>4px … 72px</td><td>All spacing</td></tr>
+<tr><td class="mono">--r-sm … --r-pill</td><td>10px … 999px</td><td>Corner radius</td></tr>
+<tr><td class="mono">--motion / --ease</td><td>260ms cubic</td><td>Hover, reveal, dialogs</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="components" aria-labelledby="components-h">
+<h2 id="components-h">Components</h2>
+<div class="stats">
+<div class="stat"><b>6</b><span>CSS files, layered</span></div>
+<div class="stat"><b>2</b><span>JS files: theme + navigation</span></div>
+<div class="stat"><b>0</b><span>External assets or fonts</span></div>
+<div class="stat"><b>40px+</b><span>Every tap target</span></div>
+</div>
+<div class="grid">
+<article class="card"><div class="ic"><svg aria-hidden="true"><use href="#i-db"/></svg></div><h3>Database card</h3><p>Icon tile, title, muted body, hover lift. The complete-set card used across the network.</p><span class="badge ok">Live</span></article>
+<article class="card"><div class="ic"><svg aria-hidden="true"><use href="#i-chart"/></svg></div><h3>Chart card</h3><p>Same card, data inside. Sample numbers always labelled sample.</p><span class="badge warn">Sample data</span></article>
+<article class="card"><div class="ic"><svg aria-hidden="true"><use href="#i-spark"/></svg></div><h3>AI card</h3><p>Chat shells, chips and composers share these tokens. Local demo brains are labelled, never dressed as cloud.</p><span class="badge ok">Honest label</span></article>
+</div>
+<div class="tabs" data-tabs role="tablist" aria-label="Component demo">
+<button class="tab" type="button" role="tab" aria-selected="true" data-panel="panel-form">Form</button>
+<button class="tab" type="button" role="tab" aria-selected="false" data-panel="panel-chat">Chat</button>
+<button class="tab" type="button" role="tab" aria-selected="false" data-panel="panel-record">Record</button>
+</div>
+<div class="panel active" id="panel-form">
+<div class="glass" style="padding:24px">
+<div class="search" role="search"><label class="sr-only" for="demo-search">Search demo cards</label>
+<input id="demo-search" data-search type="search" placeholder="Search the cards above…  ( press / )" autocomplete="off"></div>
+<p class="muted" data-search-count aria-live="polite"></p>
+<div class="field"><label for="demo-name">Name</label><input id="demo-name" type="text" placeholder="Your site name"></div>
+<p><button class="btn btn-primary" type="button" id="demo-toast">Primary button</button>
+<button class="btn btn-ghost" type="button" data-copy-text="Copied from the design system preview.">Copy sample text</button></p>
+</div></div>
+<div class="panel" id="panel-chat">
+<div class="chat-shell"><div class="chat-head"><div class="avatar" aria-hidden="true">AI</div>
+<div><b>Preview chat</b><span>Component demo</span></div></div>
+<div class="chat-log"><div class="msg ai">Glass chat shell: bubbles, chips, composer. In a generated AI site this is wired to a labelled local demo brain.</div>
+<div class="msg me">Looks like a real product.</div></div>
+<div class="chips"><button class="chip" type="button" data-copy-text="Chip copied.">Copy chip text</button></div>
+</div></div>
+<div class="panel" id="panel-record">
+<div class="table-wrap"><dl class="kv" style="margin:0">
+<dt>Record</dt><dd>Design system 2.0</dd>
+<dt>Files</dt><dd class="mono">design-tokens.css · design-system.css · components.css · animations.css · responsive.css · accessibility.css · theme.js · navigation.js</dd>
+<dt>Quality</dt><dd>Targets labelled targets until measured on device</dd>
+<dt>Author</dt><dd>Anonymous of Peace</dd>
+</dl></div></div>
+</section>
+
+<section id="viz" aria-labelledby="viz-h">
+<h2 id="viz-h">Data-viz</h2>
+<p class="muted">Inline SVG charts — no library, no external calls. Sample data, labelled sample.</p>
+<div class="grid-2">
+<div class="glass" style="padding:24px">
+<h3>Weekly activity (sample)</h3>
+<svg viewBox="0 0 560 224" role="img" aria-label="Sample weekly activity bar chart" style="width:100%;height:auto">
+<defs><linearGradient id="pv-grad" x1="0" y1="1" x2="0" y2="0">
+<stop offset="0" stop-color="var(--accent)"/><stop offset="1" stop-color="var(--accent2)"/></linearGradient></defs>
+<rect x="24" y="88" width="44" height="102" rx="9" fill="url(#pv-grad)"/><text x="46" y="212" text-anchor="middle" fill="currentColor" font-size="13">Mon</text>
+<rect x="98" y="54" width="44" height="136" rx="9" fill="url(#pv-grad)"/><text x="120" y="212" text-anchor="middle" fill="currentColor" font-size="13">Tue</text>
+<rect x="172" y="105" width="44" height="85" rx="9" fill="url(#pv-grad)"/><text x="194" y="212" text-anchor="middle" fill="currentColor" font-size="13">Wed</text>
+<rect x="246" y="37" width="44" height="153" rx="9" fill="url(#pv-grad)"/><text x="268" y="212" text-anchor="middle" fill="currentColor" font-size="13">Thu</text>
+<rect x="320" y="71" width="44" height="119" rx="9" fill="url(#pv-grad)"/><text x="342" y="212" text-anchor="middle" fill="currentColor" font-size="13">Fri</text>
+<rect x="394" y="122" width="44" height="68" rx="9" fill="url(#pv-grad)"/><text x="416" y="212" text-anchor="middle" fill="currentColor" font-size="13">Sat</text>
+<rect x="468" y="44" width="44" height="146" rx="9" fill="url(#pv-grad)"/><text x="490" y="212" text-anchor="middle" fill="currentColor" font-size="13">Sun</text>
+</svg></div>
+<div class="glass" style="padding:24px">
+<h3>Completion (sample)</h3>
+<svg viewBox="0 0 200 200" role="img" aria-label="Sample donut chart showing 72 percent" style="width:190px;height:auto;display:block;margin:0 auto">
+<circle cx="100" cy="100" r="80" fill="none" stroke="var(--surface2)" stroke-width="22"/>
+<circle cx="100" cy="100" r="80" fill="none" stroke="var(--accent2)" stroke-width="22" stroke-linecap="round"
+stroke-dasharray="502" stroke-dashoffset="141" transform="rotate(-90 100 100)"/>
+<text x="100" y="108" text-anchor="middle" fill="currentColor" font-size="34" font-weight="800">72%</text>
+</svg>
+<p class="muted" style="text-align:center">Donut, progress bars and sparklines share the accent tokens.</p>
+<div class="progress" role="progressbar" aria-label="Sample progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="72"><i style="width:72%"></i></div>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="rules-h">
+<h2 id="rules-h">System rules</h2>
+<div class="grid">
+<article class="card"><h3>Mobile-first</h3><p>Breakpoints 900 / 760 / 600, hamburger nav, stacked grids, sticky glass header. Judged on the phone first.</p></article>
+<article class="card"><h3>Accessible by default</h3><p>Skip link, landmarks, aria labels, focus-visible rings, reduced-motion, forced-colors, plain-text version.</p></article>
+<article class="card"><h3>Fast by construction</h3><p>System fonts, inline SVG icons, no manifest in the browser, no external requests. Quality scores stay targets until measured.</p></article>
+</div>
+</section>
+</main>
+
+<dialog id="help-dialog" aria-labelledby="help-h"><h2 id="help-h" style="margin-top:0">Help</h2>
+<p>This page previews the shared JAH 2.0 design system used by Website Maker 2.0 and every site it generates.</p>
+<p><b>Keyboard:</b> <kbd>/</kbd> search, <kbd>?</kbd> help, <kbd>Esc</kbd> close.</p>
+<p><button class="btn btn-primary" type="button" data-close-dialog>Close help</button></p></dialog>
+
+<dialog id="settings-dialog" aria-labelledby="settings-h"><h2 id="settings-h" style="margin-top:0">Settings</h2>
+<div class="field"><label for="set-theme">Theme (remembered)</label>
+<select id="set-theme" data-setting-theme><option value="dark">Dark</option><option value="light">Light</option></select></div>
+<div class="field"><label for="set-motion">Motion</label>
+<select id="set-motion" data-setting-motion><option value="on">On</option><option value="off">Off</option></select></div>
+<div class="field"><label for="set-size">Text size</label>
+<select id="set-size" data-setting-textsize><option value="0.95">Small</option><option value="1">Normal</option><option value="1.12">Large</option><option value="1.25">Extra large</option></select></div>
+<p><button class="btn btn-primary" type="button" data-close-dialog>Done</button></p></dialog>
+
+<footer><div class="wrap foot-in">
+<span>JAH 2.0 Design System · by Anonymous of Peace · Free forever</span>
+<span><a href="index.html">Website Maker 2.0</a> · <a href="accessible.txt">accessible.txt</a></span>
+</div></footer>
+
+<script src="theme.js"></script>
+<script src="navigation.js"></script>
+<script>
+(function () {
+  "use strict";
+  document.querySelectorAll("[data-personality-btn]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      document.documentElement.dataset.personality = b.getAttribute("data-personality-btn");
+      if (window.jahToast) window.jahToast("Personality: " + b.textContent);
+    });
+  });
+  var toastBtn = document.getElementById("demo-toast");
+  if (toastBtn) toastBtn.addEventListener("click", function () {
+    if (window.jahToast) window.jahToast("Primary button works");
+  });
+  /* Mark demo cards searchable */
+  document.querySelectorAll("#components .card").forEach(function (c) {
+    c.setAttribute("data-card", "");
+  });
+})();
+</script>
+</body>
+</html>

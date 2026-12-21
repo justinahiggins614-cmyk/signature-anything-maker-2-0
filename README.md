@@ -1,0 +1,13 @@
+# Signature Anything Maker 2.0
+
+By Anonymous of Peace. Free forever.
+
+The 2.0 anything maker: website, app, database, generator, calculator, AI model, document and blueprint templates with all website-build skills.
+
+Live:
+- https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/
+- https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/
+- https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/kit/
+- https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/blueprint-maker/
+
+ELF 2.0 (separate, legal only): https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/

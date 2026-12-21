@@ -1,0 +1,403 @@
+{
+  "title": "Website Maker 2.0 — database records",
+  "author": "Anonymous of Peace",
+  "free": true,
+  "generated": "2026-12-20",
+  "counts": {
+    "public": 8,
+    "signature": 33,
+    "total": 41
+  },
+  "public": [
+    {
+      "id": "PUB-WEB-001",
+      "kind": "public",
+      "name": "HTML Living Standard",
+      "source": "WHATWG",
+      "summary": "Semantic elements, landmarks and document structure used by every generated page.",
+      "label": "public reference"
+    },
+    {
+      "id": "PUB-WEB-002",
+      "kind": "public",
+      "name": "WCAG 2.2",
+      "source": "W3C",
+      "summary": "Accessibility target: focus visible, target size, reduced motion, contrast. Labelled target until audited.",
+      "label": "public reference"
+    },
+    {
+      "id": "PUB-WEB-003",
+      "kind": "public",
+      "name": "CSS Custom Properties",
+      "source": "W3C",
+      "summary": "Design tokens as variables; personality = variable values, one shared system.",
+      "label": "public reference"
+    },
+    {
+      "id": "PUB-WEB-004",
+      "kind": "public",
+      "name": "CSS backdrop-filter",
+      "source": "W3C",
+      "summary": "Glassmorphism blur over translucent surfaces, with solid fallbacks.",
+      "label": "public reference"
+    },
+    {
+      "id": "PUB-WEB-005",
+      "kind": "public",
+      "name": "ZIP file format (APPNOTE)",
+      "source": "PKWARE (public spec)",
+      "summary": "Stored-method archive with CRC-32; maker writes it in pure browser JS.",
+      "label": "public reference"
+    },
+    {
+      "id": "PUB-WEB-006",
+      "kind": "public",
+      "name": "Open Graph protocol",
+      "source": "Meta (public spec)",
+      "summary": "og:title / og:description / og:type meta in generated pages.",
+      "label": "public reference"
+    },
+    {
+      "id": "PUB-WEB-007",
+      "kind": "public",
+      "name": "Web Storage API",
+      "source": "WHATWG",
+      "summary": "localStorage remembers theme, motion, text size on the visitor device only.",
+      "label": "public reference"
+    },
+    {
+      "id": "PUB-WEB-008",
+      "kind": "public",
+      "name": "SVG 2",
+      "source": "W3C",
+      "summary": "Inline icon sprite and favicon; no icon font, no external assets.",
+      "label": "public reference"
+    }
+  ],
+  "signature": [
+    {
+      "id": "SIG-MKR-TYPE-001",
+      "kind": "signature",
+      "name": "Database workspace module",
+      "type": "database",
+      "summary": "Searchable, filterable record table with counts and sorting.",
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TYPE-002",
+      "kind": "signature",
+      "name": "Calculator workspace module",
+      "type": "calculator",
+      "summary": "Working calculator with operations and a result history.",
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TYPE-003",
+      "kind": "signature",
+      "name": "Generator workspace module",
+      "type": "generator",
+      "summary": "Deterministic generator: same input, same verified output.",
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TYPE-004",
+      "kind": "signature",
+      "name": "AI Chat workspace module",
+      "type": "ai",
+      "summary": "Conversational chat shell. Local demo replies, honestly labelled.",
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TYPE-005",
+      "kind": "signature",
+      "name": "Lab workspace module",
+      "type": "lab",
+      "summary": "Run a deterministic simulation and chart the results.",
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TYPE-006",
+      "kind": "signature",
+      "name": "Command workspace module",
+      "type": "command",
+      "summary": "Command dashboard: KPI cards, charts, status, activity log.",
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TYPE-007",
+      "kind": "signature",
+      "name": "Math workspace module",
+      "type": "math",
+      "summary": "Plot functions on canvas with live parameters.",
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TYPE-008",
+      "kind": "signature",
+      "name": "Tool workspace module",
+      "type": "tool",
+      "summary": "Text tool: counts, case transforms, copy, clear.",
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TYPE-009",
+      "kind": "signature",
+      "name": "Docs workspace module",
+      "type": "docs",
+      "summary": "Documentation with table of contents and section search.",
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TPL-001",
+      "kind": "signature",
+      "name": "Archive Database",
+      "type": "database",
+      "personality": "singularity",
+      "summary": "A searchable archive of records with categories, sorting and live counts.",
+      "featuresOn": 10,
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TPL-002",
+      "kind": "signature",
+      "name": "Public Catalog",
+      "type": "database",
+      "personality": "mono",
+      "summary": "A clean public catalog anyone can search, filter and read in plain text.",
+      "featuresOn": 9,
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TPL-003",
+      "kind": "signature",
+      "name": "Universal Calculator",
+      "type": "calculator",
+      "personality": "singularity",
+      "summary": "A fast calculator with history, built for everyday and scientific work.",
+      "featuresOn": 8,
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TPL-004",
+      "kind": "signature",
+      "name": "Money Calculator",
+      "type": "calculator",
+      "personality": "forest",
+      "summary": "Work out amounts, percentages and totals with a clear result history.",
+      "featuresOn": 10,
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TPL-005",
+      "kind": "signature",
+      "name": "Complete-Set Generator",
+      "type": "generator",
+      "personality": "singularity",
+      "summary": "Type a topic, get a deterministic complete-set plan you can copy.",
+      "featuresOn": 10,
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TPL-006",
+      "kind": "signature",
+      "name": "Idea Generator",
+      "type": "generator",
+      "personality": "sunset",
+      "summary": "Seeded idea generation: same seed, same ideas, every time.",
+      "featuresOn": 9,
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TPL-007",
+      "kind": "signature",
+      "name": "Singularity Chat",
+      "type": "ai",
+      "personality": "singularity",
+      "summary": "A conversational AI front door that answers first, then builds on yes.",
+      "featuresOn": 9,
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TPL-008",
+      "kind": "signature",
+      "name": "Legal Aids Chat",
+      "type": "ai",
+      "personality": "elf",
+      "summary": "A calm intake chat that listens, organizes evidence and moves the ball.",
+      "featuresOn": 8,
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TPL-009",
+      "kind": "signature",
+      "name": "Simulation Lab",
+      "type": "lab",
+      "personality": "lab",
+      "summary": "Run repeatable simulations, chart outcomes, read the statistics.",
+      "featuresOn": 10,
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TPL-010",
+      "kind": "signature",
+      "name": "Experiment Bench",
+      "type": "lab",
+      "personality": "forest",
+      "summary": "Design an experiment, run trials, compare mean, min and max.",
+      "featuresOn": 9,
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TPL-011",
+      "kind": "signature",
+      "name": "Command Center",
+      "type": "command",
+      "personality": "singularity",
+      "summary": "One dashboard for status, charts, activity and next actions.",
+      "featuresOn": 10,
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TPL-012",
+      "kind": "signature",
+      "name": "Operations Board",
+      "type": "command",
+      "personality": "elf",
+      "summary": "Track work in progress with KPIs, a status board and an activity log.",
+      "featuresOn": 9,
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TPL-013",
+      "kind": "signature",
+      "name": "Function Plotter",
+      "type": "math",
+      "personality": "lab",
+      "summary": "Plot sine, parabola and exponential curves with live sliders.",
+      "featuresOn": 9,
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TPL-014",
+      "kind": "signature",
+      "name": "Math Explorer",
+      "type": "math",
+      "personality": "sunset",
+      "summary": "Explore how parameters change a curve, with exact readouts.",
+      "featuresOn": 10,
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TPL-015",
+      "kind": "signature",
+      "name": "Text Workshop",
+      "type": "tool",
+      "personality": "mono",
+      "summary": "Count, transform and copy text without sending it anywhere.",
+      "featuresOn": 8,
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TPL-016",
+      "kind": "signature",
+      "name": "Writer's Tool",
+      "type": "tool",
+      "personality": "sunset",
+      "summary": "Draft, count words and reading time, fix case, copy clean text.",
+      "featuresOn": 10,
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TPL-017",
+      "kind": "signature",
+      "name": "Handbook",
+      "type": "docs",
+      "personality": "elf",
+      "summary": "A readable handbook with contents, search and plain-text version.",
+      "featuresOn": 9,
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-TPL-018",
+      "kind": "signature",
+      "name": "Field Guide",
+      "type": "docs",
+      "personality": "forest",
+      "summary": "Step-by-step guide pages that work on any phone, free forever.",
+      "featuresOn": 10,
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-PER-001",
+      "kind": "signature",
+      "name": "Singularity (violet / cyan / pink)",
+      "personality": "singularity",
+      "colors": [
+        "#7c6cff",
+        "#22d3ee",
+        "#f472b6"
+      ],
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-PER-002",
+      "kind": "signature",
+      "name": "ELF Legal (navy / teal / gold)",
+      "personality": "elf",
+      "colors": [
+        "#1d4ed8",
+        "#0ea5a4",
+        "#d4a017"
+      ],
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-PER-003",
+      "kind": "signature",
+      "name": "Lab (cyan / green / lime)",
+      "personality": "lab",
+      "colors": [
+        "#0891b2",
+        "#34d399",
+        "#a3e635"
+      ],
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-PER-004",
+      "kind": "signature",
+      "name": "Sunset (orange / red / purple)",
+      "personality": "sunset",
+      "colors": [
+        "#f97316",
+        "#ef4444",
+        "#a855f7"
+      ],
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-PER-005",
+      "kind": "signature",
+      "name": "Forest (green / lime / teal)",
+      "personality": "forest",
+      "colors": [
+        "#16a34a",
+        "#84cc16",
+        "#14b8a6"
+      ],
+      "label": "Signature original"
+    },
+    {
+      "id": "SIG-MKR-PER-006",
+      "kind": "signature",
+      "name": "Mono (slate / silver)",
+      "personality": "mono",
+      "colors": [
+        "#64748b",
+        "#94a3b8",
+        "#cbd5e1"
+      ],
+      "label": "Signature original"
+    }
+  ]
+}

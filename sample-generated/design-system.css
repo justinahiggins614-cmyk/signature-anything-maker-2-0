@@ -1,0 +1,27 @@
+/* Design system — base, layout, glass surfaces */
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);font-size:calc(16px*var(--text-scale,1));color:var(--text);
+line-height:1.55;min-height:100vh;-webkit-font-smoothing:antialiased;background:
+radial-gradient(900px 520px at 12% -10%,color-mix(in srgb,var(--accent) 34%,transparent),transparent 60%),
+radial-gradient(820px 460px at 92% 0%,color-mix(in srgb,var(--accent2) 26%,transparent),transparent 60%),
+radial-gradient(720px 520px at 50% 112%,color-mix(in srgb,var(--accent3) 18%,transparent),transparent 60%),
+linear-gradient(var(--bg),var(--bg2));background-attachment:fixed}
+a{color:inherit}img,svg,canvas{max-width:100%}
+h1{font-size:clamp(36px,6.5vw,68px);line-height:1.02;letter-spacing:-.035em;margin:var(--s5) 0 var(--s4)}
+h2{font-size:clamp(25px,4vw,38px);letter-spacing:-.03em;margin:var(--s7) 0 var(--s3)}
+h3{letter-spacing:-.02em}.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--s5)}
+.glass{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);
+backdrop-filter:blur(var(--glass-blur));-webkit-backdrop-filter:blur(var(--glass-blur))}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{font-size:clamp(17px,2.4vw,21px);color:var(--muted);max-width:720px}
+.eyebrow{display:inline-flex;padding:6px 14px;border:1px solid var(--line);border-radius:var(--r-pill);
+background:var(--surface);color:var(--muted);font-size:12.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase}
+.muted{color:var(--muted)}.hero{padding:var(--s8) 0 var(--s6)}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:var(--s6)}
+section{scroll-margin-top:calc(var(--nav-h) + 16px)}
+footer{border-top:1px solid var(--line);margin-top:var(--s8);padding:var(--s6) 0;color:var(--muted);font-size:14px}
+.foot-in{display:flex;gap:var(--s5);flex-wrap:wrap;justify-content:space-between}
+@media print{.nav,.hero-cta,.no-print{display:none!important}
+body{background:#fff;color:#000}h1{font-size:32px}
+.glass,.card,.stat{border:1px solid #bbb;backdrop-filter:none;box-shadow:none}
+a{text-decoration:none;color:#000}}

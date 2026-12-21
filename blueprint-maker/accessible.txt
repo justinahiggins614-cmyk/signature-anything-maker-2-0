@@ -1,0 +1,2 @@
+Signature Drawscape Blueprint Maker — accessible plain version.
+Official editor index.html. Draw rooms/walls/paths/landscape, grid snap, layers, undo/redo, templates, area/perimeter/materials estimate, export PNG/SVG/JSON, import JSON. Keyboard supported. By Anonymous of Peace, free.

@@ -1,0 +1,56 @@
+DRAFT — READY TO FILE (not filed; no claim any office has ruled)
+===============================================================
+
+Title: Deterministic Complete-Set Website Maker with Shared Design
+System, Personality Layer, and Self-Verifying Acceptance Checklist
+
+Inventor / author of works: Anonymous of Peace
+Date of draft: 2026-12-20
+Status: Original spec draft (Signature line). Not legal advice.
+
+ABSTRACT
+A browser-resident website maker that converts a small declarative
+configuration (name, site type, personality colours, description,
+feature toggles) into a complete, standalone, multi-file website —
+design-token/system/component/animation/responsive/accessibility
+stylesheets, theme and navigation scripts, a working type-specific
+workspace module, favicon, accessible plain-text edition, machine
+config, and readme — using relative paths only and zero external
+calls, then automatically verifies its own output against a
+13-point acceptance checklist with per-item evidence, and packages
+the result as individual downloads or a ZIP archive produced by a
+pure in-browser stored-ZIP writer.
+
+CLAIMS (draft)
+1. A method of generating a complete website from a declarative
+   configuration, wherein one shared design system is reused across
+   site types while a personality layer (accent colours, starting
+   theme) differentiates each generated site without forking the
+   component library.
+2. The method of claim 1, wherein each of a plurality of site types
+   (database, calculator, generator, AI chat, lab, command, math,
+   tool, docs) injects a distinct, working, self-contained workspace
+   module with wired controls into the generated site.
+3. The method of claim 1, wherein the generator runs an acceptance
+   checklist against its own emitted files, reporting pass/fail with
+   textual evidence per item, and treating owner-disabled features
+   as verified-off rather than passed.
+4. The method of claim 1, wherein the generated site is packaged in
+   the browser by a stored (uncompressed) ZIP writer with CRC-32
+   checksums, requiring no server and no third-party library.
+5. The method of claim 1, wherein every generated site includes an
+   accessible plain-text edition and a machine-readable config that
+   can be re-imported to deterministically regenerate the same site.
+6. The method of claim 1, wherein quality figures are emitted only
+   as labelled targets, sample data is labelled sample, and any
+   local demo AI is labelled as such inside the generated page.
+
+PRIOR-ART NOTE (honest)
+Static site generators and template systems exist. The asserted
+combination is: complete-set output (site + design system +
+accessible edition + config + readme) + working per-type module +
+self-verifying acceptance with evidence + in-browser ZIP + honest
+labelling, in one dependency-free maker. Novelty is for an examiner
+to determine; nothing here claims a ruling or a granted patent.
+
+By Anonymous of Peace. Free forever.

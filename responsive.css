@@ -1,0 +1,44 @@
+/* JAH 2.0 Responsive — mobile-first, tap targets 40px+, 16px inputs (no iOS zoom). */
+@media (max-width:900px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .builder{grid-template-columns:1fr!important}
+  .preview-frame{height:520px}
+}
+@media (max-width:760px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .nav-links{display:none;position:absolute;top:var(--nav-h);left:12px;right:12px;
+    flex-direction:column;padding:12px;border:1px solid var(--line);border-radius:var(--r-lg);
+    background:var(--card);box-shadow:var(--shadow)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:13px 16px;font-size:16px}
+  .menu-btn{display:grid}
+  .nav-in{padding:0 var(--s4)}
+  .grid-2{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .wrap{padding:0 var(--s4)}
+  .grid{grid-template-columns:1fr}
+  .checks{grid-template-columns:1fr}
+  .kv{grid-template-columns:1fr}.kv dt{padding-bottom:0;border-bottom:0}
+  .hero{padding:var(--s7) 0 var(--s5)}
+  .btn{padding:13px 18px}
+  .preview-frame{height:460px}
+  .msg{max-width:92%}
+  th,td{padding:11px 12px}
+}
+
+/* Identity responsive: orbit hero + bento + stats strip collapse mobile-first */
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .bento{grid-template-columns:repeat(2,1fr)}
+  .stats-strip{grid-template-columns:repeat(3,1fr)}
+  .stats-strip .stat:nth-child(4){border-left:0}
+}
+@media (max-width:600px){
+  .bento{grid-template-columns:1fr}
+  .bento .bento-wide{grid-column:span 1}
+  .stats-strip{grid-template-columns:repeat(2,1fr)}
+  .stats-strip .stat{border-left:0!important}
+  .orbit-wrap canvas{height:260px}
+  .hero-compact{padding:var(--s5) 0 var(--s4)}
+}
