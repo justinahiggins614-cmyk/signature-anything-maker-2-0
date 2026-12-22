@@ -408,6 +408,16 @@ ok(llms.includes("Anonymous of Peace") && /free to use/i.test(llms) &&
    llms.includes("https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/blueprint-maker/") &&
    /separate/i.test(llms) && /not ELF/i.test(llms),
   "llms.txt: author, free to use, corrected counts, plain URLs, Maker separate not ELF");
+/* checker 2026-12-21 21:12 gaps 5+7: kit/blueprint wording + accessible.html mirror */
+const kitHtml = fs.readFileSync(path.join(ROOT, "kit/index.html"), "utf8");
+const kitTxt = fs.readFileSync(path.join(ROOT, "kit/accessible.txt"), "utf8");
+const bpHtml = fs.readFileSync(path.join(ROOT, "blueprint-maker/index.html"), "utf8");
+ok(!/free forever/i.test(kitHtml + kitTxt + bpHtml) && /free to use/i.test(kitHtml) && /free to use/i.test(bpHtml),
+  "kit + blueprint-maker: free to use, no free-forever");
+const accHtml = fs.readFileSync(path.join(ROOT, "accessible.html"), "utf8");
+ok(accHtml.includes("Anonymous of Peace") && accHtml.includes("88,336") && accHtml.includes("Free to use") &&
+   accHtml.includes("accessible.html") && llms.includes("accessible.html"),
+  "accessible.html mirrors accessible.txt truth; llms links it");
 const api = JSON.parse(fs.readFileSync(path.join(ROOT, "api.json"), "utf8"));
 ok(api.author === "Anonymous of Peace" && api.free === true &&
    api.snapshot.databases_main === 88336 && api.snapshot.databases_live_shell === 88336 &&

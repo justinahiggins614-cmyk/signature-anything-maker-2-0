@@ -10,6 +10,7 @@ Counts: verified snapshot 2026-12-21 (not live) — 88,336 databases, main and l
 ## Links
 - Site: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/
 - Plain text: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/accessible.txt
+- Accessible HTML: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/accessible.html
 - LLMs: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/llms.txt
 - API: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/api.json
 - Skills Store: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/
