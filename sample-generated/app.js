@@ -5,7 +5,7 @@ var log=document.getElementById("m-ai-log"),form=document.getElementById("m-ai-f
 function add(text,who){var d=document.createElement("div");d.className="msg "+who;
  d.textContent=text;log.appendChild(d);log.scrollTop=log.scrollHeight;}
 function reply(q){var s=q.toLowerCase();
- if(s.indexOf("free")!==-1||s.indexOf("cost")!==-1)return "Free forever. No payments, no upsells, no account.";
+ if(s.indexOf("free")!==-1||s.indexOf("cost")!==-1)return "Free to use. No payment needed, no upsells, no account.";
  if(s.indexOf("help")!==-1)return "Try the workspace below, the search box, or the help button (top right). Press / to search.";
  if(s.indexOf("hello")!==-1||s.indexOf("hi")===0)return "Hello. Ask me what this site does, or whether it is free.";
  if(s.indexOf("do")!==-1||s.indexOf("what")!==-1)return document.title+" — "+

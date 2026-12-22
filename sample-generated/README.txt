@@ -1,6 +1,6 @@
 Singularity 2.0 — README
 
-A conversational AI front door that answers first, then builds on yes. Free forever.
+A conversational AI front door that answers first, then builds on yes. Free to use.
 
 OPEN IT
 Open index.html in any browser, or put this whole folder on any
@@ -46,4 +46,4 @@ Sample data is labelled sample. Any AI chat here is a local
 demo brain unless you connect a cloud backend yourself; nothing here
 claims a backend it does not have.
 
-By Anonymous of Peace. Free forever. No payments, no upsells.
+By Anonymous of Peace. Free to use. No payment needed, no upsells.

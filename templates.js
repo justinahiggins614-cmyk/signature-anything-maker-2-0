@@ -51,7 +51,7 @@
     { id: "tool-text",    name: "Text Workshop",        type: "tool",       personality: "mono",        description: "Count, transform and copy text without sending it anywhere.", features: feats(["charts", "cards"]) },
     { id: "tool-writer",  name: "Writer's Tool",        type: "tool",       personality: "sunset",      description: "Draft, count words and reading time, fix case, copy clean text.", features: feats([]) },
     { id: "docs-handbook", name: "Handbook",            type: "docs",       personality: "elf",         description: "A readable handbook with contents, search and plain-text version.", features: feats(["charts"]) },
-    { id: "docs-guide",   name: "Field Guide",          type: "docs",       personality: "forest",      description: "Step-by-step guide pages that work on any phone, free forever.", features: feats([]) }
+    { id: "docs-guide",   name: "Field Guide",          type: "docs",       personality: "forest",      description: "Step-by-step guide pages that work on any phone, free to use.", features: feats([]) }
   ];
 
   /* Verified ecosystem snapshot (2026-12-21) — main and live-shell match; labelled snapshot, never live. */
@@ -230,10 +230,10 @@
         '<li><a href="#m-doc-use">How to use ' + name + '</a></li>',
         '<li><a href="#m-doc-access">Accessibility &amp; plain text</a></li>',
         '<li><a href="#m-doc-faq">Questions</a></li></ul></nav>',
-        '<article data-m-doc id="m-doc-start"><h3>Getting started</h3><p>' + esc(cfg.description) + '</p><p>Everything runs in your browser. No account, no payment, free forever.</p></article>',
+        '<article data-m-doc id="m-doc-start"><h3>Getting started</h3><p>' + esc(cfg.description) + '</p><p>Everything runs in your browser. No account, no payment needed, free to use.</p></article>',
         '<article data-m-doc id="m-doc-use"><h3>How to use ' + name + '</h3><p>Use the navigation at the top, search with the search box, and switch dark or light with the theme button. Press / to jump to search.</p></article>',
         '<article data-m-doc id="m-doc-access"><h3>Accessibility &amp; plain text</h3><p>This site works with a keyboard, respects reduced-motion, and ships a plain-text version: <a href="accessible.txt">accessible.txt</a>.</p></article>',
-        '<article data-m-doc id="m-doc-faq"><h3>Questions</h3><p>Is it free? Yes, free forever. Does it send my data anywhere? No — this static site has no backend and makes no external calls.</p></article>'
+        '<article data-m-doc id="m-doc-faq"><h3>Questions</h3><p>Is it free? Yes, free to use, no payment needed. Does it send my data anywhere? No — this static site has no backend and makes no external calls.</p></article>'
       ].join("\n");
       default: return "<p>Workspace</p>";
     }
@@ -307,7 +307,7 @@
       'function add(text,who){var d=document.createElement("div");d.className="msg "+who;',
       ' d.textContent=text;log.appendChild(d);log.scrollTop=log.scrollHeight;}',
       'function reply(q){var s=q.toLowerCase();',
-      ' if(s.indexOf("free")!==-1||s.indexOf("cost")!==-1)return "Free forever. No payments, no upsells, no account.";',
+      ' if(s.indexOf("free")!==-1||s.indexOf("cost")!==-1)return "Free to use. No payment needed, no upsells, no account.";',
       ' if(s.indexOf("help")!==-1)return "Try the workspace below, the search box, or the help button (top right). Press / to search.";',
       ' if(s.indexOf("hello")!==-1||s.indexOf("hi")===0)return "Hello. Ask me what this site does, or whether it is free.";',
       ' if(s.indexOf("do")!==-1||s.indexOf("what")!==-1)return document.title+" — "+',

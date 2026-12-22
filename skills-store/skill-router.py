@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Skill Router: knows when each skill should be used. Selects/composes, never loads all 3440.
-By Anonymous of Peace. Free forever."""
+By Anonymous of Peace. Free to use."""
 import json,sys,re
 from pathlib import Path
 def route(task="build premium accessible dashboard website",budget=12):

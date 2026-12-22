@@ -109,7 +109,7 @@ ok(JSON.stringify(a.files) === JSON.stringify(b.files), "config roundtrip identi
 
 /* 6. ZIP: structure, CRCs, and system unzip agrees */
 const sample = M.generateSite({ name: "Singularity 2.0", type: "ai",
-  description: "A conversational AI front door that answers first, then builds on yes. Free forever." });
+  description: "A conversational AI front door that answers first, then builds on yes. Free to use." });
 const zip = M.makeZip(sample.files, sample.fileOrder);
 ok(zip[0] === 0x50 && zip[1] === 0x4b, "zip PK signature");
 const eocd = new DataView(zip.buffer, zip.byteOffset + zip.length - 22);

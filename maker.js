@@ -2,7 +2,7 @@
    Config in -> complete standalone website files out, live-preview HTML,
    13-point acceptance check with evidence, and a pure-JS stored ZIP writer.
    Runs in browser and Node (tests). No external calls, no backend, no secrets.
-   Generated sites: relative paths only, free forever, by Anonymous of Peace. */
+   Generated sites: relative paths only, free to use, by Anonymous of Peace. */
 (function (root) {
   "use strict";
   var T = (typeof module !== "undefined" && module.exports)
@@ -38,7 +38,7 @@
       accent2: validColor(input.accent2, pal.accent2),
       accent3: validColor(input.accent3, pal.accent3),
       description: String(input.description ||
-        ("A modern " + T.TYPES[type].label.toLowerCase() + " website, built with Website Maker 2.0. Free forever."))
+        ("A modern " + T.TYPES[type].label.toLowerCase() + " website, built with Website Maker 2.0. Free to use."))
         .trim().slice(0, 300),
       theme: input.theme === "light" ? "light" : "dark",
       features: features,
@@ -483,7 +483,7 @@
       "<span>" + esc(typeLabel) + '</span><span aria-hidden="true">›</span><span aria-current="page">' + esc(cfg.name) + "</span></nav>");
     /* Hero — compact JAH-N identity: copy left, orbit globe right (stacks on phone) */
     parts.push('<section class="hero hero-compact reveal" id="top"><div class="hero-grid"><div>');
-    parts.push('<span class="eyebrow">JAH-N Boundless Ecosystem · ' + esc(typeLabel) + " · 2.0 · Free forever</span>");
+    parts.push('<span class="eyebrow">JAH-N Boundless Ecosystem · ' + esc(typeLabel) + " · 2.0 · Free to use</span>");
     parts.push("<h1>" + esc(cfg.name) + ' <span class="grad-text">2.0</span></h1>');
     parts.push('<p class="lede">' + esc(cfg.description) + "</p>");
     parts.push('<div class="hero-cta"><a class="btn btn-primary" href="#workspace">Open the workspace</a>' +
@@ -512,7 +512,7 @@
       parts.push('<div class="stat"><b>' + snap.acceptanceChecks + "</b><span>Acceptance checks</span></div>");
       parts.push('</div><p class="snapshot-note">' + esc(snap.label) +
         " — sample/snapshot figures for this site package: " + fileCount + " files, " +
-        cfg.features.length + "/" + T.ALL_FEATURES.length + " features on, free forever.</p></section>");
+        cfg.features.length + "/" + T.ALL_FEATURES.length + " features on, free to use.</p></section>");
     }
     /* Workspace */
     parts.push('<section id="workspace" aria-labelledby="workspace-h">');
@@ -566,7 +566,7 @@
       '<p><button class="btn btn-primary" type="button" data-close-dialog>Done</button></p></dialog>'
     ].join("\n"));
     parts.push('<footer><div class="wrap foot-in"><span>' + esc(cfg.name) +
-      " · by Anonymous of Peace · Free forever</span>" +
+      " · by Anonymous of Peace · Free to use</span>" +
       '<span><a href="accessible.txt">accessible.txt</a> · <a href="README.txt">README.txt</a> · ' +
       '<a href="site-config.json">site-config.json</a></span></div></footer>');
     ["theme.js", "navigation.js", "app.js"].forEach(function (f) {
@@ -606,7 +606,7 @@
       "Not yet: " + cfg.stackDecision.notYet,
       cfg.stackDecision.rule, "",
       "PRIVACY AND PRICE",
-      "No backend, no external calls, no account. Free forever.",
+      "No backend, no external calls, no account. Free to use.",
       "By Anonymous of Peace. Built with Website Maker 2.0."
     ];
     return lines.join("\n") + "\n";
@@ -634,7 +634,7 @@
       "HONEST LABELS", "Sample data is labelled sample. Any AI chat here is a local",
       "demo brain unless you connect a cloud backend yourself; nothing here",
       "claims a backend it does not have.", "",
-      "By Anonymous of Peace. Free forever. No payments, no upsells."
+      "By Anonymous of Peace. Free to use. No payment needed, no upsells."
     ].join("\n") + "\n";
   }
 
@@ -755,7 +755,7 @@
       item(13, "Print " + (has(cfg, "print") ? "stylesheet" : "off by owner choice") +
           " + Anonymous of Peace + free footer",
         (has(cfg, "print") ? /@media print/.test(allCss) : !/@media print/.test(allCss)) &&
-        /Anonymous of Peace/.test(html) && /Free forever/.test(html),
+        /Anonymous of Peace/.test(html) && /Free to use/.test(html),
         "print=" + has(cfg, "print") + ", authorship + free-forever in footer")
     ];
   }

@@ -2,7 +2,7 @@ SINGULARITY 2.0 — PLAIN-TEXT VERSION
 =====================================
 
 Type: AI Chat
-Description: A conversational AI front door that answers first, then builds on yes. Free forever.
+Description: A conversational AI front door that answers first, then builds on yes. Free to use.
 
 WHAT THIS SITE DOES
 Conversational chat shell. Local demo replies, honestly labelled.
@@ -43,5 +43,5 @@ Not yet: No key in the page, no fake cloud claim, no auth until accounts exist.
 Smallest appropriate set; do not install everything. Learn principles, never copy; licensing checked before adopting any library.
 
 PRIVACY AND PRICE
-No backend, no external calls, no account. Free forever.
+No backend, no external calls, no account. Free to use.
 By Anonymous of Peace. Built with Website Maker 2.0.

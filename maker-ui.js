@@ -157,7 +157,7 @@
   $("f-type").addEventListener("change", function () {
     if (!descDirty) {
       var t = T.TYPES[$("f-type").value];
-      $("f-desc").value = t.blurb + " Free forever.";
+      $("f-desc").value = t.blurb + " Free to use.";
     }
     render();
   });
