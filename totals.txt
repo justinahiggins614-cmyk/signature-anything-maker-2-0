@@ -7,8 +7,8 @@ navy/blue/gold infinity) · Feature toggles: 10
 Acceptance checks: 13, auto-run with evidence, 13/13 all 9 types
 Generated site: 14 files; sample (Singularity 2.0, ai) 43,890 bytes,
 acceptance 13/13, ZIP 45,338 bytes
-Snapshot stats (verified 2026-12-20, not live): 88,336 databases main,
-88,154 live shell, 92,247 websites main, 15,215,211 records main
+Snapshot stats (verified 2026-12-21, not live): 88,336 databases,
+main and live-shell match, 92,247 websites main, 15,215,211 records main
 Command palette: 18 templates + 11 actions, Ctrl/Cmd+K
 Stack decisions: 9 types, JAH-N Web Development Kit, smallest set
 Records: 8 public + 33 Signature = 41

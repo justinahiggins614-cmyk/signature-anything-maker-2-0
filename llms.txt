@@ -1,0 +1,21 @@
+# Signature Anything Maker 2.0
+By Anonymous of Peace. Free to use. No payment needed.
+Subject: website builder and the 2.0 website standard — a standalone builder system tool. It builds complete standalone 2.0 websites in the browser: design system, working workspace, accessible plain text, config and README, downloadable as one ZIP or file by file.
+Separation: the Maker is the separate builder/standard, not ELF. ELF 2.0 is legal-only and was the first product built with the Maker plus old ELF; builder tools live here in the Maker, not inside ELF.
+What it does: name a site, pick one of 9 types (database, calculator, generator, AI chat, lab, command, math, tool, docs), pick a personality and colours, flip features, preview live, download. 18 templates, 13 acceptance checks auto-run with evidence, command palette (Ctrl+K), stack decision per type from the JAH-N Web Development Kit. Skills Store, Kit and Blueprint Maker are pulled on demand per site.
+Honest labels: quality figures (Lighthouse 95+/100, LCP under 2.5s) are targets to measure on a real device, not claimed scores. Sample data says sample. Generated AI chat sites get a labelled local demo brain; no cloud backend is claimed.
+Privacy: runs entirely in your browser. No account, no external calls, settings and questions stay on your device.
+Counts: verified snapshot 2026-12-21 (not live) — 88,336 databases, main and live-shell match in this snapshot; 92,247 websites (main), 15,215,211 records (main), 18 templates, 13 acceptance checks.
+
+## Links
+- Site: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/
+- Plain text: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/accessible.txt
+- LLMs: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/llms.txt
+- API: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/api.json
+- Skills Store: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/
+- Web Development Kit: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/kit/
+- Blueprint Maker: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/blueprint-maker/
+- Pull manifest: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/pull-manifest.json
+- Design preview: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-preview.html
+- Singularity 2.0 (hub): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
+- ELF 2.0 (legal-only, separate): https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/

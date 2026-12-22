@@ -54,10 +54,10 @@
     { id: "docs-guide",   name: "Field Guide",          type: "docs",       personality: "forest",      description: "Step-by-step guide pages that work on any phone, free forever.", features: feats([]) }
   ];
 
-  /* Verified ecosystem snapshot (2026-12-20) — labelled snapshot, never live. */
-  var SNAPSHOT = { date: "2026-12-20", databasesMain: 88336, databasesLiveShell: 88154,
+  /* Verified ecosystem snapshot (2026-12-21) — main and live-shell match; labelled snapshot, never live. */
+  var SNAPSHOT = { date: "2026-12-21", databasesMain: 88336, databasesLiveShell: 88336,
     websitesMain: 92247, recordsMain: 15215211, templates: 18, acceptanceChecks: 13,
-    label: "Verified snapshot 2026-12-20 (not live)" };
+    label: "Verified snapshot 2026-12-21 (not live) — main and live-shell match" };
 
   /* JAH-N Web Development Kit — resource-kit awareness. For each type: the
      smallest appropriate set chosen, why, and what is deliberately not added

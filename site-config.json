@@ -31,10 +31,10 @@
   "slug": "website-maker-2-0",
   "snapshot": {
     "acceptanceChecks": 13,
-    "databasesLiveShell": 88154,
+    "databasesLiveShell": 88336,
     "databasesMain": 88336,
-    "date": "2026-12-20",
-    "label": "Verified snapshot 2026-12-20 (not live)",
+    "date": "2026-12-21",
+    "label": "Verified snapshot 2026-12-21 (not live) — main and live-shell match",
     "recordsMain": 15215211,
     "templates": 18,
     "websitesMain": 92247

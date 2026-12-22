@@ -282,7 +282,7 @@ ok(defCfg.accent === "#2b8cff" && defCfg.accent2 === "#38e1ff" && defCfg.accent3
   "default colours navy/blue/gold accents");
 ok(T.PERSONALITIES["jah-n-boundless"].label.includes("navy / blue / gold"), "boundless personality labelled");
 ok(Object.keys(T.PERSONALITIES).length === 7, "7 personalities (boundless + 6 kept)");
-ok(T.SNAPSHOT.databasesMain === 88336 && T.SNAPSHOT.databasesLiveShell === 88154 &&
+ok(T.SNAPSHOT.databasesMain === 88336 && T.SNAPSHOT.databasesLiveShell === 88336 && T.SNAPSHOT.date === "2026-12-21" &&
    T.SNAPSHOT.websitesMain === 92247 && T.SNAPSHOT.recordsMain === 15215211 &&
    T.SNAPSHOT.templates === 18 && T.SNAPSHOT.acceptanceChecks === 13 &&
    /snapshot/i.test(T.SNAPSHOT.label) && /not live/i.test(T.SNAPSHOT.label),
@@ -300,8 +300,9 @@ Object.keys(T.TYPES).forEach((type) => {
      s.files["favicon.svg"].includes("#02081c") &&
      s.files["favicon.svg"].includes('stroke="url(#g)"'), type + " infinity favicon on navy");
   ok(html.includes('class="bento"') && html.includes("bento-wide"), type + " bento feature cards");
-  ok(html.includes("88,336") && html.includes("88,154") && html.includes("92,247") &&
-     html.includes("15,215,211") && /Verified snapshot 2026-12-20 \(not live\)/.test(html),
+  ok(html.includes("88,336") && !html.includes("88,154") && html.includes("92,247") &&
+     html.includes("15,215,211") && /Verified snapshot 2026-12-21 \(not live\)/.test(html) &&
+     html.includes("main and live-shell match"),
     type + " stats strip exact snapshot, labelled");
   ok(s.files["navigation.js"].includes("orbit-canvas") &&
      s.files["navigation.js"].includes("prefers-reduced-motion"),
@@ -371,9 +372,11 @@ const makerUi = fs.readFileSync(path.join(ROOT, "maker-ui.js"), "utf8");
 ok(makerHtml.includes('data-personality="jah-n-boundless"'), "maker defaults to boundless");
 ok(makerHtml.includes('id="orbit-canvas"') && makerHtml.includes("data-orbit-type="),
   "maker orbit hero + working type chips");
-ok(makerHtml.includes("88,336") && makerHtml.includes("88,154") &&
+ok(makerHtml.includes("88,336") && !makerHtml.includes("88,154") &&
    makerHtml.includes("92,247") && makerHtml.includes("15,215,211") &&
-   makerHtml.includes("Verified snapshot 2026-12-20 (not live)"),
+   makerHtml.includes("Verified snapshot 2026-12-21 (not live)") &&
+   makerHtml.includes("main and live-shell match") &&
+   makerHtml.includes('href="llms.txt"') && makerHtml.includes('href="api.json"'),
   "maker stats strip exact snapshot labelled");
 ok(makerHtml.includes('class="bento" id="gallery"'), "maker bento template gallery");
 ok(makerHtml.includes('id="palette-dialog"') && makerHtml.includes('id="palette-input"') &&
@@ -390,8 +393,27 @@ ok(tokens.includes('data-personality="jah-n-boundless"') && tokens.includes("#f6
 const fav = fs.readFileSync(path.join(ROOT, "favicon.svg"), "utf8");
 ok(fav.includes(M.INFINITY_PATH) && fav.includes("#02081c"), "maker favicon is infinity on navy");
 const acc = fs.readFileSync(path.join(ROOT, "accessible.txt"), "utf8");
-ok(acc.includes("COMMAND PALETTE") && acc.includes("88,336") && acc.includes("JAH-N Web Development Kit"),
-  "accessible.txt updated: palette, snapshot, kit");
+ok(acc.includes("COMMAND PALETTE") && acc.includes("88,336") && !acc.includes("88,154") &&
+   acc.includes("2026-12-21") && acc.includes("main and live-shell match") &&
+   acc.includes("JAH-N Web Development Kit") &&
+   acc.includes("https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/llms.txt") &&
+   acc.includes("https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/api.json"),
+  "accessible.txt updated: palette, snapshot 2026-12-21, kit, AI-readable URLs");
+/* AI-readable trio: llms.txt + api.json (checker 2026-12-21 19:12 gap 2) */
+const llms = fs.readFileSync(path.join(ROOT, "llms.txt"), "utf8");
+ok(llms.includes("Anonymous of Peace") && /free to use/i.test(llms) &&
+   llms.includes("88,336") && !llms.includes("88,154") && llms.includes("2026-12-21") &&
+   llms.includes("https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/") &&
+   llms.includes("https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/kit/") &&
+   llms.includes("https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/blueprint-maker/") &&
+   /separate/i.test(llms) && /not ELF/i.test(llms),
+  "llms.txt: author, free to use, corrected counts, plain URLs, Maker separate not ELF");
+const api = JSON.parse(fs.readFileSync(path.join(ROOT, "api.json"), "utf8"));
+ok(api.author === "Anonymous of Peace" && api.free === true &&
+   api.snapshot.databases_main === 88336 && api.snapshot.databases_live_shell === 88336 &&
+   api.snapshot.date === "2026-12-21" && api.templates === 18 && api.acceptance_checks === 13 &&
+   /builder/i.test(api.subject_profile.subject) && /not ELF/i.test(api.subject_profile.separation),
+  "api.json: author, free, corrected snapshot, builder subject, Maker separate not ELF");
 const ownCfg = JSON.parse(fs.readFileSync(path.join(ROOT, "site-config.json"), "utf8"));
 ok(ownCfg.personality === "jah-n-boundless" && ownCfg.stackDecision &&
    ownCfg.snapshot.databasesMain === 88336, "maker site-config: boundless + stack + snapshot");

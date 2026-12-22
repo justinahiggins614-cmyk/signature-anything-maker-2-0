@@ -47,8 +47,8 @@ original infinity logo and favicon, a compact hero with an orbit-globe
 canvas (Databases, AI, Generators, Calculators, Developer Tools nodes),
 bento template gallery and bento feature cards. Generated sites inherit
 this identity by default; the other personalities still work.
-Stats strip, verified snapshot 2026-12-20 (not live): 88,336 databases
-(main), 88,154 databases (live shell), 92,247 websites (main),
+Stats strip, verified snapshot 2026-12-21 (not live): 88,336 databases
+(main and live-shell match in this snapshot), 92,247 websites (main),
 15,215,211 records (main), 18 templates, 13 acceptance checks.
 Generated sites show the same strip, labelled snapshot, when their
 stats feature is on.
@@ -65,3 +65,13 @@ decision is written into every generated README.txt and site-config.json
 (stackDecision). Principles are learned from the kit's resource lists;
 no library code is copied and licensing is checked before adopting any
 library. Do not install everything.
+
+AI-READABLE FILES (PLAIN URLS)
+Site: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/
+Plain text: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/accessible.txt
+LLMs: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/llms.txt
+API: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/api.json
+Skills Store: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/
+Web Development Kit: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/kit/
+Blueprint Maker: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/blueprint-maker/
+Pull manifest: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/pull-manifest.json
