@@ -25,6 +25,14 @@
 .preview-phone{max-width:400px;margin:0 auto}
 .toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
 .totals{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-weight:700;font-size:14px;margin:12px 0}
+.service-label{display:inline-block;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:13px;color:var(--accent2,#38e1ff);border:1px solid currentColor;border-radius:999px;padding:4px 12px;margin-bottom:12px}
+.give-get{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:stretch;margin:18px 0}
+.give-get .gg{border:1px solid rgba(127,180,255,.35);border-radius:14px;padding:14px 16px;background:rgba(43,140,255,.08)}
+.give-get .gg b{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+.give-get .gg-arrow{align-self:center;font-size:26px;font-weight:800}
+.hero-cta .btn-primary{min-height:52px;font-size:18px;padding:14px 28px}
+.steps-line{color:var(--muted);font-weight:600;margin:10px 0 0}
+@media (max-width:640px){.give-get{grid-template-columns:1fr}.give-get .gg-arrow{transform:rotate(90deg);justify-self:center}.hero-cta .btn-primary{width:100%;text-align:center}}
 </style>
 </head>
 <body>
@@ -60,14 +68,18 @@
 <section class="hero hero-compact reveal" id="top">
 <div class="hero-grid">
 <div>
-<span class="eyebrow">JAH-N Boundless Ecosystem · 2030 standard · One design system</span>
-<h1>Make a <span class="grad-text">2.0 website</span>, whole.</h1>
-<p class="lede">Name it, pick a type and personality, flip the features — then download a complete standalone website in the navy/blue/gold Boundless identity: infinity logo, orbit hero, bento cards, glass design system, a working workspace module, dark/light remembered, search, command palette, help, settings, accessible plain text, config and README. No backend, no account, free to use.</p>
-<div class="hero-cta">
-<a class="btn btn-primary" href="#builder">Start building</a>
-<a class="btn btn-ghost" href="#templates">Browse 18 templates</a>
-<button class="btn btn-ghost" type="button" id="btn-palette-hero" aria-haspopup="dialog">Command palette</button>
+<span class="service-label">Generator · Website maker</span>
+<h1>Give an idea. <span class="grad-text">Get a website.</span></h1>
+<p class="lede">This is a website generator that runs right here in your browser. Tell it what you want, watch it build live, then download the finished website.</p>
+<div class="give-get" aria-label="What you give and what you get">
+<div class="gg"><b>You give</b>An idea, a name, and a type — database, calculator, generator, AI chat, lab, command, math, tool, or docs.</div>
+<div class="gg-arrow" aria-hidden="true">&rarr;</div>
+<div class="gg"><b>You get</b>A complete standalone 2.0 website download (ZIP, 14 files): working page, design system, accessible plain text, config and README. No backend, no account, free to use.</div>
 </div>
+<div class="hero-cta">
+<a class="btn btn-primary" href="#builder">Make my website</a>
+</div>
+<p class="steps-line">1. Name it &nbsp;·&nbsp; 2. Pick a type &nbsp;·&nbsp; 3. Download it</p>
 </div>
 <div class="orbit-wrap">
 <canvas id="orbit-canvas" role="img" aria-label="Orbit globe with Databases, AI, Generators, Calculators and Developer Tools nodes"></canvas>
@@ -80,29 +92,11 @@
 </div>
 </div>
 </div>
-<div class="stats-strip" aria-label="Ecosystem snapshot statistics">
-<div class="stat"><b>88,336</b><span>Databases (main)</span></div>
-<div class="stat"><b>88,336</b><span>Databases (live shell)</span></div>
-<div class="stat"><b>92,247</b><span>Websites (main)</span></div>
-<div class="stat"><b>15,215,211</b><span>Records (main)</span></div>
-<div class="stat"><b>18</b><span>Maker templates</span></div>
-<div class="stat"><b>13</b><span>Acceptance checks</span></div>
-</div>
-<p class="snapshot-note">Verified snapshot 2026-12-21 (not live) — 88,336 databases, main and live-shell match in this snapshot; 92,247 websites and 15,215,211 records labelled main; 9 site types, 14 files per generated site, free to use.</p>
-</section>
-
-<section aria-labelledby="targets-h">
-<h2 id="targets-h">Quality targets <span class="tag">Targets, not claims</span></h2>
-<p class="muted">These are the 2030-standard targets every generated site is built toward. They are labelled targets until measured on a real device and network — this page does not claim scores it has not measured.</p>
-<div class="grid">
-<article class="card"><span class="tag">Target</span><h3>Performance</h3><p>Lighthouse Performance 95+ and Largest Contentful Paint under 2.5s on a mid-range phone. Generated sites ship zero external assets and no webfonts to make that reachable.</p></article>
-<article class="card"><span class="tag">Target</span><h3>Accessibility</h3><p>Lighthouse Accessibility 100 and WCAG 2.2 AA: skip link, landmarks, focus rings, 40px+ tap targets, reduced-motion, plain-text version of every site.</p></article>
-<article class="card"><span class="tag">Target</span><h3>Best practice &amp; SEO</h3><p>Lighthouse Best Practices and SEO 95+: title, description, Open Graph, theme-color, favicon, semantic HTML, relative paths that work anywhere.</p></article>
-</div>
 </section>
 
 <section id="builder" aria-labelledby="builder-h">
-<h2 id="builder-h">Builder</h2>
+<h2 id="builder-h">Make yours</h2>
+<p class="muted"><b>1.</b> Give it a name and pick a type. <b>2.</b> Watch the live preview change as you type. <b>3.</b> Tap <b>Download site (.zip)</b> — that file is your finished website. Everything below is optional fine-tuning.</p>
 <div class="builder">
 <div class="glass panel-box">
 <form id="maker-form">
@@ -193,6 +187,7 @@
 <section id="templates" aria-labelledby="templates-h">
 <h2 id="templates-h">Template gallery</h2>
 <p class="muted">18 starting points — two per type, in a bento gallery. Search, filter by type, tap Use, then make it yours above. Or press Ctrl/⌘ K and type a template name.</p>
+<p><button class="btn btn-ghost btn-sm" type="button" id="btn-palette-hero" aria-haspopup="dialog">Command palette</button></p>
 <div class="grid-2">
 <div class="search" role="search">
 <label class="sr-only" for="gallery-search">Search templates</label>
@@ -219,6 +214,28 @@
 <article class="card"><div class="ic"><svg aria-hidden="true"><use href="#i-spark"/></svg></div><h3>Standalone, relative paths</h3><p>Unzip anywhere — GitHub Pages, any static host, or straight off your phone's files. No build step, no backend, no external calls.</p></article>
 <article class="card"><div class="ic"><svg aria-hidden="true"><use href="#i-settings"/></svg></div><h3>One design system</h3><p>Tokens, system, components, animations, responsive and accessibility CSS, plus theme and navigation JS. Change the variables, keep the quality.</p></article>
 <article class="card"><div class="ic"><svg aria-hidden="true"><use href="#i-help"/></svg></div><h3>Honest labels</h3><p>Sample data says sample. The AI chat is a labelled local demo brain until you connect a cloud backend yourself. Quality numbers are targets until measured.</p></article>
+</div>
+</section>
+
+<section aria-labelledby="snapshot-h"><h2 id="snapshot-h">Ecosystem snapshot</h2>
+<div class="stats-strip" aria-label="Ecosystem snapshot statistics">
+<div class="stat"><b>88,336</b><span>Databases (main)</span></div>
+<div class="stat"><b>88,336</b><span>Databases (live shell)</span></div>
+<div class="stat"><b>92,247</b><span>Websites (main)</span></div>
+<div class="stat"><b>15,215,211</b><span>Records (main)</span></div>
+<div class="stat"><b>18</b><span>Maker templates</span></div>
+<div class="stat"><b>13</b><span>Acceptance checks</span></div>
+</div>
+<p class="snapshot-note">Verified snapshot 2026-12-21 (not live) — 88,336 databases, main and live-shell match in this snapshot; 92,247 websites and 15,215,211 records labelled main; 9 site types, 14 files per generated site, free to use.</p>
+</section>
+
+<section aria-labelledby="targets-h">
+<h2 id="targets-h">Quality targets <span class="tag">Targets, not claims</span></h2>
+<p class="muted">These are the 2030-standard targets every generated site is built toward. They are labelled targets until measured on a real device and network — this page does not claim scores it has not measured.</p>
+<div class="grid">
+<article class="card"><span class="tag">Target</span><h3>Performance</h3><p>Lighthouse Performance 95+ and Largest Contentful Paint under 2.5s on a mid-range phone. Generated sites ship zero external assets and no webfonts to make that reachable.</p></article>
+<article class="card"><span class="tag">Target</span><h3>Accessibility</h3><p>Lighthouse Accessibility 100 and WCAG 2.2 AA: skip link, landmarks, focus rings, 40px+ tap targets, reduced-motion, plain-text version of every site.</p></article>
+<article class="card"><span class="tag">Target</span><h3>Best practice &amp; SEO</h3><p>Lighthouse Best Practices and SEO 95+: title, description, Open Graph, theme-color, favicon, semantic HTML, relative paths that work anywhere.</p></article>
 </div>
 </section>
 
@@ -266,7 +283,7 @@ Exemplars inside the store: 24-point visitor audit, 10-item engineering acceptan
 <p>Signature Anything Maker 2.0 is how Muse and the system make modern top-level websites — not scrappy ones. It is a builder tool for the system, not ELF and not Singularity.</p>
 <p>Pull on demand, never dump everything in: the Skill Router picks the top skills per task from 3,440 website-build skills, templates and design-system pieces are pulled per site type, and only what the product needs ships in that product.</p>
 <p>First product built with it: <a href="https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/">ELF 2.0</a> — legal only, built from old ELF plus pieces pulled from this Maker. Builder tools stay here, not inside ELF.</p>
-<p><a href="skills-store/">Skills Store + Router</a> · <a href="kit/">Web Development Kit</a> · <a href="blueprint-maker/">Blueprint Maker</a> · <a href="pull-manifest.json">Pull manifest (JSON)</a></p>
+<p><a href="skills-store/index.html">Skills Store + Router</a> · <a href="kit/index.html">Web Development Kit</a> · <a href="blueprint-maker/index.html">Blueprint Maker</a> · <a href="pull-manifest.json">Pull manifest (JSON)</a></p>
 </section>
 <footer><div class="wrap foot-in">
 <span>Signature Anything Maker 2.0 · by Anonymous of Peace · Free to use</span>

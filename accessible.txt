@@ -1,6 +1,16 @@
 WEBSITE MAKER 2.0 — PLAIN-TEXT VERSION
 ======================================
 
+SERVICE — GENERATOR (WEBSITE MAKER)
+Give an idea. Get a website.
+You give: an idea, a name, and a type (database, calculator,
+generator, AI chat, lab, command, math, tool, or docs).
+You get: a complete standalone 2.0 website download (ZIP, 14 files)
+with a working page, design system, accessible plain text, config
+and README. No backend, no account, free to use.
+One action: open the maker, name it, pick a type, download it.
+Maker: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/
+
 WHAT IT IS
 A website maker that runs entirely in your browser. Name your site,
 pick one of 9 types (database, calculator, generator, AI chat, lab,
