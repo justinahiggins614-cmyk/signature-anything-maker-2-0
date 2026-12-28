@@ -12,6 +12,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="author" content="Anonymous of Peace">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="design-tokens.css">
 <link rel="stylesheet" href="design-system.css">
 <link rel="stylesheet" href="components.css">
@@ -316,5 +317,9 @@ Exemplars inside the store: 24-point visitor audit, 10-item engineering acceptan
 <script src="templates.js"></script>
 <script src="maker.js"></script>
 <script src="maker-ui.js"></script>
+<script>
+if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(function(){});}
+window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();var b=document.createElement("button");b.className="btn btn-primary";b.textContent="Install Maker phone app";b.onclick=function(){e.prompt();b.remove();};var c=document.querySelector(".hero-cta");if(c)c.appendChild(b);});
+</script>
 </body>
 </html>

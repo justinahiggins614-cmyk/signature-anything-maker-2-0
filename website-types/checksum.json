@@ -7,7 +7,7 @@
   "remaining": 0,
   "coveragePct": 100,
   "allDone": true,
-  "checksum": "d51b701a24140dfb",
+  "checksum": "1c439f938ecab3c4",
   "missingList": [],
   "criteria": [
     "definition",
@@ -20,6 +20,7 @@
     "honestStatus",
     "originalVersion",
     "v2Version",
-    "singularityNetworked"
+    "singularityNetworked",
+    "phoneApp"
   ]
 }

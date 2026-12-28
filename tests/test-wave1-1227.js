@@ -80,5 +80,14 @@ for(const ver of ["original","2.0"]) for(const va of ["static","dynamic"]){
 const reg=JSON.parse(fs.readFileSync(path.join(root,"website-types/singularity-registry.json"),"utf8"));
 ok(reg.entries.length===TYPES.length && reg.entries.every(e=>e.id&&e.invocation.aiRoute&&e.versions.length===4), "singularity registry entries");
 ok(bm.criteria.includes("originalVersion")&&bm.criteria.includes("singularityNetworked"), "checksum criteria include original+networked");
+
+const pf=engine.buildFiles(TYPES[0],{variant:"static",version:"original"});
+ok(pf["manifest.webmanifest"]&&pf["sw.js"]&&pf["icon.svg"]&&pf["index.html"].includes("manifest.webmanifest"),"phone app in generated package");
+const pm=JSON.parse(pf["manifest.webmanifest"]);
+ok(pm.id===TYPES[0].id+"-original-static"&&pm.display==="standalone","separate app identity per type/version");
+const pf2=engine.buildFiles(TYPES[1],{variant:"static",version:"original"});
+ok(JSON.parse(pf2["manifest.webmanifest"]).id!==pm.id&&pf2["icon.svg"]!==pf["icon.svg"],"separate icon/identity across types");
+ok(fs.existsSync(path.join(root,"manifest.webmanifest"))&&fs.existsSync(path.join(root,"sw.js")),"maker own phone app separate");
+ok(bm.criteria.includes("phoneApp"),"checksum criteria phoneApp");
 console.log(`Wave1: ${pass} passed, ${fail} failed · types ${TYPES.length} · categories ${CATEGORIES.length}`);
 process.exit(fail?1:0);
