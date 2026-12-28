@@ -3,3 +3,4 @@ Give a seed and genre (adventure, mystery, science, gentle), get an
 original five-chapter story. Same seed + genre = same story.
 Download story package ZIP or copy the text.
 By Anonymous of Peace. Free to use.
+Chapter map: visual journey nodes jump to chapters, progress bar.

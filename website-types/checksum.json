@@ -1,13 +1,13 @@
 {
   "name": "Website Types ALL-DONE bare-minimum checksum",
   "date": "2026-12-27",
-  "note": "Bare minimum: definition, doable service, static+non-static generator, AI route, accessible, downloadable, honest status, original+2.0 versions, Singularity-networked. Depth remains hourly queue.",
-  "total": 264,
-  "passed": 264,
+  "note": "Bare minimum 16 criteria per type incl codeTypes (every package emits JS+Python+API+SQL). Sectors/markets/economies past-present-future, technologies, AI-use, website-use, software/programs/code types added 2026-12-27. Depth remains hourly queue.",
+  "total": 453,
+  "passed": 453,
   "remaining": 0,
   "coveragePct": 100,
   "allDone": true,
-  "checksum": "1805e08675ae4b13",
+  "checksum": "2c622df067ae8d63",
   "missingList": [],
   "criteria": [
     "definition",
@@ -24,6 +24,7 @@
     "phoneApp",
     "ownDatabase",
     "databaseAI",
-    "database2"
+    "database2",
+    "codeTypes"
   ]
 }

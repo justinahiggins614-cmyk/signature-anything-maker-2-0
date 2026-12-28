@@ -1,5 +1,5 @@
 MAKER DATABASE 2.0 — PLAIN TEXT
-The Maker own database: 264 website-type records, 26 categories.
+The Maker own database: 453 website-type records, 35 categories.
 Database AI answers over the records locally, labeled.
 Networked to Singularity AI. Phone-app linked via Maker manifest.
 Every generated website also ships its own database.json,

@@ -2,7 +2,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Theme Maker — design a theme, download tokens</title>
 <meta name="description" content="Pick colors and radius, preview live, download theme.css and theme.json. Free to use.">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../design-tokens.css"><link rel="stylesheet" href="../design-system.css"><link rel="stylesheet" href="../components.css"><link rel="stylesheet" href="../responsive.css"><link rel="stylesheet" href="../accessibility.css"><link rel="stylesheet" href="../flagship.css"></head>
+<link rel="stylesheet" href="../design-tokens.css"><link rel="stylesheet" href="../design-system.css"><link rel="stylesheet" href="../components.css"><link rel="stylesheet" href="../responsive.css"><link rel="stylesheet" href="../accessibility.css"><link rel="stylesheet" href="../flagship.css"><link rel="stylesheet" href="../visual.css"></head>
 <body><main class="wrap" id="main">
 <p><a href="../">← Anything Maker 2.0</a> · <a href="../design-system/">Design system</a> · <a href="accessible.txt">Plain text</a></p>
 <span class="service-label">Tool · Theme maker</span>
@@ -18,8 +18,11 @@
 <div class="field"><label for="gold">Gold</label><input id="gold" type="color" value="#f6b73c"></div>
 <div class="field"><label for="text">Text</label><input id="text" type="color" value="#f4f6ff"></div>
 </div>
+<h2>Preset themes</h2><div class="preset-row" id="presets" role="group" aria-label="Preset themes"></div>
 <p><button class="btn btn-primary" type="button" id="dl">Download theme package (.zip)</button></p>
-<div id="preview" style="padding:26px;margin:16px 0"></div>
+<div class="contrast-row" id="contrast" aria-live="polite"></div>
+<div class="play-grid"><div id="preview" style="padding:26px"></div>
+<div class="phone-mock" aria-label="Phone app preview of your theme"><div class="phone-screen" id="phone-preview"></div></div></div>
 <pre id="css" class="glass panel-box" style="padding:16px;overflow:auto"></pre>
 <footer><p class="muted">By Anonymous of Peace. Free to use.</p></footer></main>
 <script src="../website-types/types-engine.js"></script><script src="theme-maker.js"></script>
@@ -30,8 +33,33 @@ function render(){cur=window.ThemeMaker.makeTheme({name:val("tname"),bg:val("bg"
 var t=cur.theme,p=document.getElementById("preview");
 p.style.background=t.bg;p.style.color=t.text;p.style.borderRadius=t.radius+"px";p.style.border="1px solid rgba(140,190,255,.3)";
 p.innerHTML='<h2 style="margin:.2em 0">'+t.name.replace(/</g,"&lt;")+'</h2><p>Glass card, gradient action, readable text.</p><div style="background:'+t.card+';border-radius:'+t.radius+'px;padding:16px"><b>Card</b><p style="color:'+t.muted+'">Muted supporting text.</p><span style="display:inline-block;padding:10px 18px;border-radius:999px;font-weight:800;color:#02081c;background:linear-gradient(120deg,'+t.accent+','+t.accent2+','+t.gold+')">Primary action</span></div>';
-document.getElementById("css").textContent=cur.css;}
+document.getElementById("css").textContent=cur.css;
+var pp=document.getElementById("phone-preview");
+pp.style.background=t.bg;pp.style.color=t.text;
+pp.innerHTML='<p style="margin:0;font-size:13px;color:'+t.muted+'">Phone app · separate install</p><h3 style="margin:.3em 0">'+t.name.replace(/</g,"&lt;")+'</h3>'
++'<svg viewBox="0 0 280 90" style="width:100%;height:auto" aria-hidden="true">'+[30,52,40,70,58].map(function(h,i){return '<rect x="'+(12+i*52)+'" y="'+(84-h)+'" width="32" height="'+h+'" rx="7" fill="'+[t.accent,t.accent2,t.gold][i%3]+'"/>';}).join("")+'</svg>'
++'<div style="background:'+t.card+';border-radius:'+t.radius+'px;padding:14px;margin:12px 0"><b>Today</b><p style="color:'+t.muted+';margin:.3em 0">Glass card in your theme.</p></div>'
++'<span style="display:block;text-align:center;padding:14px;border-radius:999px;font-weight:800;color:#02081c;background:linear-gradient(120deg,'+t.accent+','+t.accent2+','+t.gold+')">Primary action</span>';
+function lum(hex){var c=[1,3,5].map(function(i){var v=parseInt(hex.slice(i,i+2),16)/255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*c[0]+0.7152*c[1]+0.0722*c[2];}
+function ratio(a,b){var x=lum(a),y=lum(b);return (Math.max(x,y)+0.05)/(Math.min(x,y)+0.05);}
+var r1=ratio(t.text,t.bg),r2=ratio(t.text,t.card);
+function badge(label,r){var cls=r>=7?"ok":r>=4.5?"warn":"bad",word=r>=7?"AAA":r>=4.5?"AA":"below AA";
+ return '<span class="contrast-badge '+cls+'">'+label+": "+r.toFixed(2)+":1 · "+word+"</span>";}
+document.getElementById("contrast").innerHTML="<b>Contrast check:</b> "+badge("Text on background",r1)+badge("Text on card",r2)
+ +'<span class="muted">WCAG: AA needs 4.5:1, AAA 7:1.</span>';}
 ["tname","radius","bg","card","accent","accent2","gold","text"].forEach(function(id){document.getElementById(id).addEventListener("input",render);});
 document.getElementById("dl").onclick=function(){var z=window.WebsiteTypesEngine.zipFiles(cur.files);var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([z],{type:"application/zip"}));a.download="theme.zip";a.click();};
+var PRESETS=[
+ {name:"Boundless",bg:"#02081c",card:"#0a1733",accent:"#2b8cff",accent2:"#38e1ff",gold:"#f6b73c",text:"#f4f6ff"},
+ {name:"Singularity",bg:"#0b0620",card:"#1a1038",accent:"#8b5cf6",accent2:"#22d3ee",gold:"#f472b6",text:"#f5f3ff"},
+ {name:"ELF Legal",bg:"#04121a",card:"#0a2432",accent:"#14b8a6",accent2:"#38e1ff",gold:"#f6b73c",text:"#f0fdfa"},
+ {name:"Lab",bg:"#02140f",card:"#06281e",accent:"#22c55e",accent2:"#a3e635",gold:"#facc15",text:"#f0fdf4"},
+ {name:"Sunset",bg:"#1c0a12",card:"#33101f",accent:"#f97316",accent2:"#ef4444",gold:"#a855f7",text:"#fff7ed"},
+ {name:"Mono",bg:"#0a0a0b",card:"#1c1c1f",accent:"#94a3b8",accent2:"#e2e8f0",gold:"#cbd5e1",text:"#fafafa"}];
+document.getElementById("presets").innerHTML=PRESETS.map(function(p,i){
+ return '<button class="preset-btn" type="button" data-preset="'+i+'" style="background:linear-gradient(135deg,'+p.bg+','+p.card+');border-color:'+p.accent+'">'+p.name+'</button>';}).join("");
+document.querySelectorAll("[data-preset]").forEach(function(b){b.onclick=function(){var p=PRESETS[+b.dataset.preset];
+ ["bg","card","accent","accent2","gold","text"].forEach(function(k){document.getElementById(k).value=p[k];});
+ document.getElementById("tname").value=p.name;render();};});
 render();
 </script></body></html>

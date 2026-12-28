@@ -1,9 +1,11 @@
 WEBSITE TYPES UNIVERSE — PLAIN TEXT
-264 website types, 26 categories: economic, services, standards,
+453 website types, 35 categories: economic, services, standards,
 education, science, AI, tools, apps, labs, generators, story, themes,
 media, community, government, health, finance, travel, food, games,
 portfolios, news, data dashboards, future grade, data websites, and
-nothing/void. Data to services to whatever is out there.
+nothing/void, sectors and industries, markets and economies past present
+future, technologies, ways to use AI, ways to use websites, software and
+programs, code types and languages. Data to services to whatever is out there.
 Every type builds a working starter website two ways:
 Static — pure HTML/CSS/JS, runs anywhere including GitHub Pages now.
 Non-static — client app with state and local storage now, plus an
@@ -11,3 +13,6 @@ API/backend-ready spec for accounts, payments, realtime, shared data
 (needs backend deploy, labeled honestly).
 New type not listed: universal type maker creates it on the spot.
 Gaps labeled gap. By Anonymous of Peace. Free to use.
+Explorer: category chart with real counts, filter chips, sort, visual card headers.
+Every package also emits code: program.js, program.py, api-spec.json, schema.sql.
+All-done bare-minimum checksum: 453/453, 16 criteria, see checksum.json.

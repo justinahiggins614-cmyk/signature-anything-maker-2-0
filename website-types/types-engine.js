@@ -79,6 +79,23 @@
       files["backend-spec.json"]=JSON.stringify({status:"spec only — not deployed",note:"Deploy this API to enable accounts, payments, realtime and shared data. The client app works locally without it.",endpoints:[{method:"GET",path:"/api/items",purpose:"list "+type.sections[0]},{method:"POST",path:"/api/items",purpose:"create entry (auth required)"},{method:"GET",path:"/api/search?q=",purpose:"search"},{method:"POST",path:"/api/ai",purpose:"hosted AI route (server key, never in browser)"}],auth:"session or token, server-side only",storage:"database of your choice; export/import JSON kept"},null,2);
       files["app-state.js"]="/* Non-static client state: local now, API-ready. */\nwindow.WT_STATE={load:function(){try{return JSON.parse(localStorage.getItem('wt-state')||'{}');}catch(e){return{};}},save:function(s){try{localStorage.setItem('wt-state',JSON.stringify(s));}catch(e){}},apiBase:null /* set after backend deploy */};\n";
     }
+    /* Code types emitted with every package (Justin 2026-12-27: all software/programs/code types the same) */
+    files["code/program.js"]="/* "+name+" — "+type.name+" program (JavaScript). Runs in browser or Node. By Anonymous of Peace, free. */\n"
+      +"\"use strict\";\nconst SECTIONS="+JSON.stringify(type.sections)+";\n"
+      +"function serve(input){return {service:"+JSON.stringify(type.service)+",sections:SECTIONS,input:input||null,ok:true};}\n"
+      +"if(typeof module!==\"undefined\")module.exports={serve,SECTIONS};\n"
+      +"if(typeof document!==\"undefined\")console.log(serve(\"ready\"));\n";
+    files["code/program.py"]="# "+name+" — "+type.name+" program (Python). Run: python3 program.py\n"
+      +"SECTIONS="+JSON.stringify(type.sections)+"\n"
+      +"def serve(input_value=None):\n    return {'service': "+JSON.stringify(type.service)+", 'sections': SECTIONS, 'input': input_value, 'ok': True}\n"
+      +"if __name__ == '__main__':\n    print(serve('ready'))\n";
+    files["code/api-spec.json"]=JSON.stringify({name:name+" API",type:type.id,status:dynamic?"spec only — not deployed":"static, no server needed",
+      endpoints:[{method:"GET",path:"/api/items"},{method:"POST",path:"/api/items"},{method:"GET",path:"/api/search?q="},{method:"POST",path:"/api/ai"}],
+      codeTypes:["html","css","javascript","python","json","sql-ready","shell-ready"]},null,2);
+    files["code/schema.sql"]="-- "+name+" database schema (SQLite/Postgres-ready starter)\n"
+      +"CREATE TABLE IF NOT EXISTS records (id TEXT PRIMARY KEY, title TEXT NOT NULL, section TEXT, summary TEXT, status TEXT DEFAULT 'sample', created_at TEXT);\n"
+      +"CREATE INDEX IF NOT EXISTS idx_records_section ON records(section);\n";
+    files["code/README.txt"]=name+" — code package\nprogram.js: JavaScript program (browser/Node).\nprogram.py: Python program.\napi-spec.json: API contract.\nschema.sql: database schema.\nAll starter code, labeled; extend freely. By Anonymous of Peace. Free to use.\n";
     return files;
   }
 
@@ -144,7 +161,8 @@
       phoneApp:!!(sf&&sf["manifest.webmanifest"]&&sf["sw.js"]&&sf["icon.svg"]&&sf["index.html"].includes("manifest.webmanifest")),
       ownDatabase:!!(sf&&sf["database.json"]&&sf["database.json"].includes("\"records\"")),
       databaseAI:!!(sf&&sf["database.html"]&&sf["database.html"].includes("Database AI")),
-      database2:!!(sf&&sf["database.html"]&&sf["database.html"].includes("Database 2.0"))
+      database2:!!(sf&&sf["database.html"]&&sf["database.html"].includes("Database 2.0")),
+      codeTypes:!!(sf&&sf["code/program.js"]&&sf["code/program.py"]&&sf["code/api-spec.json"]&&sf["code/schema.sql"])
     };
     var missing=Object.keys(c).filter(function(k){return !c[k];});
     return {id:t.id,criteria:c,missing:missing,pass:missing.length===0};
@@ -160,7 +178,7 @@
       allDone:types.length>0&&passed===types.length,
       checksum:checksum,
       missingList:checks.filter(function(c){return !c.pass;}).map(function(c){return {id:c.id,missing:c.missing};}),
-      criteria:["definition","doableService","staticGenerator","nonStaticGenerator","aiRoute","accessibleVersion","downloadableArtifact","honestStatus","originalVersion","v2Version","singularityNetworked","phoneApp","ownDatabase","databaseAI","database2"]};
+      criteria:["definition","doableService","staticGenerator","nonStaticGenerator","aiRoute","accessibleVersion","downloadableArtifact","honestStatus","originalVersion","v2Version","singularityNetworked","phoneApp","ownDatabase","databaseAI","database2","codeTypes"]};
   }
   var api={buildFiles:buildFiles,zipFiles:zipFiles,makeType:makeType,slug:slug,checkType:checkType,bareMinimum:bareMinimum};
   root.WebsiteTypesEngine=api;

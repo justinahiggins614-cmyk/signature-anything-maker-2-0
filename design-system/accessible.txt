@@ -5,3 +5,4 @@ Pull: tokens.css, tokens.json, icons.svg from this folder.
 Rules: preserve function, original graphics only, never brands/logos,
 charts from real counts only, every button works, plain-text version.
 By Anonymous of Peace. Free to use.
+Token playground: live preview chart/component, export tokens.css/json.

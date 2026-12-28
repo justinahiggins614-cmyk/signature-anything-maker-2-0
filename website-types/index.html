@@ -2,20 +2,25 @@
 <html lang="en" data-theme="dark" data-personality="jah-n-boundless">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Website Types Universe — every type, static and non-static</title>
-<meta name="description" content="264 website types across 26 categories, data to services to nothing. Each builds a working starter site, static or non-static. Free to use.">
+<meta name="description" content="453 website types across 35 categories, data to services to nothing. Each builds a working starter site, static or non-static. Free to use.">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../design-tokens.css"><link rel="stylesheet" href="../design-system.css">
 <link rel="stylesheet" href="../components.css"><link rel="stylesheet" href="../responsive.css">
-<link rel="stylesheet" href="../accessibility.css"><link rel="stylesheet" href="../flagship.css"></head>
+<link rel="stylesheet" href="../accessibility.css"><link rel="stylesheet" href="../flagship.css"><link rel="stylesheet" href="../visual.css"></head>
 <body><main class="wrap" id="main">
 <p><a href="../">← Anything Maker 2.0</a> · <a href="accessible.txt">Plain text</a> · <a href="../design-system/">Design system</a> · <a href="../story-writer/">Story writer</a> · <a href="../theme-maker/">Theme maker</a></p>
 <span class="service-label">Generator · Website-types universe</span>
 <h1>Every website type. <span class="grad-text">Static to non-static.</span></h1>
 <p class="lede">Data websites to service websites to whatever is out there — even nothing. Pick a type, get a working starter website download. Static runs anywhere now; non-static adds app state now plus a backend-ready spec, honestly labeled. All free, Signature remakes layout/service only, never brands.</p>
 <div class="chip-row" id="counts"></div>
+<section class="viz-hero-band" aria-labelledby="cat-chart-h"><h2 id="cat-chart-h">Categories at a glance — real counts</h2>
+<p class="muted">Sectors, industries, markets and economies past, present and future; technologies; ways to use AI; ways to use websites. Tap a category to filter.</p>
+<div class="cat-chips" id="cat-chips" role="group" aria-label="Filter by category"></div>
+<div class="cat-bars" id="cat-bars"></div></section>
 <div class="grid-2">
 <div class="field"><label for="q">Search types</label><input id="q" type="search" placeholder="store, database, story, nothing…" autocomplete="off"></div>
 <div class="field"><label for="cat">Category</label><select id="cat"><option value="">All categories</option></select></div>
+<div class="field"><label for="sort">Sort</label><select id="sort"><option value="name">Name A–Z</option><option value="category">Category, then name</option><option value="kind">Kind, then name</option></select></div>
 </div>
 <p class="muted" id="shown" aria-live="polite"></p>
 <div class="type-grid" id="grid"></div>
@@ -33,7 +38,7 @@
 <section class="glass panel-box" style="padding:20px" aria-labelledby="checksum-h"><h2 id="checksum-h">All-done bare-minimum checksum</h2>
 <p class="muted">Bare minimum per type: definition, doable service, working static + non-static generator, AI route, accessible version, downloadable artifact, honest status, original + 2.0 versions, Singularity-networked. Computed live from the data. ALL DONE shows only at 100%.</p>
 <p id="checksum-out" aria-live="polite">Computing...</p>
-<p><a href="checksum.json">checksum.json</a> · <a href="singularity-registry.json">Singularity registry import (264 entries)</a></p></section>
+<p><a href="checksum.json">checksum.json</a> · <a href="singularity-registry.json">Singularity registry import (453 entries)</a></p></section>
 <footer><p class="muted">By Anonymous of Peace. Free to use. Gaps are labeled gap, never dressed as done. <a href="accessible.txt">accessible.txt</a></p></footer>
 </main>
 <script src="types-data.js"></script>
@@ -42,7 +47,19 @@
 (function(){
 "use strict";
 var types=window.WEBSITE_TYPES.slice(),cats=window.WEBSITE_CATEGORIES;
-var grid=document.getElementById("grid"),q=document.getElementById("q"),cat=document.getElementById("cat"),shown=document.getElementById("shown");
+var grid=document.getElementById("grid"),q=document.getElementById("q"),cat=document.getElementById("cat"),shown=document.getElementById("shown"),sort=document.getElementById("sort");
+var catCounts={};types.forEach(function(t){catCounts[t.category]=(catCounts[t.category]||0)+1;});
+var maxCat=Math.max.apply(null,Object.keys(catCounts).map(function(k){return catCounts[k];}));
+function hueOf(s){var h=0;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))%360;return h;}
+function typeVisual(t){var h=hueOf(t.category+t.id),bars="";for(var i=0;i<7;i++){var v=14+((h>>i)%34);bars+='<rect x="'+(14+i*26)+'" y="'+(58-v)+'" width="15" height="'+v+'" rx="4" fill="hsl('+((h+i*16)%360)+' 90% 62%)"/>';}
+return '<div class="type-visual" role="img" aria-label="Visual for '+esc(t.name)+'"><svg viewBox="0 0 360 64" preserveAspectRatio="none"><rect width="360" height="64" fill="rgba(2,8,28,.4)"/>'+bars+'<path class="viz-flowline" d="M205 48 C 250 8, 300 56, 350 18" fill="none" stroke="hsl('+h+' 95% 68%)" stroke-width="3.5" stroke-linecap="round"/><circle class="viz-node" cx="322" cy="26" r="7" fill="#f6b73c"/></svg></div>';}
+function paintCats(){
+ document.getElementById("cat-chips").innerHTML='<button class="cat-chip" type="button" data-cat="" aria-pressed="'+(!cat.value)+'">All '+types.length+'</button>'
+ +cats.map(function(c){return '<button class="cat-chip" type="button" data-cat="'+esc(c)+'" aria-pressed="'+(cat.value===c)+'">'+esc(c)+' · '+catCounts[c]+'</button>';}).join("");
+ document.getElementById("cat-bars").innerHTML=cats.slice().sort(function(a,b){return catCounts[b]-catCounts[a];}).map(function(c){
+  return '<div class="cat-bar"><button type="button" data-cat="'+esc(c)+'">'+esc(c)+'</button><div class="cat-track"><div class="cat-fill" style="width:'+Math.round(catCounts[c]/maxCat*100)+'%"></div></div><b>'+catCounts[c]+'</b></div>';}).join("");
+ document.querySelectorAll("[data-cat]").forEach(function(b){b.onclick=function(){cat.value=b.dataset.cat;paintCats();render();};});
+}
 document.getElementById("counts").innerHTML='<span class="chip"><b>'+types.length+'</b> types</span><span class="chip"><b>'+cats.length+'</b> categories</span><span class="chip"><b>2</b> variants each: static + non-static</span><span class="chip"><b>Free</b> to use</span>';
 cats.forEach(function(c){var o=document.createElement("option");o.value=c;o.textContent=c;cat.appendChild(o);});
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
@@ -57,10 +74,12 @@ function download(type,variant,version){
 function render(){
   var v=q.value.trim().toLowerCase(),c=cat.value;
   var list=types.filter(function(t){return(!c||t.category===c)&&(!v||(t.name+" "+t.category+" "+t.service+" "+t.definition).toLowerCase().indexOf(v)>-1);});
+  list.sort(function(a,b){var k=sort.value==="category"?"category":sort.value==="kind"?"kind":"name";
+    return (a[k]<b[k]?-1:a[k]>b[k]?1:(a.name<b.name?-1:1));});
   shown.textContent=list.length+" of "+types.length+" types shown.";
   grid.innerHTML=list.slice(0,120).map(function(t){
     var ex=t.example?'<a href="'+esc(t.example.url)+'">Example: '+esc(t.example.name)+'</a>':'<span class="muted">Gap: no dedicated example yet</span>';
-    return '<article class="type-card"><span class="chip">'+esc(t.category)+'</span><h3>'+esc(t.name)+'</h3><p>'+esc(t.definition)+'</p>'
+    return '<article class="type-card">'+typeVisual(t)+'<span class="chip">'+esc(t.category)+'</span><h3>'+esc(t.name)+'</h3><p>'+esc(t.definition)+'</p>'
       +'<p><b>Sections:</b> '+esc(t.sections.join(" · "))+'</p><p>'+ex+' · <a href="'+esc(t.aiRoute)+'">Ask Singularity</a></p>'
       +'<div class="row"><button class="btn btn-primary btn-sm" type="button" data-dl="'+esc(t.id)+'" data-v="static" data-ver="2.0">2.0 static (.zip)</button>'
       +'<button class="btn btn-ghost btn-sm" type="button" data-dl="'+esc(t.id)+'" data-v="dynamic" data-ver="2.0">2.0 non-static (.zip)</button>'
@@ -70,7 +89,7 @@ function render(){
   grid.querySelectorAll("[data-dl]").forEach(function(b){b.onclick=function(){
     var t=types.filter(function(x){return x.id===b.dataset.dl;})[0];if(t)download(t,b.dataset.v,b.dataset.ver);};});
 }
-q.oninput=render;cat.onchange=render;render();
+q.oninput=render;cat.onchange=function(){paintCats();render();};sort.onchange=render;paintCats();render();
 function showChecksum(){var r=window.WebsiteTypesEngine.bareMinimum(types);
 document.getElementById("checksum-out").innerHTML=(r.allDone?'<b style="font-size:22px">ALL DONE</b> - bare minimum met for all '+r.total+' types. Depth and example sites remain in the hourly queue.':'<b>'+r.remaining+' remaining</b> of '+r.total+' types below bare minimum.')
 +'<br>Coverage: <b>'+r.coveragePct+'%</b> ('+r.passed+'/'+r.total+') - Checksum: <code>'+r.checksum+'</code>'

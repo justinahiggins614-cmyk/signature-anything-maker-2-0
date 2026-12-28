@@ -2,3 +2,4 @@ THEME MAKER — PLAIN TEXT
 Pick background, card, accent, accent2, gold, text colors and corner
 radius. Preview live. Download theme.css + theme.json package.
 By Anonymous of Peace. Free to use.
+Presets, phone app preview, WCAG contrast check live.
