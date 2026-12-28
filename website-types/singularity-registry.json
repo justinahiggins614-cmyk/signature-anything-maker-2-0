@@ -1,7 +1,7 @@
 {
  "name": "Website Types — Singularity capability registry import",
  "version": "1.0",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "author": "Anonymous of Peace",
  "free": true,
  "note": "Registry-ready entries for Singularity import. Invocation = Maker generator page + AI route. Original and 2.0, static and non-static per type. Sectors/industries/markets/economies past-present-future added 2026-12-27.",
@@ -18601,6 +18601,2466 @@
    ],
    "status": "generator-live-example-gap",
    "test": "tests/test-visual-wave.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:screen-reader-first-site",
+   "name": "Screen-Reader-First Website",
+   "category": "Accessibility-First Websites",
+   "kind": "docs",
+   "description": "A screen-reader-first website: publish content structured for screen readers first, visuals second.",
+   "service": "Publish content structured for screen readers first, visuals second",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20screen-reader-first%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:plain-language-site",
+   "name": "Plain-Language Website",
+   "category": "Accessibility-First Websites",
+   "kind": "tool",
+   "description": "A plain-language website: rewrite and publish pages in plain language with reading-level checks.",
+   "service": "Rewrite and publish pages in plain language with reading-level checks",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20plain-language%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:large-print-site",
+   "name": "Large-Print Website",
+   "category": "Accessibility-First Websites",
+   "kind": "docs",
+   "description": "A large-print website: serve large-print, high-spacing pages for low-vision readers.",
+   "service": "Serve large-print, high-spacing pages for low-vision readers",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20large-print%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:high-contrast-site",
+   "name": "High-Contrast Website",
+   "category": "Accessibility-First Websites",
+   "kind": "tool",
+   "description": "A high-contrast website: serve user-chosen contrast themes that pass contrast math.",
+   "service": "Serve user-chosen contrast themes that pass contrast math",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20high-contrast%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:keyboard-only-site",
+   "name": "Keyboard-Only Website",
+   "category": "Accessibility-First Websites",
+   "kind": "tool",
+   "description": "A keyboard-only website: make every action reachable and visible by keyboard alone.",
+   "service": "Make every action reachable and visible by keyboard alone",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20keyboard-only%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:voice-control-site",
+   "name": "Voice-Control Website",
+   "category": "Accessibility-First Websites",
+   "kind": "ai",
+   "description": "A voice-control website: navigate and fill forms by voice commands on device where supported.",
+   "service": "Navigate and fill forms by voice commands on device where supported",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20voice-control%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:captions-transcripts-site",
+   "name": "Captions and Transcripts Website",
+   "category": "Accessibility-First Websites",
+   "kind": "database",
+   "description": "A captions and transcripts website: publish captioned media with searchable transcripts.",
+   "service": "Publish captioned media with searchable transcripts",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20captions%20and%20transcripts%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:reduced-motion-site",
+   "name": "Reduced-Motion Website",
+   "category": "Accessibility-First Websites",
+   "kind": "docs",
+   "description": "A reduced-motion website: serve calm pages honoring reduced-motion preferences.",
+   "service": "Serve calm pages honoring reduced-motion preferences",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20reduced-motion%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:low-bandwidth-site",
+   "name": "Low-Bandwidth Website",
+   "category": "Accessibility-First Websites",
+   "kind": "docs",
+   "description": "A low-bandwidth website: serve essential services on slow connections with tiny pages.",
+   "service": "Serve essential services on slow connections with tiny pages",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20low-bandwidth%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:one-button-site",
+   "name": "One-Button Website",
+   "category": "Accessibility-First Websites",
+   "kind": "tool",
+   "description": "A one-button website: do one clear job with a single large button, step by step.",
+   "service": "Do one clear job with a single large button, step by step",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20one-button%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:symbol-communication-site",
+   "name": "Symbol Communication Website",
+   "category": "Accessibility-First Websites",
+   "kind": "database",
+   "description": "A symbol communication website: communicate with picture symbols and text together.",
+   "service": "Communicate with picture symbols and text together",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20symbol%20communication%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:cognitive-accessibility-site",
+   "name": "Cognitive-Accessibility Website",
+   "category": "Accessibility-First Websites",
+   "kind": "tool",
+   "description": "A cognitive-accessibility website: plan calm, predictable pages with memory aids and no surprises.",
+   "service": "Plan calm, predictable pages with memory aids and no surprises",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20cognitive-accessibility%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:multilingual-service-site",
+   "name": "Multilingual Service Website",
+   "category": "Language and Region Websites",
+   "kind": "database",
+   "description": "A multilingual service website: offer the same service in many languages from one record set.",
+   "service": "Offer the same service in many languages from one record set",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20multilingual%20service%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:right-to-left-language-site",
+   "name": "Right-to-Left Language Website",
+   "category": "Language and Region Websites",
+   "kind": "docs",
+   "description": "A right-to-left language website: publish correct right-to-left layouts with mirrored navigation.",
+   "service": "Publish correct right-to-left layouts with mirrored navigation",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20right-to-left%20language%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:transliteration-site",
+   "name": "Transliteration Website",
+   "category": "Language and Region Websites",
+   "kind": "tool",
+   "description": "A transliteration website: convert text between scripts with reversible rules.",
+   "service": "Convert text between scripts with reversible rules",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20transliteration%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:dialect-archive-site",
+   "name": "Dialect Archive Website",
+   "category": "Language and Region Websites",
+   "kind": "database",
+   "description": "A dialect archive website: archive dialect words, phrases and recordings metadata.",
+   "service": "Archive dialect words, phrases and recordings metadata",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20dialect%20archive%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:regional-services-directory",
+   "name": "Regional Services Directory Website",
+   "category": "Language and Region Websites",
+   "kind": "database",
+   "description": "A regional services directory website: find local services by region, hours and eligibility notes.",
+   "service": "Find local services by region, hours and eligibility notes",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20regional%20services%20directory%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:currency-unit-region-site",
+   "name": "Currency and Units by Region Website",
+   "category": "Language and Region Websites",
+   "kind": "calculator",
+   "description": "A currency and units by region website: convert currency and units with user-entered rates, no fake live rates.",
+   "service": "Convert currency and units with user-entered rates, no fake live rates",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20currency%20and%20units%20by%20region%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:regional-holiday-calendar",
+   "name": "Regional Holiday Calendar Website",
+   "category": "Language and Region Websites",
+   "kind": "database",
+   "description": "A regional holiday calendar website: track regional holidays and closures with plain explanations.",
+   "service": "Track regional holidays and closures with plain explanations",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20regional%20holiday%20calendar%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:address-format-site",
+   "name": "Address Format by Country Website",
+   "category": "Language and Region Websites",
+   "kind": "tool",
+   "description": "A address format by country website: format and check postal addresses by country rules.",
+   "service": "Format and check postal addresses by country rules",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20address%20format%20by%20country%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:emergency-phrases-site",
+   "name": "Emergency Phrases Website",
+   "category": "Language and Region Websites",
+   "kind": "docs",
+   "description": "A emergency phrases website: show emergency phrases in the local language, offline-ready.",
+   "service": "Show emergency phrases in the local language, offline-ready",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20emergency%20phrases%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:local-language-news-site",
+   "name": "Local-Language News Website",
+   "category": "Language and Region Websites",
+   "kind": "docs",
+   "description": "A local-language news website: publish community news in the language people actually speak.",
+   "service": "Publish community news in the language people actually speak",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20local-language%20news%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:translation-memory-site",
+   "name": "Translation Memory Website",
+   "category": "Language and Region Websites",
+   "kind": "database",
+   "description": "A translation memory website: reuse approved translations consistently across pages.",
+   "service": "Reuse approved translations consistently across pages",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20translation%20memory%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:sign-language-library-site",
+   "name": "Sign-Language Video Library Website",
+   "category": "Language and Region Websites",
+   "kind": "database",
+   "description": "A sign-language video library website: catalog sign-language videos by topic with transcripts.",
+   "service": "Catalog sign-language videos by topic with transcripts",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20sign-language%20video%20library%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:spatial-room-site",
+   "name": "Spatial Room Website",
+   "category": "Emerging Formats",
+   "kind": "lab",
+   "description": "A spatial room website: arrange a service as rooms you move through, 2D fallback included.",
+   "service": "Arrange a service as rooms you move through, 2D fallback included",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20spatial%20room%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:voice-first-site",
+   "name": "Voice-First Website",
+   "category": "Emerging Formats",
+   "kind": "ai",
+   "description": "A voice-first website: run the whole service by voice with a visible transcript.",
+   "service": "Run the whole service by voice with a visible transcript",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20voice-first%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:chat-first-service-site",
+   "name": "Chat-First Service Website",
+   "category": "Emerging Formats",
+   "kind": "ai",
+   "description": "A chat-first service website: do the service inside one guided chat, forms behind it.",
+   "service": "Do the service inside one guided chat, forms behind it",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20chat-first%20service%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:agent-to-agent-site",
+   "name": "Agent-to-Agent Website",
+   "category": "Emerging Formats",
+   "kind": "command",
+   "description": "A agent-to-agent website: publish a machine-readable service other agents can call, with limits.",
+   "service": "Publish a machine-readable service other agents can call, with limits",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20agent-to-agent%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:wearable-companion-site",
+   "name": "Wearable Companion Website",
+   "category": "Emerging Formats",
+   "kind": "tool",
+   "description": "A wearable companion website: serve glanceable cards sized for watches and small screens.",
+   "service": "Serve glanceable cards sized for watches and small screens",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20wearable%20companion%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:offline-first-field-site",
+   "name": "Offline-First Field Website",
+   "category": "Emerging Formats",
+   "kind": "tool",
+   "description": "A offline-first field website: work fully offline in the field and sync later when able.",
+   "service": "Work fully offline in the field and sync later when able",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20offline-first%20field%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:qr-code-hub-site",
+   "name": "QR-Code Hub Website",
+   "category": "Emerging Formats",
+   "kind": "generator",
+   "description": "A qr-code hub website: make printable QR signs that open the right service page.",
+   "service": "Make printable QR signs that open the right service page",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20qr-code%20hub%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:printable-web-site",
+   "name": "Printable Web Website",
+   "category": "Emerging Formats",
+   "kind": "docs",
+   "description": "A printable web website: turn web pages into clean printable packets and back.",
+   "service": "Turn web pages into clean printable packets and back",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20printable%20web%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:live-data-stream-site",
+   "name": "Live Data Stream Website",
+   "category": "Emerging Formats",
+   "kind": "command",
+   "description": "A live data stream website: show streaming readings with honest stale-data labels.",
+   "service": "Show streaming readings with honest stale-data labels",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20live%20data%20stream%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:digital-twin-site",
+   "name": "Digital Twin Website",
+   "category": "Emerging Formats",
+   "kind": "lab",
+   "description": "A digital twin website: mirror a place or device state with labeled simulated sensors.",
+   "service": "Mirror a place or device state with labeled simulated sensors",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20digital%20twin%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:micro-site-card-site",
+   "name": "Micro-Site Card Website",
+   "category": "Emerging Formats",
+   "kind": "generator",
+   "description": "A micro-site card website: make one-card websites that share and load instantly.",
+   "service": "Make one-card websites that share and load instantly",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20micro-site%20card%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:ambient-display-site",
+   "name": "Ambient Display Website",
+   "category": "Emerging Formats",
+   "kind": "command",
+   "description": "A ambient display website: show calm status on a wall display, updated at a glance.",
+   "service": "Show calm status on a wall display, updated at a glance",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20ambient%20display%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:zero-counter-site",
+   "name": "Zero Counter Website",
+   "category": "Nothing and Void Depth",
+   "kind": "calculator",
+   "description": "A zero counter website: count to zero, from zero, and prove what zero means here.",
+   "service": "Count to zero, from zero, and prove what zero means here",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20zero%20counter%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:empty-state-gallery-site",
+   "name": "Empty-State Gallery Website",
+   "category": "Nothing and Void Depth",
+   "kind": "docs",
+   "description": "A empty-state gallery website: design helpful empty states instead of dead ends.",
+   "service": "Design helpful empty states instead of dead ends",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20empty-state%20gallery%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:silence-timer-site",
+   "name": "Silence Timer Website",
+   "category": "Nothing and Void Depth",
+   "kind": "tool",
+   "description": "A silence timer website: time silence, pauses and quiet with no noise added.",
+   "service": "Time silence, pauses and quiet with no noise added",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20silence%20timer%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:blank-page-studio-site",
+   "name": "Blank Page Studio Website",
+   "category": "Nothing and Void Depth",
+   "kind": "generator",
+   "description": "A blank page studio website: start from a true blank page and add only what earns its place.",
+   "service": "Start from a true blank page and add only what earns its place",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20blank%20page%20studio%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:null-database-site",
+   "name": "Null Database Website",
+   "category": "Nothing and Void Depth",
+   "kind": "database",
+   "description": "A null database website: store and query nothing, null, empty and missing as distinct values.",
+   "service": "Store and query nothing, null, empty and missing as distinct values",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20null%20database%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:void-archive-site",
+   "name": "Void Archive Website",
+   "category": "Nothing and Void Depth",
+   "kind": "database",
+   "description": "A void archive website: archive absences, gaps and things that are not there, labeled.",
+   "service": "Archive absences, gaps and things that are not there, labeled",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20void%20archive%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:negative-space-design-site",
+   "name": "Negative-Space Design Website",
+   "category": "Nothing and Void Depth",
+   "kind": "lab",
+   "description": "A negative-space design website: design with empty space as the main material.",
+   "service": "Design with empty space as the main material",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20negative-space%20design%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:absence-tracker-site",
+   "name": "Absence Tracker Website",
+   "category": "Nothing and Void Depth",
+   "kind": "tool",
+   "description": "A absence tracker website: track what is missing, overdue or not yet arrived.",
+   "service": "Track what is missing, overdue or not yet arrived",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20absence%20tracker%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:pause-breath-site",
+   "name": "Pause and Breath Website",
+   "category": "Nothing and Void Depth",
+   "kind": "tool",
+   "description": "A pause and breath website: guide pauses and breathing with a calm timer, no medical claims.",
+   "service": "Guide pauses and breathing with a calm timer, no medical claims",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20pause%20and%20breath%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:deleted-things-memorial-site",
+   "name": "Deleted-Things Memorial Website",
+   "category": "Nothing and Void Depth",
+   "kind": "docs",
+   "description": "A deleted-things memorial website: remember deleted work locally with restore notes, nothing uploaded.",
+   "service": "Remember deleted work locally with restore notes, nothing uploaded",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20deleted-things%20memorial%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:off-switch-site",
+   "name": "Off-Switch Website",
+   "category": "Nothing and Void Depth",
+   "kind": "command",
+   "description": "A off-switch website: turn services off cleanly, show what stopped, and how to restart.",
+   "service": "Turn services off cleanly, show what stopped, and how to restart",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20off-switch%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:nothing-calculator-site",
+   "name": "Nothing Calculator Website",
+   "category": "Nothing and Void Depth",
+   "kind": "calculator",
+   "description": "A nothing calculator website: calculate with zero, null and empty inputs without lying about results.",
+   "service": "Calculate with zero, null and empty inputs without lying about results",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20nothing%20calculator%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:guided-home-repair-site",
+   "name": "Guided Home Repair Website",
+   "category": "Repair and Resilience Websites",
+   "kind": "tool",
+   "description": "A guided home repair website: fix home problems step by step with photo/video intake on device.",
+   "service": "Fix home problems step by step with photo/video intake on device",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20guided%20home%20repair%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:appliance-diagnostics-site",
+   "name": "Appliance Diagnostics Website",
+   "category": "Repair and Resilience Websites",
+   "kind": "tool",
+   "description": "A appliance diagnostics website: narrow appliance faults by symptoms, sounds and error codes.",
+   "service": "Narrow appliance faults by symptoms, sounds and error codes",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20appliance%20diagnostics%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:bike-repair-site",
+   "name": "Bike Repair Website",
+   "category": "Repair and Resilience Websites",
+   "kind": "tool",
+   "description": "A bike repair website: diagnose and fix bike problems with tools-you-have paths.",
+   "service": "Diagnose and fix bike problems with tools-you-have paths",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20bike%20repair%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:car-symptom-checker-site",
+   "name": "Car Symptom Checker Website",
+   "category": "Repair and Resilience Websites",
+   "kind": "tool",
+   "description": "A car symptom checker website: sort car symptoms into drive, book, or tow-now information.",
+   "service": "Sort car symptoms into drive, book, or tow-now information",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20car%20symptom%20checker%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:leak-finder-site",
+   "name": "Leak Finder Website",
+   "category": "Repair and Resilience Websites",
+   "kind": "tool",
+   "description": "A leak finder website: find water leaks by meter, sound and shutoff tests.",
+   "service": "Find water leaks by meter, sound and shutoff tests",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20leak%20finder%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:storm-recovery-checklist-site",
+   "name": "Storm Recovery Checklist Website",
+   "category": "Repair and Resilience Websites",
+   "kind": "docs",
+   "description": "A storm recovery checklist website: recover after a storm in safe order: people, power, water, roof.",
+   "service": "Recover after a storm in safe order: people, power, water, roof",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20storm%20recovery%20checklist%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:backup-restore-site",
+   "name": "Backup and Restore Website",
+   "category": "Repair and Resilience Websites",
+   "kind": "command",
+   "description": "A backup and restore website: plan 3-2-1 backups and prove restores actually work.",
+   "service": "Plan 3-2-1 backups and prove restores actually work",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20backup%20and%20restore%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:device-revive-site",
+   "name": "Device Revive Website",
+   "category": "Repair and Resilience Websites",
+   "kind": "tool",
+   "description": "A device revive website: revive old devices with safe reset, battery and storage checks.",
+   "service": "Revive old devices with safe reset, battery and storage checks",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20device%20revive%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:spare-parts-finder-site",
+   "name": "Spare Parts Finder Website",
+   "category": "Repair and Resilience Websites",
+   "kind": "database",
+   "description": "A spare parts finder website: match spare parts by model, measurements and fit notes.",
+   "service": "Match spare parts by model, measurements and fit notes",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20spare%20parts%20finder%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:maintenance-schedule-site",
+   "name": "Maintenance Schedule Website",
+   "category": "Repair and Resilience Websites",
+   "kind": "database",
+   "description": "A maintenance schedule website: schedule home and device maintenance before things break.",
+   "service": "Schedule home and device maintenance before things break",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20maintenance%20schedule%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:outage-status-site",
+   "name": "Outage Status Website",
+   "category": "Repair and Resilience Websites",
+   "kind": "command",
+   "description": "A outage status website: track outages and restoration with user-reported status labels.",
+   "service": "Track outages and restoration with user-reported status labels",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20outage%20status%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
+   "database": {
+    "own": true,
+    "explorer": "database.html in generated package",
+    "ai": "database AI over records",
+    "network": "Singularity AI route in invocation"
+   },
+   "phoneApp": {
+    "separate": true,
+    "manifest": "manifest.webmanifest in package"
+   }
+  },
+  {
+   "id": "website-type:fix-it-clinic-site",
+   "name": "Fix-It Clinic Website",
+   "category": "Repair and Resilience Websites",
+   "kind": "database",
+   "description": "A fix-it clinic website: run a community fix-it clinic: intake, queue, outcomes.",
+   "service": "Run a community fix-it clinic: intake, queue, outcomes",
+   "inputs": [
+    "name",
+    "version: original|2.0",
+    "variant: static|dynamic"
+   ],
+   "outputs": [
+    "starter website ZIP",
+    "accessible.txt",
+    "site-config.json"
+   ],
+   "invocation": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "aiRoute": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build%20a%20fix-it%20clinic%20website%20website",
+    "example": null
+   },
+   "versions": [
+    "original-static",
+    "original-dynamic",
+    "2.0-static",
+    "2.0-dynamic"
+   ],
+   "status": "generator-live-example-gap",
+   "test": "tests/test-cover-all-1228.js",
    "database": {
     "own": true,
     "explorer": "database.html in generated package",

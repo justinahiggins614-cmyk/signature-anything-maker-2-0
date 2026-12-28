@@ -89,7 +89,7 @@ Pull manifest: https://justinahiggins614-cmyk.github.io/signature-anything-maker
 
 WAVE 1 (2026-12-27)
 Design System 2030: shared glass navy/blue/gold tokens other sites pull.
-Website Types Universe: 453 types in 35 categories, data to services
+Website Types Universe: 513 types in 40 categories, data to services
 to nothing. Each type downloads a working starter site: static version
 runs anywhere now; non-static version is a client app now plus a
 backend-ready spec, labeled. Universal type maker for new types.
@@ -101,7 +101,7 @@ VISUAL WAVE (2026-12-27)
 Studio canvas: arrange section blocks visually, drag or arrow buttons,
 download layout JSON. Template gallery: animated live mini-previews.
 Maker uses itself: live database AI, calculator, generator and AI-route demos.
-Website types now 453 in 35 categories: sectors, industries, markets and
+Website types now 513 in 40 categories: sectors, industries, markets and
 economies past/present/future; technologies; ways to use AI; ways to use
 websites; software, programs and code types. Every generated package emits
 code/program.js, code/program.py, code/api-spec.json, code/schema.sql.

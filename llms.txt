@@ -23,7 +23,7 @@ Counts: verified snapshot 2026-12-21 (not live) — 88,336 databases, main and l
 
 ## Wave 1 2026-12-27
 - Design System 2030: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/ (tokens.css, tokens.json, icons.svg pullable)
-- Website Types Universe: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/ — 453 types, 35 categories, data to services to nothing; every type static + non-static starter download; universal type maker.
+- Website Types Universe: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/ — 513 types, 40 categories, data to services to nothing; every type static + non-static starter download; universal type maker.
 - Story Writer: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/story-writer/
 - Theme Maker: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/theme-maker/
 Website Tricks Library (220 records, GitHub + free options): tricks/ original tricks/original.html database tricks/database.html

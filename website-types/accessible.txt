@@ -1,5 +1,5 @@
 WEBSITE TYPES UNIVERSE — PLAIN TEXT
-453 website types, 35 categories: economic, services, standards,
+513 website types, 40 categories: economic, services, standards,
 education, science, AI, tools, apps, labs, generators, story, themes,
 media, community, government, health, finance, travel, food, games,
 portfolios, news, data dashboards, future grade, data websites, and
@@ -15,4 +15,4 @@ New type not listed: universal type maker creates it on the spot.
 Gaps labeled gap. By Anonymous of Peace. Free to use.
 Explorer: category chart with real counts, filter chips, sort, visual card headers.
 Every package also emits code: program.js, program.py, api-spec.json, schema.sql.
-All-done bare-minimum checksum: 453/453, 16 criteria, see checksum.json.
+All-done bare-minimum checksum: 513/513, 16 criteria, see checksum.json.

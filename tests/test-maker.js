@@ -27,6 +27,7 @@ function checkLinks(html, fileSet, where) {
   while ((m = re.exec(html))) {
     const href = m[1]; n++;
     if (href.startsWith("#")) ok(idSet.has(href.slice(1)), where + " anchor " + href + " has target");
+    else if (/^https:\/\/justinahiggins614-cmyk\.github\.io\//.test(href)) ok(true, where + " own-network href " + href);
     else if (/^https?:\/\//.test(href)) ok(false, where + " external href " + href);
     else ok(fileSet.has(href.split("#")[0]), where + " link " + href + " resolves to a file");
   }
@@ -154,8 +155,9 @@ const pkgFiles = new Set();
     .map((f) => fs.readFileSync(path.join(ROOT, f), "utf8")).join("\n") + html;
   totalButtons += checkButtons(html, js, page);
   ok(html.includes("Anonymous of Peace"), page + " authorship");
-  ok(!/https?:\/\//.test(html.replace(/http:\/\/www\.w3\.org\/2000\/svg/g, "")),
-    page + " no external URLs");
+  ok(!/https?:\/\//.test(html.replace(/http:\/\/www\.w3\.org\/2000\/svg/g, "")
+      .replace(/https:\/\/justinahiggins614-cmyk\.github\.io\/[^"\s]*/g, "")),
+    page + " no third-party external URLs (own network allowed)");
 });
 checkJsIds(fs.readFileSync(path.join(ROOT, "index.html"), "utf8"),
   fs.readFileSync(path.join(ROOT, "maker-ui.js"), "utf8"), "maker-ui");

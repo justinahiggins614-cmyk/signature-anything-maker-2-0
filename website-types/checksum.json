@@ -1,13 +1,13 @@
 {
   "name": "Website Types ALL-DONE bare-minimum checksum",
-  "date": "2026-12-27",
-  "note": "Bare minimum 16 criteria per type incl codeTypes (every package emits JS+Python+API+SQL). Sectors/markets/economies past-present-future, technologies, AI-use, website-use, software/programs/code types added 2026-12-27. Depth remains hourly queue.",
-  "total": 453,
-  "passed": 453,
+  "date": "2026-12-28",
+  "note": "Bare minimum 16 criteria per type incl codeTypes (every package emits JS+Python+API+SQL). Cover-all 2026-12-28 added 60 types / 5 categories: accessibility-first, language and region, emerging formats, nothing and void depth, repair and resilience. Example sites and bespoke depth remain daily queue; backend spec-only labeled.",
+  "total": 513,
+  "passed": 513,
   "remaining": 0,
   "coveragePct": 100,
   "allDone": true,
-  "checksum": "2c622df067ae8d63",
+  "checksum": "1c021e673b713c90",
   "missingList": [],
   "criteria": [
     "definition",

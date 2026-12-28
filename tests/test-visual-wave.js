@@ -12,8 +12,8 @@ const {TYPES, CATEGORIES} = require(path.join(root, "website-types/types-data.js
 const engine = require(path.join(root, "website-types/types-engine.js"));
 const canvas = require(path.join(root, "studio-canvas.js"));
 
-ok(TYPES.length === 453, "453 types: " + TYPES.length);
-ok(CATEGORIES.length === 35, "35 categories: " + CATEGORIES.length);
+ok(TYPES.length === 513, "513 types: " + TYPES.length);
+ok(CATEGORIES.length === 40, "40 categories: " + CATEGORIES.length);
 for (const c of ["Sectors & Industries","Markets & Economies","Past Economies & Industries",
   "Future Economies & Industries","Technologies","Ways To Use AI","Ways To Use Websites",
   "Software & Programs","Code Types & Languages"])
@@ -37,12 +37,12 @@ ok(engine.zipFiles(sample).length > 500, "zip with code non-trivial");
 
 /* checksum recount, 16 criteria incl codeTypes */
 const r = engine.bareMinimum(TYPES);
-ok(r.allDone && r.passed === 453 && r.coveragePct === 100, "checksum ALL DONE 453/453");
+ok(r.allDone && r.passed === 513 && r.coveragePct === 100, "checksum ALL DONE 513/513");
 ok(r.criteria.length === 16 && r.criteria.includes("codeTypes"), "16 criteria incl codeTypes");
 const cs = JSON.parse(read("website-types/checksum.json"));
-ok(cs.total === 453 && cs.passed === 453 && cs.checksum === r.checksum, "checksum.json matches recomputed: " + cs.checksum);
+ok(cs.total === 513 && cs.passed === 513 && cs.checksum === r.checksum, "checksum.json matches recomputed: " + cs.checksum);
 const reg = JSON.parse(read("website-types/singularity-registry.json"));
-ok(reg.entries.length === 453, "singularity registry 453 entries");
+ok(reg.entries.length === 513, "singularity registry 513 entries");
 
 /* canvas logic */
 let layout = canvas.createLayout();
@@ -63,11 +63,11 @@ ok(canvas.miniSvg("hero", 212).includes("<svg") && canvas.miniSvg("x", 1) !== ca
 
 /* pages: visuals first-class, no text-only sections */
 const home = read("index.html");
-for (const s of ["visual.css","studio-canvas.js","block-palette","canvas-stage","dogfood","dog-db-out","dog-gen","dog-ai-go","453","35"])
+for (const s of ["visual.css","studio-canvas.js","block-palette","canvas-stage","dogfood","dog-db-out","dog-gen","dog-ai-go","513","40"])
   ok(home.includes(s), "home has " + s);
 ok(home.includes('id="builder"') && home.includes('id="btn-zip"') && home.includes('id="gallery"'), "builder/gallery preserved");
 const wt = read("website-types/index.html");
-for (const s of ["visual.css","cat-bars","cat-chips","typeVisual","sort","453","checksum"])
+for (const s of ["visual.css","cat-bars","cat-chips","typeVisual","sort","513","checksum"])
   ok(wt.includes(s), "website-types has " + s);
 const ds = read("design-system/index.html");
 for (const s of ["visual.css","p-accent","p-preview","p-dl-css","p-dl-json","Token playground"])
