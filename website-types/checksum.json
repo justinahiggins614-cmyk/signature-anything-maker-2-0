@@ -1,13 +1,13 @@
 {
   "name": "Website Types ALL-DONE bare-minimum checksum",
   "date": "2026-12-27",
-  "note": "Bare minimum only: definition, doable service, working static+non-static generator, AI route, accessible version, downloadable artifact, honest status. Depth/example sites remain hourly queue.",
+  "note": "Bare minimum: definition, doable service, static+non-static generator, AI route, accessible, downloadable, honest status, original+2.0 versions, Singularity-networked. Depth remains hourly queue.",
   "total": 264,
   "passed": 264,
   "remaining": 0,
   "coveragePct": 100,
   "allDone": true,
-  "checksum": "846ff4badfd26a1f",
+  "checksum": "d51b701a24140dfb",
   "missingList": [],
   "criteria": [
     "definition",
@@ -17,6 +17,9 @@
     "aiRoute",
     "accessibleVersion",
     "downloadableArtifact",
-    "honestStatus"
+    "honestStatus",
+    "originalVersion",
+    "v2Version",
+    "singularityNetworked"
   ]
 }

@@ -72,5 +72,13 @@ const added = engine.bareMinimum(TYPES.concat([engine.makeType("Test Type","New"
 ok(added.total===TYPES.length+1 && added.checksum!==bm.checksum, "checksum changes when type added");
 const cj = JSON.parse(fs.readFileSync(path.join(root,"website-types/checksum.json"),"utf8"));
 ok(cj.checksum===bm.checksum && cj.allDone===true, "checksum.json matches computed");
+
+for(const ver of ["original","2.0"]) for(const va of ["static","dynamic"]){
+  const f=engine.buildFiles(TYPES[0],{variant:va,version:ver});
+  ok(f["index.html"].includes(ver==="original"?"Original version":"2.0 version"), ver+" "+va+" version");
+}
+const reg=JSON.parse(fs.readFileSync(path.join(root,"website-types/singularity-registry.json"),"utf8"));
+ok(reg.entries.length===TYPES.length && reg.entries.every(e=>e.id&&e.invocation.aiRoute&&e.versions.length===4), "singularity registry entries");
+ok(bm.criteria.includes("originalVersion")&&bm.criteria.includes("singularityNetworked"), "checksum criteria include original+networked");
 console.log(`Wave1: ${pass} passed, ${fail} failed · types ${TYPES.length} · categories ${CATEGORIES.length}`);
 process.exit(fail?1:0);
