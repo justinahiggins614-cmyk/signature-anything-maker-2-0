@@ -1,0 +1,25 @@
+{
+ "name": "Website Tricks bare-minimum checksum",
+ "date": "2026-12-28",
+ "total": 220,
+ "passed": 220,
+ "coveragePct": 100,
+ "allDone": true,
+ "checksum": "babb0484b9ddcb0a",
+ "criteria": [
+  "trick",
+  "category",
+  "why",
+  "how",
+  "freeOption",
+  "limits",
+  "source",
+  "status",
+  "original",
+  "v2",
+  "database",
+  "databaseAI",
+  "phoneApp",
+  "templateApplied"
+ ]
+}

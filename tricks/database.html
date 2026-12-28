@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Website Tricks Database + AI</title><meta name="description" content="Website Tricks Database + AI — free, by Anonymous of Peace."><meta name="theme-color" content="#02081c">
+<link rel="icon" href="../favicon.svg"><link rel="manifest" href="manifest.webmanifest"><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:radial-gradient(1000px 500px at 80% -10%,#123a7a,#02081c 60%);color:#eaf2ff;min-height:100vh}
+.wrap{max-width:1100px;margin:auto;padding:20px}h1{font-size:clamp(30px,6vw,54px);line-height:1.05}.grad{background:linear-gradient(90deg,#38e1ff,#2b8cff,#f6b73c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card{background:rgba(16,38,84,.55);border:1px solid rgba(127,180,255,.35);border-radius:18px;padding:18px;backdrop-filter:blur(8px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}input,select,textarea{width:100%;padding:12px;border-radius:12px;border:1px solid #2b8cff;background:#04122e;color:#fff;font-size:16px}
+button{background:linear-gradient(90deg,#2b8cff,#38e1ff);border:0;border-radius:999px;padding:12px 20px;font-weight:800;cursor:pointer;min-height:48px}
+a{color:#38e1ff}.muted{color:#a9c3e8}.bar{height:14px;border-radius:99px;background:linear-gradient(90deg,#2b8cff,#f6b73c)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style></head><body><main class="wrap"><p><a href="index.html">← Tricks 2.0</a> · <a href="../database/">Maker database</a></p>
+<h1>Tricks Database <span class="grad">+ Database AI</span></h1>
+<p>Own database: 220 public-research trick records + Signature template application. Database 2.0 explorer below; ask the database AI, answers cite record ids, honest miss routes to the trick maker.</p>
+<div class="card"><label>Ask the database<input id="q" placeholder="how do I host free on github?"></label><button id="ask">Ask</button><div id="out"></div></div>
+<script src="tricks-data.js"></script><script>
+document.getElementById('ask').onclick=function(){var q=document.getElementById('q').value.toLowerCase().split(/\W+/).filter(function(w){return w.length>2});
+var hits=window.TRICKS.records.map(function(r){var s=0;q.forEach(function(w){if(JSON.stringify(r).toLowerCase().indexOf(w)>-1)s++});return[r,s]}).filter(function(x){return x[1]>0}).sort(function(a,b){return b[1]-a[1]}).slice(0,6);
+document.getElementById('out').innerHTML=hits.length?hits.map(function(x){return '<p><b>['+x[0].id+'] '+x[0].trick+'</b> — '+x[0].how+' Free: '+x[0].freeOption+'</p>'}).join(''):'<p>Honest miss — no record matches. Use the trick maker on the library page to create it.</p>'};
+</script>
+<footer class="muted"><p>By Anonymous of Peace · Free to use · <a href="../">Anything Maker 2.0</a> · <a href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/">Singularity Brain</a> · <a href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/">Boundless Upgrades</a></p></footer></main></body></html>

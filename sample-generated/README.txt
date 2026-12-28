@@ -41,6 +41,26 @@ JAH-N Boundless Ecosystem by default (navy/blue/gold, infinity
 logo/favicon, orbit hero, bento cards, snapshot-labelled stats).
 Personality: jah-n-boundless. Change it in site-config.json.
 
+2.0 UPDATE TEMPLATE v2.1 — WEBSITE TRICKS AUTO-APPLIED
+- github-pages-ready relative paths
+- enforced-https host note
+- sitemap/canonical/robots checklist
+- prerendered real HTML
+- structured-data ready
+- performance budget
+- transform/opacity animation
+- lazy media
+- reduced-motion
+- accessibility landmarks/focus
+- seo title/description/OG
+- pwa manifest ready
+- mobile-first breakpoints
+- no secrets in public source
+- plain-text version
+- free-stack plan
+Full library (220 tricks, GitHub + free options): tricks/ in Anything Maker 2.0.
+Update path: regenerate with Maker to pick up new template tricks; your content/config carry over.
+
 HONEST LABELS
 Sample data is labelled sample. Any AI chat here is a local
 demo brain unless you connect a cloud backend yourself; nothing here

@@ -1,0 +1,32 @@
+{
+ "name": "Website Tricks + Free Stack \u2014 Singularity registry import",
+ "date": "2026-12-28",
+ "author": "Anonymous of Peace",
+ "entries": [
+  {
+   "id": "website-tricks",
+   "name": "Website Tricks Library",
+   "kind": "database",
+   "records": 220,
+   "url": "tricks/",
+   "original": "tricks/original.html",
+   "database": "tricks/database.html",
+   "aiRoute": "tricks database AI",
+   "phoneApp": "tricks/manifest.webmanifest"
+  },
+  {
+   "id": "free-stack",
+   "name": "Free Stack Builder",
+   "kind": "generator",
+   "url": "free-stack/",
+   "original": "free-stack/original.html",
+   "phoneApp": "free-stack/manifest.webmanifest"
+  },
+  {
+   "id": "template-2.1-tricks",
+   "name": "2.0 Update Template v2.1 tricks auto-apply",
+   "kind": "generator",
+   "url": "./"
+  }
+ ]
+}

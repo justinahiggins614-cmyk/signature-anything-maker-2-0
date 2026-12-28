@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Stack Builder — Original</title><meta name="description" content="Free Stack Builder — Original — free, by Anonymous of Peace."><meta name="theme-color" content="#02081c">
+<link rel="icon" href="../favicon.svg"><link rel="manifest" href="manifest.webmanifest"><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:radial-gradient(1000px 500px at 80% -10%,#123a7a,#02081c 60%);color:#eaf2ff;min-height:100vh}
+.wrap{max-width:1100px;margin:auto;padding:20px}h1{font-size:clamp(30px,6vw,54px);line-height:1.05}.grad{background:linear-gradient(90deg,#38e1ff,#2b8cff,#f6b73c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card{background:rgba(16,38,84,.55);border:1px solid rgba(127,180,255,.35);border-radius:18px;padding:18px;backdrop-filter:blur(8px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}input,select,textarea{width:100%;padding:12px;border-radius:12px;border:1px solid #2b8cff;background:#04122e;color:#fff;font-size:16px}
+button{background:linear-gradient(90deg,#2b8cff,#38e1ff);border:0;border-radius:999px;padding:12px 20px;font-weight:800;cursor:pointer;min-height:48px}
+a{color:#38e1ff}.muted{color:#a9c3e8}.bar{height:14px;border-radius:99px;background:linear-gradient(90deg,#2b8cff,#f6b73c)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style></head><body><main class="wrap"><p><a href="../">← Maker</a> · <a href="../tricks/">Website Tricks</a> · <a href="index.html">2.0</a> · <a href="accessible.txt">Plain text</a></p>
+<h1>Free Stack <span class="grad">Builder — Original</span></h1>
+<p>Give a site type → get a GitHub + free-services stack plan at $0, honest limits included. Free tiers change — verify before relying.</p>
+<div class="card"><label>Site type<select id="t">
+<option>Portfolio / personal</option><option>Business / service</option><option>Blog / docs</option><option>Database / catalog</option><option>AI chat / tool</option><option>Store (free to use)</option><option>Community</option><option>Game / lab</option></select></label>
+<label>Visitors per month<input id="v" type="number" value="1000"></label>
+<label>Pages<input id="p" type="number" value="20"></label>
+<button id="go">Build my free stack</button> <button id="dl">Download plan (.txt)</button>
+<div id="out" style="margin-top:14px"></div></div>
+<script>
+var plan='';
+function build(){var t=document.getElementById('t').value,v=+document.getElementById('v').value||0,p=+document.getElementById('p').value||0;
+var rows=[['Hosting','GitHub Pages (public repo, HTTPS, CDN)','Static only; size/bandwidth limits'],
+['Deploy','GitHub Actions on push + link/test checks','Free minutes; private repos limited'],
+['Domain','username.github.io free; custom domain optional paid','Domain itself is not free'],
+['Data','JSON files in repo + client search','Shard big data; no server queries'],
+['Forms','Free form endpoint or GitHub Issue forms','Quotas/spam; never passwords'],
+['Analytics','Privacy analytics free tier + Search Console','Limits change; consent rules'],
+['Media','SVG/canvas originals, WebP, lazy load','Licence-check assets'],
+['AI','On-device solver first; cloud labelled when wired','No fake cloud model'],
+['Offline','PWA manifest + service worker','Cache version discipline'],
+['Backup','Git history + export ZIP','Keep exports off-repo too']];
+var cost=0, warn=v>100000?'High traffic: watch Pages bandwidth limits, consider Cloudflare Pages free tier.':'Within typical free-tier comfort; verify current limits.';
+plan='FREE STACK PLAN — '+t+'\nVisitors/mo '+v+' · Pages '+p+' · Cost $'+cost+'/mo (free tiers, verify limits)\n'+warn+'\n\n'+rows.map(function(r){return r[0]+': '+r[1]+' | Limits: '+r[2]}).join('\n')+'\n\nBy Anonymous of Peace. Free to use.';
+document.getElementById('out').innerHTML='<p><b>Cost: $0/mo</b> on free tiers. '+warn+'</p>'+rows.map(function(r){return '<div class="card" style="margin:8px 0"><b>'+r[0]+'</b>: '+r[1]+'<br><span class="muted">Limits: '+r[2]+'</span></div>'}).join('')}
+document.getElementById('go').onclick=build;build();
+document.getElementById('dl').onclick=function(){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([plan],{type:'text/plain'}));a.download='free-stack-plan.txt';a.click()};
+</script>
+<footer class="muted"><p>By Anonymous of Peace · Free to use · <a href="../">Anything Maker 2.0</a> · <a href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/">Singularity Brain</a> · <a href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/">Boundless Upgrades</a></p></footer></main></body></html>

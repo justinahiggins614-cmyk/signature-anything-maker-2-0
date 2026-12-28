@@ -1,0 +1,16 @@
+const fs=require('fs'),path=require('path');const R=path.join(__dirname,'..');
+let pass=0,fail=0;const ok=(c,m)=>{c?pass++:(fail++,console.log('FAIL',m))};
+const d=JSON.parse(fs.readFileSync(R+'/tricks/tricks-data.json'));
+ok(d.records.length>=200,'220 records '+d.records.length);
+ok(d.categories.length===20,'20 categories');
+ok(d.records.every(r=>r.trick&&r.why&&r.how&&r.freeOption&&r.limits&&r.source&&r.status),'all fields');
+ok(new Set(d.records.map(r=>r.id)).size===d.records.length,'unique ids');
+const chk=JSON.parse(fs.readFileSync(R+'/tricks/checksum.json'));
+ok(chk.allDone&&chk.passed===chk.total,'checksum 100%');
+['tricks/index.html','tricks/original.html','tricks/database.html','tricks/accessible.txt','tricks/manifest.webmanifest','free-stack/index.html','free-stack/original.html','free-stack/accessible.txt','free-stack/manifest.webmanifest','tricks/registry.json'].forEach(f=>ok(fs.existsSync(R+'/'+f),f));
+const maker=fs.readFileSync(R+'/maker.js','utf8');
+ok(maker.includes('templateVersion: "2.1-tricks"'),'template v2.1');
+ok(maker.includes('tricksApplied'),'tricks auto-apply');
+ok(fs.readFileSync(R+'/index.html','utf8').includes('tricks/'),'homepage links tricks');
+ok(fs.readFileSync(R+'/tricks/index.html','utf8').includes('technological-singularity-2-0/brain/'),'links Singularity brain');
+console.log(`tricks tests ${pass}/${pass+fail}`);process.exit(fail?1:0);
