@@ -138,8 +138,15 @@ try {
 } catch (e) { ok(false, "system unzip -t failed: " + e.message); }
 
 /* 7. Maker pages themselves: links, buttons, ids */
-const pkgFiles = new Set(fs.readdirSync(ROOT));
-["skills-store/index.html","skills-store/accessible.txt"].forEach((f)=>{ if(fs.existsSync(path.join(ROOT,f))) pkgFiles.add(f); });
+const pkgFiles = new Set();
+(function walk(dir, rel) {
+  fs.readdirSync(dir, { withFileTypes: true }).forEach((e) => {
+    if (e.name === ".git" || e.name === "sample-generated") return;
+    const r = rel ? rel + "/" + e.name : e.name;
+    if (e.isDirectory()) { pkgFiles.add(r + "/"); walk(path.join(dir, e.name), r); }
+    else pkgFiles.add(r);
+  });
+})(ROOT, "");
 ["index.html", "design-preview.html"].forEach((page) => {
   const html = fs.readFileSync(path.join(ROOT, page), "utf8");
   totalLinks += checkLinks(html, pkgFiles, page);

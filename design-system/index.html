@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-personality="jah-n-boundless">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Signature Design System 2030 — pull it into any site</title>
+<meta name="description" content="Shared 2030 design system: navy/blue/gold glass tokens, components, motion, mobile rules. Free to use, other sites pull it on demand.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../design-tokens.css"><link rel="stylesheet" href="../design-system.css">
+<link rel="stylesheet" href="../components.css"><link rel="stylesheet" href="../responsive.css">
+<link rel="stylesheet" href="../accessibility.css"><link rel="stylesheet" href="../flagship.css"></head>
+<body><main class="wrap" id="main">
+<p><a href="../">← Anything Maker 2.0</a> · <a href="accessible.txt">Plain text</a> · <a href="../design-preview.html">Live design preview</a></p>
+<span class="service-label">Design system · 2030 flagship standard</span>
+<h1>One system. <span class="grad-text">Every site shines.</span></h1>
+<p class="lede">Give a site these tokens and components; get a premium future-grade product — glass dashboards, navy/blue/gold, original graphics, charts from real counts, mobile-first. Shared language, own identity per product. Free to use.</p>
+<div class="chip-row"><span class="chip"><b>Pull:</b> tokens.css</span><span class="chip"><b>Pull:</b> tokens.json</span><span class="chip"><b>Pull:</b> icons.svg</span><span class="chip"><b>Rule:</b> preserve function</span><span class="chip"><b>Rule:</b> no brands/logos</span></div>
+<p><a class="btn btn-primary" href="tokens.css" download>Download tokens.css</a>
+<a class="btn btn-ghost" href="tokens.json" download>Download tokens.json</a>
+<a class="btn btn-ghost" href="icons.svg" download>Download icons.svg</a></p>
+
+<section><h2>Color &amp; glass</h2><div class="token-grid" id="swatches"></div></section>
+
+<section><h2>Original graphics</h2>
+<div class="studio-visual" role="img" aria-label="Original network diagram: Signature seed at center connected to Maker, Singularity, databases, generators, calculators and ELF">
+<svg viewBox="0 0 720 300"><defs><linearGradient id="dg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2b8cff"/><stop offset=".55" stop-color="#38e1ff"/><stop offset="1" stop-color="#f6b73c"/></linearGradient></defs>
+<g stroke="rgba(56,225,255,.45)" stroke-width="2"><path d="M360 150L110 60M360 150L110 240M360 150L610 60M360 150L610 240M360 150L360 40M360 150L360 262"/></g>
+<g font-family="system-ui" font-size="15" fill="#f4f6ff" text-anchor="middle">
+<circle cx="360" cy="150" r="42" fill="rgba(43,140,255,.25)" stroke="url(#dg)" stroke-width="3"/><text x="360" y="146">Signature</text><text x="360" y="166">Seed</text>
+<g fill="rgba(255,255,255,.07)" stroke="rgba(140,190,255,.4)"><rect x="40" y="36" width="140" height="48" rx="14"/><rect x="40" y="216" width="140" height="48" rx="14"/><rect x="540" y="36" width="140" height="48" rx="14"/><rect x="540" y="216" width="140" height="48" rx="14"/><rect x="290" y="16" width="140" height="48" rx="14"/><rect x="290" y="238" width="140" height="48" rx="14"/></g>
+<text x="110" y="65">Maker</text><text x="110" y="245">Databases</text><text x="610" y="65">Singularity</text><text x="610" y="245">ELF</text><text x="360" y="45">Generators</text><text x="360" y="267">Calculators</text></g></svg></div>
+<p><img src="icons.svg" alt="Original Signature icon set: infinity, globe, module, chart, diamond, network" style="max-width:480px;width:100%"></p></section>
+
+<section><h2>Components &amp; rules</h2><div class="studio-strip">
+<article class="studio-card"><h3>Glass panels</h3><p>Translucent cards, 16px blur, hairline blue borders, deep shadow. Content first, glow second.</p></article>
+<article class="studio-card"><h3>Type hierarchy</h3><p>System fonts only (fast, no webfonts). Hero clamp 34–58px, tight tracking, gradient on the key phrase only.</p></article>
+<article class="studio-card"><h3>Motion</h3><p>180/260/380ms with one ease. Hover lift, reveal on scroll, orbit canvas. Reduced-motion always respected.</p></article>
+<article class="studio-card"><h3>Mobile-first</h3><p>44px tap targets, no horizontal overflow, sticky preview becomes stacked, charts scale, text readable.</p></article>
+<article class="studio-card"><h3>Honest visuals</h3><p>Charts from real counts only. Generated imagery is illustration, never fake screenshots or fake stats.</p></article>
+<article class="studio-card"><h3>Own identity</h3><p>Seven personalities share the system: Boundless, Singularity, ELF, Lab, Sunset, Forest, Mono.</p></article>
+</div></section>
+
+<section><h2>Before / after evidence</h2>
+<p class="muted">Before: baseline commit ab492f6 — service-first hero, orbit canvas, bento gallery, tokens in design-tokens.css (31 lines). After (this wave): flagship.css glass layer, studio strip with real-count chips, design-system package (tokens.css/json, icons.svg), website-types universe, story writer, theme maker. Function preserved: builder, templates, acceptance, ZIP — all suites re-run, results in the completion report. Screenshot proof is Justin's phone verdict; this page does not claim it.</p></section>
+<footer><p class="muted">By Anonymous of Peace. Free to use. <a href="accessible.txt">accessible.txt</a></p></footer>
+</main>
+<script>
+var cols=[["bg","#02081c"],["bg2","#06122e"],["card","#0a1733"],["accent","#2b8cff"],["accent2","#38e1ff"],["gold","#f6b73c"],["ok","#34d399"],["text","#f4f6ff"]];
+document.getElementById("swatches").innerHTML=cols.map(function(c){return '<div><div class="swatch" style="background:'+c[1]+'"></div><p><b>'+c[0]+'</b><br><span class="muted">'+c[1]+'</span></p></div>';}).join("");
+</script></body></html>

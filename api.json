@@ -3,7 +3,7 @@
   "author": "Anonymous of Peace",
   "free": true,
   "free_label": "free to use, no payment needed",
-  "updated": "2026-12-21",
+  "updated": "2026-12-27",
   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
   "plain_text": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/accessible.txt",
   "llms": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/llms.txt",
@@ -25,10 +25,20 @@
   "acceptance_checks": 13,
   "snapshot": {
     "date": "2026-12-21",
-    "label": "Verified snapshot 2026-12-21 (not live) — main and live-shell match",
+    "label": "Verified snapshot 2026-12-21 (not live) \u2014 main and live-shell match",
     "databases_main": 88336,
     "databases_live_shell": 88336,
     "websites_main": 92247,
     "records_main": 15215211
-  }
+  },
+  "design_system": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/",
+  "website_types": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+  "website_types_count": 264,
+  "website_type_categories": 26,
+  "website_types_variants": [
+    "static",
+    "non-static"
+  ],
+  "story_writer": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/story-writer/",
+  "theme_maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/theme-maker/"
 }

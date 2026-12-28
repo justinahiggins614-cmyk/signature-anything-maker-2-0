@@ -1,0 +1,23 @@
+/* Maker 2030 flagship layer — glass dashboards, navy/blue/gold, original.
+   Additive only: preserves every existing function and route. */
+:root{--glass:rgba(255,255,255,.055);--glass-line:rgba(140,190,255,.22);--glow:0 0 0 1px rgba(56,225,255,.12),0 24px 60px rgba(0,0,0,.5)}
+body{background:radial-gradient(1100px 520px at 85% -10%,rgba(43,140,255,.28),transparent 60%),radial-gradient(800px 420px at -10% 20%,rgba(246,183,60,.10),transparent 55%),linear-gradient(180deg,var(--bg2,#06122e),var(--bg,#02081c) 40%)}
+.hero h1{letter-spacing:-.02em}
+.studio-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:26px 0}
+.studio-card{background:var(--glass);border:1px solid var(--glass-line);border-radius:20px;padding:20px;backdrop-filter:blur(16px);box-shadow:var(--glow);transition:transform .26s cubic-bezier(.22,.8,.28,1),border-color .26s}
+.studio-card:hover{transform:translateY(-3px);border-color:rgba(56,225,255,.55)}
+.studio-card h3{margin:.4em 0}.studio-card p{color:var(--muted)}
+.studio-card a{font-weight:800}
+.studio-visual{border:1px solid var(--glass-line);border-radius:22px;background:linear-gradient(160deg,rgba(43,140,255,.16),rgba(2,8,28,.65));padding:18px;box-shadow:var(--glow)}
+.studio-visual svg{width:100%;height:auto;display:block}
+.chip-row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.chip{border:1px solid var(--glass-line);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700;color:var(--muted)}
+.chip b{color:var(--text)}
+.type-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:18px 0}
+.type-card{background:var(--glass);border:1px solid var(--glass-line);border-radius:18px;padding:16px;backdrop-filter:blur(14px)}
+.type-card h3{margin:.2em 0}.type-card p{color:var(--muted);font-size:14px}
+.type-card .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.swatch{height:54px;border-radius:12px;border:1px solid var(--glass-line)}
+.token-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
+@media (prefers-reduced-motion:reduce){.studio-card{transition:none}.studio-card:hover{transform:none}}
+@media (max-width:640px){.studio-card,.type-card{padding:16px}}

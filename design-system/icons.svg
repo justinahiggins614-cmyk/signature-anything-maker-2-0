@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 40" role="img" aria-label="Original Signature icon set">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2b8cff"/><stop offset=".55" stop-color="#38e1ff"/><stop offset="1" stop-color="#f6b73c"/></linearGradient></defs>
+<g fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round">
+<path d="M6 20c0-5 3-8 7-8 6 0 8 16 14 16 4 0 7-3 7-8s-3-8-7-8c-6 0-8 16-14 16-4 0-7-3-7-8z"/>
+<circle cx="62" cy="20" r="12"/><path d="M62 8v24M50 20h24"/>
+<rect x="88" y="8" width="24" height="24" rx="6"/><path d="M96 20h8M100 16v8"/>
+<path d="M128 32V18M140 32V10M152 32V24"/>
+<path d="M172 8l14 12-14 12-14-12z"/>
+<circle cx="214" cy="20" r="5" fill="url(#g)" stroke="none"/><circle cx="196" cy="10" r="3"/><circle cx="232" cy="10" r="3"/><circle cx="196" cy="32" r="3"/><circle cx="232" cy="32" r="3"/><path d="M199 12l11 5M229 12l-11 5M199 30l11-7M229 30l-11-7"/>
+</g></svg>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-personality="jah-n-boundless">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Website Types Universe — every type, static and non-static</title>
+<meta name="description" content="264 website types across 26 categories, data to services to nothing. Each builds a working starter site, static or non-static. Free to use.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../design-tokens.css"><link rel="stylesheet" href="../design-system.css">
+<link rel="stylesheet" href="../components.css"><link rel="stylesheet" href="../responsive.css">
+<link rel="stylesheet" href="../accessibility.css"><link rel="stylesheet" href="../flagship.css"></head>
+<body><main class="wrap" id="main">
+<p><a href="../">← Anything Maker 2.0</a> · <a href="accessible.txt">Plain text</a> · <a href="../design-system/">Design system</a> · <a href="../story-writer/">Story writer</a> · <a href="../theme-maker/">Theme maker</a></p>
+<span class="service-label">Generator · Website-types universe</span>
+<h1>Every website type. <span class="grad-text">Static to non-static.</span></h1>
+<p class="lede">Data websites to service websites to whatever is out there — even nothing. Pick a type, get a working starter website download. Static runs anywhere now; non-static adds app state now plus a backend-ready spec, honestly labeled. All free, Signature remakes layout/service only, never brands.</p>
+<div class="chip-row" id="counts"></div>
+<div class="grid-2">
+<div class="field"><label for="q">Search types</label><input id="q" type="search" placeholder="store, database, story, nothing…" autocomplete="off"></div>
+<div class="field"><label for="cat">Category</label><select id="cat"><option value="">All categories</option></select></div>
+</div>
+<p class="muted" id="shown" aria-live="polite"></p>
+<div class="type-grid" id="grid"></div>
+
+<section class="glass panel-box" style="padding:20px"><h2>New type not listed? Make it.</h2>
+<p class="muted">Universal type maker: name any website type and service; it becomes a full type entry with static + non-static generators on the spot.</p>
+<div class="grid-2">
+<div class="field"><label for="new-name">Type name</label><input id="new-name" type="text" placeholder="e.g. Moon Garden Planner"></div>
+<div class="field"><label for="new-service">Service it does</label><input id="new-service" type="text" placeholder="plan gardens by moon phase"></div>
+</div>
+<button class="btn btn-primary" type="button" id="new-make">Make this type</button>
+<p class="muted" id="new-status" aria-live="polite"></p></section>
+
+<footer><p class="muted">By Anonymous of Peace. Free to use. Gaps are labeled gap, never dressed as done. <a href="accessible.txt">accessible.txt</a></p></footer>
+</main>
+<script src="types-data.js"></script>
+<script src="types-engine.js"></script>
+<script>
+(function(){
+"use strict";
+var types=window.WEBSITE_TYPES.slice(),cats=window.WEBSITE_CATEGORIES;
+var grid=document.getElementById("grid"),q=document.getElementById("q"),cat=document.getElementById("cat"),shown=document.getElementById("shown");
+document.getElementById("counts").innerHTML='<span class="chip"><b>'+types.length+'</b> types</span><span class="chip"><b>'+cats.length+'</b> categories</span><span class="chip"><b>2</b> variants each: static + non-static</span><span class="chip"><b>Free</b> to use</span>';
+cats.forEach(function(c){var o=document.createElement("option");o.value=c;o.textContent=c;cat.appendChild(o);});
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function download(type,variant){
+  var files=window.WebsiteTypesEngine.buildFiles(type,{variant:variant});
+  var zip=window.WebsiteTypesEngine.zipFiles(files);
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([zip],{type:"application/zip"}));
+  a.download=type.id+"-"+variant+".zip";document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},4000);
+}
+function render(){
+  var v=q.value.trim().toLowerCase(),c=cat.value;
+  var list=types.filter(function(t){return(!c||t.category===c)&&(!v||(t.name+" "+t.category+" "+t.service+" "+t.definition).toLowerCase().indexOf(v)>-1);});
+  shown.textContent=list.length+" of "+types.length+" types shown.";
+  grid.innerHTML=list.slice(0,120).map(function(t){
+    var ex=t.example?'<a href="'+esc(t.example.url)+'">Example: '+esc(t.example.name)+'</a>':'<span class="muted">Gap: no dedicated example yet</span>';
+    return '<article class="type-card"><span class="chip">'+esc(t.category)+'</span><h3>'+esc(t.name)+'</h3><p>'+esc(t.definition)+'</p>'
+      +'<p><b>Sections:</b> '+esc(t.sections.join(" · "))+'</p><p>'+ex+' · <a href="'+esc(t.aiRoute)+'">Ask Singularity</a></p>'
+      +'<div class="row"><button class="btn btn-primary btn-sm" type="button" data-dl="'+esc(t.id)+'" data-v="static">Static site (.zip)</button>'
+      +'<button class="btn btn-ghost btn-sm" type="button" data-dl="'+esc(t.id)+'" data-v="dynamic">Non-static app (.zip)</button></div></article>';
+  }).join("")+(list.length>120?'<p class="muted">Showing first 120 — search or pick a category to narrow.</p>':"");
+  grid.querySelectorAll("[data-dl]").forEach(function(b){b.onclick=function(){
+    var t=types.filter(function(x){return x.id===b.dataset.dl;})[0];if(t)download(t,b.dataset.v);};});
+}
+q.oninput=render;cat.onchange=render;render();
+document.getElementById("new-make").onclick=function(){
+  var name=document.getElementById("new-name").value.trim(),service=document.getElementById("new-service").value.trim();
+  var st=document.getElementById("new-status");
+  if(!name){st.textContent="Name the type first.";return;}
+  var t=window.WebsiteTypesEngine.makeType(name,"New Types",service);
+  types.unshift(t);q.value=name;cat.value="";render();
+  st.textContent="Made: "+t.name+" — static and non-static downloads are on its card above.";
+};
+})();
+</script></body></html>

@@ -1,0 +1,64 @@
+/* Wave 1 2026-12-27: design system, website-types static+non-static, story, theme. */
+"use strict";
+const fs = require("fs"), path = require("path");
+const root = path.join(__dirname, "..");
+let pass = 0, fail = 0;
+function ok(cond, name){ if(cond){pass++;} else {fail++; console.log("FAIL:", name);} }
+
+const {TYPES, CATEGORIES} = require(path.join(root,"website-types/types-data.js"));
+const engine = require(path.join(root,"website-types/types-engine.js"));
+const story = require(path.join(root,"story-writer/story.js"));
+const theme = require(path.join(root,"theme-maker/theme-maker.js"));
+
+ok(TYPES.length >= 200, "200+ types: " + TYPES.length);
+ok(CATEGORIES.length >= 20, "20+ categories");
+ok(new Set(TYPES.map(t=>t.id)).size === TYPES.length, "unique type ids");
+ok(TYPES.some(t=>t.category==="Data Websites"), "data websites category");
+ok(TYPES.some(t=>t.category==="Nothing & Void"), "nothing category");
+ok(TYPES.some(t=>t.id==="nothing-website"), "nothing website type");
+ok(TYPES.every(t=>t.definition && t.service && t.sections.length && t.static && t.dynamic && t.aiRoute), "every type complete fields");
+ok(TYPES.every(t=>t.example || t.gap), "example or gap labeled");
+
+let staticOk=0, dynamicOk=0;
+for(const t of TYPES){
+  const sf = engine.buildFiles(t,{variant:"static"});
+  if(sf["index.html"].length>400 && sf["accessible.txt"] && sf["site-config.json"] && !sf["backend-spec.json"]) staticOk++;
+  const df = engine.buildFiles(t,{variant:"dynamic"});
+  if(df["index.html"].includes("Non-static") && df["backend-spec.json"].includes("not deployed") && df["app-state.js"]) dynamicOk++;
+}
+ok(staticOk===TYPES.length, "static generates for all: "+staticOk);
+ok(dynamicOk===TYPES.length, "non-static generates for all: "+dynamicOk);
+
+const zip = engine.zipFiles(engine.buildFiles(TYPES[0],{variant:"dynamic"}));
+ok(zip[0]===0x50 && zip[1]===0x4b, "zip magic PK");
+ok(zip.length > 500, "zip non-trivial");
+
+const nt = engine.makeType("Moon Garden Planner","New Types","plan gardens by moon phase");
+ok(nt.id==="moon-garden-planner" && engine.buildFiles(nt,{variant:"static"})["index.html"].length>200, "universal type maker");
+
+const s1 = story.writeStory({seed:"boundless",genre:"adventure"});
+const s2 = story.writeStory({seed:"boundless",genre:"adventure"});
+ok(s1.text===s2.text && s1.chapters.length===5 && s1.files["story.txt"].length>500, "story deterministic 5 chapters");
+ok(story.writeStory({seed:"x",genre:"mystery"}).text !== s1.text, "story varies");
+
+const th = theme.makeTheme({name:"Test",accent:"#ff0000",radius:99});
+ok(th.css.includes("--accent:#ff0000") && th.theme.radius===36 && th.files["theme.json"], "theme maker clamps + tokens");
+ok(theme.makeTheme({accent:"bad"}).theme.accent==="#2b8cff", "theme invalid color fallback");
+
+const tokens = JSON.parse(fs.readFileSync(path.join(root,"design-system/tokens.json"),"utf8"));
+ok(tokens.color.accent==="#2b8cff" && tokens.mobile.tapTargetMin==="44px", "design tokens json");
+for(const f of ["design-system/index.html","design-system/tokens.css","design-system/icons.svg","design-system/accessible.txt",
+  "website-types/index.html","website-types/accessible.txt","story-writer/index.html","story-writer/accessible.txt",
+  "theme-maker/index.html","theme-maker/accessible.txt","flagship.css"]){
+  ok(fs.existsSync(path.join(root,f)) && fs.statSync(path.join(root,f)).size>100, "exists "+f);
+}
+const home = fs.readFileSync(path.join(root,"index.html"),"utf8");
+ok(home.includes("flagship.css") && home.includes("website-types/") && home.includes("story-writer/") && home.includes("theme-maker/") && home.includes("design-system/"), "homepage flagship links");
+ok(home.includes('id="builder"') && home.includes('id="btn-zip"'), "builder preserved");
+const brands = ["shopify","wordpress","wix","squarespace","amazon","netflix","spotify"];
+const allNew = ["website-types/index.html","design-system/index.html","story-writer/index.html","theme-maker/index.html"]
+  .map(f=>fs.readFileSync(path.join(root,f),"utf8").toLowerCase()).join(" ");
+ok(!brands.some(b=>allNew.includes(b)), "no brand assets/names in new pages");
+
+console.log(`Wave1: ${pass} passed, ${fail} failed · types ${TYPES.length} · categories ${CATEGORIES.length}`);
+process.exit(fail?1:0);

@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="en" data-theme="dark" data-personality="jah-n-boundless"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Theme Maker — design a theme, download tokens</title>
+<meta name="description" content="Pick colors and radius, preview live, download theme.css and theme.json. Free to use.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../design-tokens.css"><link rel="stylesheet" href="../design-system.css"><link rel="stylesheet" href="../components.css"><link rel="stylesheet" href="../responsive.css"><link rel="stylesheet" href="../accessibility.css"><link rel="stylesheet" href="../flagship.css"></head>
+<body><main class="wrap" id="main">
+<p><a href="../">← Anything Maker 2.0</a> · <a href="../design-system/">Design system</a> · <a href="accessible.txt">Plain text</a></p>
+<span class="service-label">Tool · Theme maker</span>
+<h1>Pick colors. <span class="grad-text">Get a theme.</span></h1>
+<p class="lede">Live preview, then download theme.css + theme.json for any Signature site. Free to use.</p>
+<div class="grid-2">
+<div class="field"><label for="tname">Theme name</label><input id="tname" type="text" value="My Theme"></div>
+<div class="field"><label for="radius">Corner radius (px)</label><input id="radius" type="range" min="0" max="36" value="18"></div>
+<div class="field"><label for="bg">Background</label><input id="bg" type="color" value="#02081c"></div>
+<div class="field"><label for="card">Card</label><input id="card" type="color" value="#0a1733"></div>
+<div class="field"><label for="accent">Accent</label><input id="accent" type="color" value="#2b8cff"></div>
+<div class="field"><label for="accent2">Accent 2</label><input id="accent2" type="color" value="#38e1ff"></div>
+<div class="field"><label for="gold">Gold</label><input id="gold" type="color" value="#f6b73c"></div>
+<div class="field"><label for="text">Text</label><input id="text" type="color" value="#f4f6ff"></div>
+</div>
+<p><button class="btn btn-primary" type="button" id="dl">Download theme package (.zip)</button></p>
+<div id="preview" style="padding:26px;margin:16px 0"></div>
+<pre id="css" class="glass panel-box" style="padding:16px;overflow:auto"></pre>
+<footer><p class="muted">By Anonymous of Peace. Free to use.</p></footer></main>
+<script src="../website-types/types-engine.js"></script><script src="theme-maker.js"></script>
+<script>
+var cur=null;
+function val(id){return document.getElementById(id).value;}
+function render(){cur=window.ThemeMaker.makeTheme({name:val("tname"),bg:val("bg"),card:val("card"),accent:val("accent"),accent2:val("accent2"),gold:val("gold"),text:val("text"),radius:val("radius")});
+var t=cur.theme,p=document.getElementById("preview");
+p.style.background=t.bg;p.style.color=t.text;p.style.borderRadius=t.radius+"px";p.style.border="1px solid rgba(140,190,255,.3)";
+p.innerHTML='<h2 style="margin:.2em 0">'+t.name.replace(/</g,"&lt;")+'</h2><p>Glass card, gradient action, readable text.</p><div style="background:'+t.card+';border-radius:'+t.radius+'px;padding:16px"><b>Card</b><p style="color:'+t.muted+'">Muted supporting text.</p><span style="display:inline-block;padding:10px 18px;border-radius:999px;font-weight:800;color:#02081c;background:linear-gradient(120deg,'+t.accent+','+t.accent2+','+t.gold+')">Primary action</span></div>';
+document.getElementById("css").textContent=cur.css;}
+["tname","radius","bg","card","accent","accent2","gold","text"].forEach(function(id){document.getElementById(id).addEventListener("input",render);});
+document.getElementById("dl").onclick=function(){var z=window.WebsiteTypesEngine.zipFiles(cur.files);var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([z],{type:"application/zip"}));a.download="theme.zip";a.click();};
+render();
+</script></body></html>

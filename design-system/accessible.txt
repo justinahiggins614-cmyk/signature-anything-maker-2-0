@@ -1,0 +1,7 @@
+SIGNATURE DESIGN SYSTEM 2030 — PLAIN TEXT
+One shared system, own identity per product. Navy/blue/gold glass,
+system fonts, 44px tap targets, reduced-motion respected, mobile-first.
+Pull: tokens.css, tokens.json, icons.svg from this folder.
+Rules: preserve function, original graphics only, never brands/logos,
+charts from real counts only, every button works, plain-text version.
+By Anonymous of Peace. Free to use.

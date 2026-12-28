@@ -1,0 +1,104 @@
+/* Website-types generator engine — static + non-static for every type.
+   Static: pure HTML/CSS/JS, runs on GitHub Pages now.
+   Non-static: client app with state + local storage now, plus API/backend-ready
+   spec for accounts/payments/realtime/shared data (needs backend deploy). */
+(function (root) {
+  "use strict";
+  function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+  function slug(s){return String(s||"my-site").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")||"my-site";}
+
+  function moduleHtml(type){
+    var k=type.kind;
+    if(k==="calculator")return '<label>Amount <input id="m-a" type="number" value="100"></label> <label>Rate % <input id="m-b" type="number" value="20"></label> <button id="m-go" type="button">Calculate</button><p id="m-out" aria-live="polite"></p>';
+    if(k==="ai")return '<label>Ask <input id="m-q" type="text" placeholder="Ask about '+esc(type.name)+'"></label> <button id="m-go" type="button">Ask</button><p id="m-out" aria-live="polite"></p><p class="muted">Local demo brain, labeled. Connect a cloud backend for a hosted model.</p>';
+    if(k==="generator")return '<button id="m-go" type="button">Generate</button><pre id="m-out" aria-live="polite"></pre>';
+    if(k==="lab")return '<label>Value <input id="m-a" type="range" min="1" max="100" value="50"></label><canvas id="m-c" width="520" height="160" style="max-width:100%"></canvas><p id="m-out" aria-live="polite"></p>';
+    if(k==="command")return '<div id="m-out" aria-live="polite"></div><button id="m-go" type="button">Refresh status</button>';
+    if(k==="tool")return '<label>Text <textarea id="m-q" rows="4" placeholder="Paste text"></textarea></label> <button id="m-go" type="button">Analyze</button><p id="m-out" aria-live="polite"></p>';
+    return '<label>Search <input id="m-q" type="search" placeholder="Search '+esc(type.name)+'"></label><ul id="m-list"></ul><p id="m-out" aria-live="polite"></p>';
+  }
+  function moduleJs(type,dynamic){
+    var k=type.kind, save=dynamic?'try{localStorage.setItem("wt-state",JSON.stringify({last:out.textContent,at:Date.now()}));}catch(e){}':'';
+    var head='var out=document.getElementById("m-out");';
+    if(k==="calculator")return head+'document.getElementById("m-go").onclick=function(){var a=+document.getElementById("m-a").value||0,b=+document.getElementById("m-b").value||0;out.textContent="Result: "+(a*b/100).toFixed(2)+" of "+a+" at "+b+"% (total "+(a+a*b/100).toFixed(2)+")";'+save+'};';
+    if(k==="ai")return head+'document.getElementById("m-go").onclick=function(){var q=document.getElementById("m-q").value.trim();out.textContent=q?("Local demo: for \\u201c"+q+"\\u201d, start with the sections above, then use the generator/AI route in the README for the full build."):"Ask a question first.";'+save+'};';
+    if(k==="generator")return head+'var n=0;document.getElementById("m-go").onclick=function(){n++;out.textContent="'+esc(type.name)+' output #"+n+" — deterministic starter result. Replace with your generator logic.";'+save+'};';
+    if(k==="lab")return head+'var c=document.getElementById("m-c"),x=c.getContext("2d");function draw(){var v=+document.getElementById("m-a").value;x.clearRect(0,0,520,160);x.strokeStyle="#38e1ff";x.lineWidth=3;x.beginPath();for(var i=0;i<=520;i+=8){var y=80-Math.sin(i/40)*v*0.7;i?x.lineTo(i,y):x.moveTo(i,y);}x.stroke();out.textContent="Amplitude "+v;}document.getElementById("m-a").oninput=draw;draw();';
+    if(k==="command")return head+'function show(){out.innerHTML="<p>Status: running locally. Sections: '+esc(type.sections.join(", "))+'.</p>";}document.getElementById("m-go").onclick=show;show();';
+    if(k==="tool")return head+'document.getElementById("m-go").onclick=function(){var t=document.getElementById("m-q").value;out.textContent=t.length+" characters, "+(t.trim()?t.trim().split(/\\s+/).length:0)+" words.";'+save+'};';
+    return 'var items='+JSON.stringify(type.sections.map(function(s){return s+" — sample entry (labeled sample)";}))+';var list=document.getElementById("m-list"),q=document.getElementById("m-q");function render(){var v=q.value.toLowerCase();list.innerHTML=items.filter(function(i){return i.toLowerCase().indexOf(v)>-1;}).map(function(i){return "<li>"+i+"</li>";}).join("")||"<li>No matches.</li>";}q.oninput=render;render();';
+  }
+
+  function buildFiles(type,opts){
+    opts=opts||{};
+    var name=opts.name||("My "+type.name);
+    var variant=opts.variant==="dynamic"?"dynamic":"static";
+    var dynamic=variant==="dynamic";
+    var sections=type.sections.map(function(s){return '<section class="card"><h2>'+esc(s)+'</h2><p>'+esc(type.service)+' — '+esc(s)+' section. Replace sample content with real data; sample is labeled sample.</p></section>';}).join("\n");
+    var index="<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">"
+      +"<title>"+esc(name)+" — "+esc(type.name)+"</title><meta name=\"description\" content=\""+esc(type.definition)+" Free to use.\">"
+      +"<style>:root{--bg:#02081c;--card:#0a1733;--text:#f4f6ff;--muted:#a7b0cc;--accent:#2b8cff;--accent2:#38e1ff;--gold:#f6b73c}*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:radial-gradient(1000px 500px at 80% -10%,#123a7a,var(--bg));color:var(--text)}main{max-width:960px;margin:auto;padding:24px}h1{font-size:clamp(30px,6vw,52px)} .grad{background:linear-gradient(120deg,var(--accent),var(--accent2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:18px;margin:14px 0;backdrop-filter:blur(14px)}button{background:linear-gradient(120deg,var(--accent),var(--accent2));border:0;border-radius:999px;padding:12px 20px;font-weight:800;cursor:pointer;min-height:44px}input,textarea,select{padding:11px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:#06122e;color:var(--text);max-width:100%}.muted{color:var(--muted)}@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}</style></head><body><main>"
+      +"<p class=\"muted\">"+esc(type.category)+" · "+(dynamic?"Non-static app version":"Static version")+" · Free to use</p>"
+      +"<h1>"+esc(name)+"<br><span class=\"grad\">"+esc(type.service)+".</span></h1>"
+      +"<p>"+esc(type.definition)+"</p>"
+      +"<section class=\"card\"><h2>Do it now</h2>"+moduleHtml(type)+"</section>"
+      +sections
+      +"<footer class=\"muted\"><p>By Anonymous of Peace. Free to use. "+(dynamic?"Client app with local state; backend features need the API spec in backend-spec.json deployed.":"Static site: runs anywhere, no backend.")+" <a href=\"accessible.txt\" style=\"color:var(--accent2)\">Plain text</a></p></footer>"
+      +"</main><script>"+moduleJs(type,dynamic)+"<\/script></body></html>\n";
+    var files={};
+    files["index.html"]=index;
+    files["accessible.txt"]=name.toUpperCase()+"\n"+type.name+" ("+type.category+") — "+variant+" version\n\n"+type.definition+"\nService: "+type.service+"\nSections: "+type.sections.join(", ")+"\n"+(dynamic?"Non-static: client app state + local storage now; accounts/payments/realtime/shared data need backend-spec.json deployed.":"Static: runs anywhere including GitHub Pages, no backend.")+"\nBy Anonymous of Peace. Free to use.\n";
+    files["README.txt"]=name+" — "+type.name+" starter ("+variant+")\nGenerated by Signature Anything Maker 2.0 website-types universe.\nOpen index.html in any browser. Sample content is labeled sample.\nAI route: "+type.aiRoute+"\nBy Anonymous of Peace. Free to use, no payment needed.\n";
+    files["site-config.json"]=JSON.stringify({name:name,type:type.id,category:type.category,kind:type.kind,variant:variant,sections:type.sections,author:"Anonymous of Peace",free:true},null,2);
+    if(dynamic){
+      files["backend-spec.json"]=JSON.stringify({status:"spec only — not deployed",note:"Deploy this API to enable accounts, payments, realtime and shared data. The client app works locally without it.",endpoints:[{method:"GET",path:"/api/items",purpose:"list "+type.sections[0]},{method:"POST",path:"/api/items",purpose:"create entry (auth required)"},{method:"GET",path:"/api/search?q=",purpose:"search"},{method:"POST",path:"/api/ai",purpose:"hosted AI route (server key, never in browser)"}],auth:"session or token, server-side only",storage:"database of your choice; export/import JSON kept"},null,2);
+      files["app-state.js"]="/* Non-static client state: local now, API-ready. */\nwindow.WT_STATE={load:function(){try{return JSON.parse(localStorage.getItem('wt-state')||'{}');}catch(e){return{};}},save:function(s){try{localStorage.setItem('wt-state',JSON.stringify(s));}catch(e){}},apiBase:null /* set after backend deploy */};\n";
+    }
+    return files;
+  }
+
+  /* stored ZIP (no compression) */
+  var CRC=null;
+  function crc32(bytes){if(!CRC){CRC=[];for(var n=0;n<256;n++){var c=n;for(var k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;CRC[n]=c>>>0;}}var crc=0xFFFFFFFF;for(var i=0;i<bytes.length;i++)crc=CRC[(crc^bytes[i])&0xFF]^(crc>>>8);return (crc^0xFFFFFFFF)>>>0;}
+  function zipFiles(files){
+    var enc=new TextEncoder(),chunks=[],central=[],offset=0;
+    Object.keys(files).forEach(function(name){
+      var data=enc.encode(files[name]),nameB=enc.encode(name),crc=crc32(data);
+      var h=new DataView(new ArrayBuffer(30));
+      h.setUint32(0,0x04034b50,true);h.setUint16(4,20,true);h.setUint16(8,0,true);
+      h.setUint32(14,crc,true);h.setUint32(18,data.length,true);h.setUint32(22,data.length,true);h.setUint16(26,nameB.length,true);
+      chunks.push(new Uint8Array(h.buffer),nameB,data);
+      var c=new DataView(new ArrayBuffer(46));
+      c.setUint32(0,0x02014b50,true);c.setUint16(4,20,true);c.setUint16(6,20,true);
+      c.setUint32(16,crc,true);c.setUint32(20,data.length,true);c.setUint32(24,data.length,true);
+      c.setUint16(28,nameB.length,true);c.setUint32(42,offset,true);
+      central.push(new Uint8Array(c.buffer),nameB);
+      offset+=30+nameB.length+data.length;
+    });
+    var centralSize=central.reduce(function(a,b){return a+b.length;},0);
+    var end=new DataView(new ArrayBuffer(22));
+    end.setUint32(0,0x06054b50,true);end.setUint16(8,Object.keys(files).length,true);
+    end.setUint16(10,Object.keys(files).length,true);end.setUint32(12,centralSize,true);end.setUint32(16,offset,true);
+    var all=chunks.concat(central,[new Uint8Array(end.buffer)]);
+    var total=all.reduce(function(a,b){return a+b.length;},0),out=new Uint8Array(total),p=0;
+    all.forEach(function(a){out.set(a,p);p+=a.length;});
+    return out;
+  }
+
+  function makeType(name,category,service){
+    var id=slug(name);
+    return {id:id,name:name,category:category||"New Types",kind:"database",
+      definition:"A "+name.toLowerCase()+" website: "+(service||"serve its subject completely")+".",
+      service:service?service[0].toUpperCase()+service.slice(1):"Serve its subject completely",
+      sections:["Overview","Search","Detail","Generator","AI Help"],
+      components:["Hero","Search","Cards","Working module","Accessible text","AI route"],
+      static:"Static version: pure HTML/CSS/JS, runs anywhere including GitHub Pages.",
+      dynamic:"Non-static version: client app + local storage now; backend spec for shared data.",
+      example:null,gap:"New type created by universal type maker — hourly queue fills depth.",
+      aiRoute:"https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build+a+"+id.replace(/-/g,"+")+"+website"};
+  }
+
+  var api={buildFiles:buildFiles,zipFiles:zipFiles,makeType:makeType,slug:slug};
+  root.WebsiteTypesEngine=api;
+  if(typeof module!=="undefined"&&module.exports)module.exports=api;
+})(typeof window!=="undefined"?window:globalThis);

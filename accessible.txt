@@ -86,3 +86,13 @@ Skills Store: https://justinahiggins614-cmyk.github.io/signature-anything-maker-
 Web Development Kit: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/kit/
 Blueprint Maker: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/blueprint-maker/
 Pull manifest: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/pull-manifest.json
+
+WAVE 1 (2026-12-27)
+Design System 2030: shared glass navy/blue/gold tokens other sites pull.
+Website Types Universe: 264 types in 26 categories, data to services
+to nothing. Each type downloads a working starter site: static version
+runs anywhere now; non-static version is a client app now plus a
+backend-ready spec, labeled. Universal type maker for new types.
+Story Writer: seed + genre = original five-chapter story package.
+Theme Maker: colors + radius = theme.css/theme.json package.
+All free to use.

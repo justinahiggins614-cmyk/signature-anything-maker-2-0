@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en" data-theme="dark" data-personality="jah-n-boundless"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Story Writer — original stories from a seed</title>
+<meta name="description" content="Give a seed and genre, get an original five-chapter story, downloadable. Free to use.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../design-tokens.css"><link rel="stylesheet" href="../design-system.css"><link rel="stylesheet" href="../components.css"><link rel="stylesheet" href="../responsive.css"><link rel="stylesheet" href="../accessibility.css"><link rel="stylesheet" href="../flagship.css"></head>
+<body><main class="wrap" id="main">
+<p><a href="../">← Anything Maker 2.0</a> · <a href="../website-types/">Website types</a> · <a href="accessible.txt">Plain text</a></p>
+<span class="service-label">Generator · Story writer</span>
+<h1>Give a seed. <span class="grad-text">Get a story.</span></h1>
+<p class="lede">Original five-chapter story, written right here. Same seed and genre always give the same story — deterministic, downloadable, free.</p>
+<div class="grid-2">
+<div class="field"><label for="seed">Seed (any words)</label><input id="seed" type="text" value="boundless"></div>
+<div class="field"><label for="genre">Genre</label><select id="genre"><option>adventure</option><option>mystery</option><option>science</option><option>gentle</option></select></div>
+<div class="field"><label for="hero">Hero name (optional)</label><input id="hero" type="text" placeholder="Leave blank to generate"></div>
+<div class="field"><label for="title">Title (optional)</label><input id="title" type="text" placeholder="Leave blank to generate"></div>
+</div>
+<p><button class="btn btn-primary" type="button" id="write">Write my story</button>
+<button class="btn btn-ghost" type="button" id="dl">Download story package (.zip)</button>
+<button class="btn btn-ghost" type="button" id="copy">Copy story</button></p>
+<article class="glass panel-box" style="padding:22px" id="out" aria-live="polite"></article>
+<footer><p class="muted">By Anonymous of Peace. Free to use.</p></footer></main>
+<script src="../website-types/types-engine.js"></script><script src="story.js"></script>
+<script>
+var cur=null;
+function render(){cur=window.StoryWriter.writeStory({seed:document.getElementById("seed").value,genre:document.getElementById("genre").value,hero:document.getElementById("hero").value.trim(),title:document.getElementById("title").value.trim()});
+document.getElementById("out").innerHTML="<h2>"+cur.title.replace(/</g,"&lt;")+"</h2>"+cur.chapters.map(function(c){return "<h3>"+c.h+"</h3><p>"+c.t+"</p>";}).join("");}
+document.getElementById("write").onclick=render;
+document.getElementById("dl").onclick=function(){if(!cur)render();var z=window.WebsiteTypesEngine.zipFiles(cur.files);var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([z],{type:"application/zip"}));a.download="story.zip";a.click();};
+document.getElementById("copy").onclick=function(){if(!cur)render();if(navigator.clipboard)navigator.clipboard.writeText(cur.text);};
+render();
+</script></body></html>

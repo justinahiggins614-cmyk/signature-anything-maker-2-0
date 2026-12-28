@@ -20,3 +20,9 @@ Counts: verified snapshot 2026-12-21 (not live) — 88,336 databases, main and l
 - Design preview: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-preview.html
 - Singularity 2.0 (hub): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
 - ELF 2.0 (legal-only, separate): https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/
+
+## Wave 1 2026-12-27
+- Design System 2030: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/ (tokens.css, tokens.json, icons.svg pullable)
+- Website Types Universe: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/ — 264 types, 26 categories, data to services to nothing; every type static + non-static starter download; universal type maker.
+- Story Writer: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/story-writer/
+- Theme Maker: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/theme-maker/
