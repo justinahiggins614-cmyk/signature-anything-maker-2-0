@@ -29,6 +29,11 @@
 <button class="btn btn-primary" type="button" id="new-make">Make this type</button>
 <p class="muted" id="new-status" aria-live="polite"></p></section>
 
+
+<section class="glass panel-box" style="padding:20px" aria-labelledby="checksum-h"><h2 id="checksum-h">All-done bare-minimum checksum</h2>
+<p class="muted">Bare minimum per type: definition, doable service, working static + non-static generator, AI route, accessible version, downloadable artifact, honest status. Computed live from the data. ALL DONE shows only at 100%.</p>
+<p id="checksum-out" aria-live="polite">Computing...</p>
+<p><a href="checksum.json">checksum.json</a></p></section>
 <footer><p class="muted">By Anonymous of Peace. Free to use. Gaps are labeled gap, never dressed as done. <a href="accessible.txt">accessible.txt</a></p></footer>
 </main>
 <script src="types-data.js"></script>
@@ -64,12 +69,17 @@ function render(){
     var t=types.filter(function(x){return x.id===b.dataset.dl;})[0];if(t)download(t,b.dataset.v);};});
 }
 q.oninput=render;cat.onchange=render;render();
+function showChecksum(){var r=window.WebsiteTypesEngine.bareMinimum(types);
+document.getElementById("checksum-out").innerHTML=(r.allDone?'<b style="font-size:22px">ALL DONE</b> - bare minimum met for all '+r.total+' types. Depth and example sites remain in the hourly queue.':'<b>'+r.remaining+' remaining</b> of '+r.total+' types below bare minimum.')
++'<br>Coverage: <b>'+r.coveragePct+'%</b> ('+r.passed+'/'+r.total+') - Checksum: <code>'+r.checksum+'</code>'
++(r.missingList.length?'<br>Missing: '+r.missingList.map(function(m){return m.id+' ('+m.missing.join(", ")+')';}).join("; "):'');}
+showChecksum();
 document.getElementById("new-make").onclick=function(){
   var name=document.getElementById("new-name").value.trim(),service=document.getElementById("new-service").value.trim();
   var st=document.getElementById("new-status");
   if(!name){st.textContent="Name the type first.";return;}
   var t=window.WebsiteTypesEngine.makeType(name,"New Types",service);
-  types.unshift(t);q.value=name;cat.value="";render();
+  types.unshift(t);showChecksum();q.value=name;cat.value="";render();
   st.textContent="Made: "+t.name+" — static and non-static downloads are on its card above.";
 };
 })();

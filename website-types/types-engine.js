@@ -98,7 +98,39 @@
       aiRoute:"https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build+a+"+id.replace(/-/g,"+")+"+website"};
   }
 
-  var api={buildFiles:buildFiles,zipFiles:zipFiles,makeType:makeType,slug:slug};
+
+  /* ALL-DONE BARE-MINIMUM CHECKSUM (Justin 2026-12-27) */
+  function fnv(str,seed){var h=seed>>>0;for(var i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619);}return ("0000000"+(h>>>0).toString(16)).slice(-8);}
+  function checkType(t){
+    var sf=null,df=null;
+    try{sf=buildFiles(t,{variant:"static"});df=buildFiles(t,{variant:"dynamic"});}catch(e){}
+    var c={
+      definition:!!(t.definition&&t.definition.length>10),
+      doableService:!!(t.service&&t.service.length>3),
+      staticGenerator:!!(sf&&sf["index.html"]&&sf["index.html"].length>400),
+      nonStaticGenerator:!!(df&&df["index.html"]&&df["backend-spec.json"]),
+      aiRoute:!!(t.aiRoute&&/^https:\/\//.test(t.aiRoute)),
+      accessibleVersion:!!(sf&&sf["accessible.txt"]&&sf["accessible.txt"].length>50),
+      downloadableArtifact:!!(sf&&zipFiles(sf).length>500),
+      honestStatus:!!(t.example||t.gap)
+    };
+    var missing=Object.keys(c).filter(function(k){return !c[k];});
+    return {id:t.id,criteria:c,missing:missing,pass:missing.length===0};
+  }
+  function bareMinimum(types){
+    var checks=types.map(checkType);
+    var passed=checks.filter(function(c){return c.pass;}).length;
+    var canonical=checks.slice().sort(function(a,b){return a.id<b.id?-1:1;})
+      .map(function(c){return c.id+":"+(c.pass?"1":"0")+":"+c.missing.join(",");}).join("\n");
+    var checksum=fnv(canonical,2166136261)+fnv(canonical,424242);
+    return {total:types.length,passed:passed,remaining:types.length-passed,
+      coveragePct:types.length?Math.round(passed/types.length*10000)/100:0,
+      allDone:types.length>0&&passed===types.length,
+      checksum:checksum,
+      missingList:checks.filter(function(c){return !c.pass;}).map(function(c){return {id:c.id,missing:c.missing};}),
+      criteria:["definition","doableService","staticGenerator","nonStaticGenerator","aiRoute","accessibleVersion","downloadableArtifact","honestStatus"]};
+  }
+  var api={buildFiles:buildFiles,zipFiles:zipFiles,makeType:makeType,slug:slug,checkType:checkType,bareMinimum:bareMinimum};
   root.WebsiteTypesEngine=api;
   if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })(typeof window!=="undefined"?window:globalThis);

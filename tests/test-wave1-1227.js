@@ -60,5 +60,17 @@ const allNew = ["website-types/index.html","design-system/index.html","story-wri
   .map(f=>fs.readFileSync(path.join(root,f),"utf8").toLowerCase()).join(" ");
 ok(!brands.some(b=>allNew.includes(b)), "no brand assets/names in new pages");
 
+
+const bm = engine.bareMinimum(TYPES);
+ok(bm.total===TYPES.length && bm.coveragePct===100 && bm.allDone===true && bm.remaining===0, "bare-minimum 100% all done");
+ok(/^[0-9a-f]{16}$/.test(bm.checksum), "checksum format "+bm.checksum);
+const broken = TYPES.map((t,i)=> i===0 ? Object.assign({},t,{definition:"",aiRoute:""}) : t);
+const bm2 = engine.bareMinimum(broken);
+ok(bm2.allDone===false && bm2.remaining===1 && bm2.missingList[0].missing.includes("definition"), "all-done gate blocks on missing");
+ok(bm2.checksum !== bm.checksum, "checksum changes when state changes");
+const added = engine.bareMinimum(TYPES.concat([engine.makeType("Test Type","New","do a thing")]));
+ok(added.total===TYPES.length+1 && added.checksum!==bm.checksum, "checksum changes when type added");
+const cj = JSON.parse(fs.readFileSync(path.join(root,"website-types/checksum.json"),"utf8"));
+ok(cj.checksum===bm.checksum && cj.allDone===true, "checksum.json matches computed");
 console.log(`Wave1: ${pass} passed, ${fail} failed · types ${TYPES.length} · categories ${CATEGORIES.length}`);
 process.exit(fail?1:0);
