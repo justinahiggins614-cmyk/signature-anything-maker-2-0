@@ -5,7 +5,8 @@
 --r-sm:10px;--r-md:16px;--r-lg:22px;--r-xl:28px;--r-pill:999px;
 --bg:#02081c;--bg2:#06122e;--surface:rgba(255,255,255,.06);--surface2:rgba(255,255,255,.10);
 --card:#0a1733;--text:#f4f6ff;--muted:#a7b8d8;--line:rgba(140,180,255,.20);
---accent:#2b8cff;--accent2:#38e1ff;--accent3:#f6b73c;
+--accent:#2b8cff;--accent2:#a78bfa;--accent3:#f6b73c;
+--vt-hero:orbit;--vt-layout:chat;
 --ok:#34d399;--warn:#fbbf24;--bad:#f87171;
 --grad:linear-gradient(120deg,var(--accent),var(--accent2) 55%,var(--accent3));
 --shadow:0 20px 50px rgba(0,0,0,.45);--shadow-sm:0 8px 24px rgba(0,0,0,.30);

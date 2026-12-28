@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skill database — Skills Store 2.0</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="skills.css"></head>
+<body><a class="skip" href="#main">Skip to database</a>
+<header class="top"><p><a href="./">← Skills Store</a> · <a href="../">Anything Maker 2.0</a> ·
+<a href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/">Master Singularity AI</a></p>
+<div id="head"><h1>Loading database…</h1></div></header>
+<main id="main"><div id="out" aria-live="polite"><p>Loading database pair…</p></div></main>
+<footer><p>By Anonymous of Peace · Free to use · Expandable database: add records, download your expanded copy ·
+Records are hash-stamped; added records are yours.</p></footer>
+<script src="skills.js"></script>
+<script>
+"use strict";const q=new URLSearchParams(location.search);
+const slug=q.get("slug")||"skill-router-knows-when";const form=q.get("form")==="2.0"?"2.0":"normal";
+SK.applyForm(form==="normal"?"normal":"");
+(async()=>{try{const s=await SK.loadSet(slug);
+ document.title=s.name+" database "+form+" — Skills Store";
+ document.getElementById("head").innerHTML="<p><span class='badge'>Database "+form+"</span><span class='badge blue'>public + Signature pair</span>"+
+  "<span class='badge'>24 records</span></p><h1>"+SK.esc(s.name)+" <span class='grad'>database</span></h1>"+
+  "<p>Own database website for this set. Normal pair and 2.0 pair both live; DB AI below reads both. "+
+  "Generator is independent but linked.</p>"+SK.formsNav(slug,form==="2.0"?"database-2.0":"database");
+ const pair=s.db[form];
+ document.getElementById("out").innerHTML=
+ "<section class='card'><h2>Public database ("+form+")</h2>"+SK.recordsTable(pair.public,"public",form)+"</section>"+
+ "<section class='card'><h2>Signature database ("+form+")</h2>"+SK.recordsTable(pair.signature,"signature",form)+"</section>"+
+ "<section class='card'><h2>Database AI</h2><label>Ask this database<input id='ask' placeholder='e.g. workflow and checks'></label>"+
+ "<button class='primary' id='ask-btn' type='button'>Ask DB AI</button><div id='ask-out' aria-live='polite'></div></section>"+
+ "<section class='card'><h2>Expand this database</h2><p class='muted'>Add a record on your device, then download the expanded pair. Nothing leaves your device.</p>"+
+ "<label>Field<input id='nf' value='note'></label><label>Record text<textarea id='nt' rows='3'></textarea></label>"+
+ "<button id='add' type='button'>Add record</button> <button id='dl' type='button'>Download expanded pair JSON</button>"+
+ "<div id='added' aria-live='polite'></div></section>";
+ const extra=[];
+ document.getElementById("ask-btn").onclick=async()=>{const r=await SK.dbAI(slug,document.getElementById("ask").value);
+  document.getElementById("ask-out").innerHTML="<p>"+SK.esc(r.answer)+"</p>"+
+  (r.cites.length?"<p class='small muted'>Citations: "+r.cites.map(c=>c.form+" "+c.kind+" · "+c.field+" · <code>"+c.hash+"</code>").join("<br>")+"</p>":"");};
+ document.getElementById("add").onclick=()=>{const t=document.getElementById("nt").value.trim();if(!t)return;
+  extra.push([document.getElementById("nf").value||"note",t,"local-"+Date.now().toString(16)]);
+  document.getElementById("added").innerHTML="<p>Added "+extra.length+" record(s) locally.</p>";};
+ document.getElementById("dl").onclick=()=>SK.download(slug+"-database-"+form+"-expanded.json",
+  JSON.stringify({slug,form,public:pair.public.concat(extra),signature:pair.signature},null,1));
+}catch(e){document.getElementById("out").innerHTML="<section class='card'><h2>Could not load</h2><p>"+SK.esc(e.message)+"</p></section>";}})();
+</script></body></html>

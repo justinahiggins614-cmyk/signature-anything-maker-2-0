@@ -1,0 +1,53 @@
+/* Skills Store 2.0 — glass/neon/aurora navy-blue-gold. Normal + phone forms included. */
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#02081c;color:#eef3ff;line-height:1.55;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:
+ radial-gradient(60rem 30rem at 15% -10%,rgba(37,99,235,.55),transparent 60%),
+ radial-gradient(50rem 26rem at 90% 0%,rgba(245,197,66,.28),transparent 60%),
+ radial-gradient(46rem 30rem at 50% 110%,rgba(14,165,233,.35),transparent 60%),
+ linear-gradient(160deg,#02081c,#061026 55%,#0a1c44)}
+body::after{content:"";position:fixed;inset:-40%;z-index:-1;opacity:.35;pointer-events:none;
+ background:conic-gradient(from 120deg at 50% 50%,transparent,rgba(56,189,248,.25),transparent,rgba(245,197,66,.18),transparent);
+ animation:aurora 26s linear infinite}
+@keyframes aurora{to{transform:rotate(360deg)}}
+a{color:#7db4ff}h1{font-size:clamp(1.9rem,6vw,3.2rem);line-height:1.08;margin:.3em 0}
+h1 .grad,h2 .grad{background:linear-gradient(92deg,#7db4ff,#38bdf8 40%,#f5c542);-webkit-background-clip:text;background-clip:text;color:transparent}
+main,header.top,footer{max-width:1060px;margin:auto;padding:18px}
+.card{background:linear-gradient(160deg,rgba(20,40,90,.62),rgba(6,16,38,.72));border:1px solid rgba(125,180,255,.45);
+ border-radius:20px;padding:18px;margin:14px 0;backdrop-filter:blur(14px);box-shadow:0 18px 44px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.14)}
+.bento{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px}
+.stat b{font-size:1.9rem;display:block;color:#f5c542}.stat span{color:#bcd2ff}
+.badge{display:inline-block;background:rgba(10,28,68,.8);border:1px solid #f5c542;color:#f5c542;border-radius:999px;padding:4px 12px;margin:3px;font-size:.85rem}
+.badge.blue{border-color:#38bdf8;color:#7dd3fc}
+input,select,textarea{width:100%;min-height:48px;padding:12px;border-radius:14px;border:1px solid rgba(125,180,255,.6);
+ background:rgba(4,12,34,.85);color:#eef3ff;font-size:1rem;margin:6px 0}
+button,.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 18px;margin:5px 5px 5px 0;
+ border-radius:14px;border:1px solid #38bdf8;background:linear-gradient(135deg,#123a7a,#0a1c44);color:#eef3ff;
+ font-size:1rem;cursor:pointer;text-decoration:none;transition:transform .15s,box-shadow .15s}
+button:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(56,189,248,.35)}
+button.primary,.btn.primary{background:linear-gradient(135deg,#f5c542,#d99a16);color:#1a1200;border-color:#f5c542;font-weight:700}
+:focus-visible{outline:3px solid #f5c542;outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px}
+.skill{transition:transform .15s,border-color .15s}.skill:hover{transform:translateY(-3px);border-color:#f5c542}
+.skill h3{margin:.2em 0;font-size:1.05rem}.muted{color:#bcd2ff}.small{font-size:.88rem}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}.tabs a{min-height:48px;display:inline-flex;align-items:center;padding:10px 14px;border:1px solid rgba(125,180,255,.55);border-radius:999px;text-decoration:none}
+.tabs a[aria-current="page"]{background:linear-gradient(135deg,#f5c542,#d99a16);color:#1a1200;font-weight:700;border-color:#f5c542}
+table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid rgba(125,180,255,.3);padding:10px;text-align:left;vertical-align:top}
+code{word-break:break-all;color:#7dd3fc}canvas#hero-art{width:100%;height:190px;display:block;border-radius:18px}
+.bar{height:14px;border-radius:999px;background:rgba(125,180,255,.2);overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#38bdf8,#f5c542)}
+.stepper{display:flex;flex-wrap:wrap;gap:8px}.step{flex:1 1 130px;border:1px solid rgba(125,180,255,.5);border-radius:14px;padding:12px;background:rgba(10,28,68,.55)}
+.step b{color:#f5c542;display:block}
+pre{white-space:pre-wrap;word-break:break-word;background:rgba(2,8,28,.8);border:1px solid rgba(125,180,255,.4);border-radius:14px;padding:14px;max-height:60vh;overflow:auto}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#f5c542;color:#000;padding:12px;z-index:9}
+/* Normal form: classic light, same content */
+body.normal{background:#f7f9ff;color:#101a33}body.normal::before,body.normal::after{display:none}
+body.normal .card{background:#fff;border-color:#b9c8e8;box-shadow:0 6px 18px rgba(16,26,51,.12)}
+body.normal .muted{color:#3d4c74}body.normal h1 .grad,body.normal h2 .grad{background:none;color:#123a7a}
+body.normal input,body.normal select,body.normal textarea{background:#fff;color:#101a33;border-color:#8aa3d4}
+body.normal .badge{background:#eef3ff;color:#123a7a;border-color:#123a7a}
+body.normal a{color:#123a7a}body.normal pre{background:#eef3ff;color:#101a33}
+/* Phone app form */
+body.app main,body.app header.top,body.app footer{max-width:540px}
+body.app .btn,body.app button{width:100%;margin:6px 0}
+@media(max-width:640px){main,header.top,footer{padding:14px}.card{padding:15px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

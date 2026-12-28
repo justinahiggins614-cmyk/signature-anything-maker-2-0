@@ -41,9 +41,18 @@
     });
   }
 
+  /* Visual template picker: auto-select per subject/domain, override allowed */
+  var vtSel = $("f-visual-template");
+  if (vtSel && T.VISUAL_TEMPLATES) {
+    T.VISUAL_TEMPLATES.forEach(function (t) {
+      var o = document.createElement("option"); o.value = t.id;
+      o.textContent = t.name + " — " + t.blurb; vtSel.appendChild(o);
+    });
+  }
   function readForm() {
-    return {
-      name: $("f-name").value, type: $("f-type").value,
+    var vt = vtSel ? vtSel.value : "auto";
+    var form = {
+      name: $("f-name").value, type: $("f-type").value, visualTemplate: vt,
       personality: $("f-personality").value,
       accent: $("f-accent").value, accent2: $("f-accent2").value, accent3: $("f-accent3").value,
       description: $("f-desc").value, theme: $("f-theme").value,
@@ -51,11 +60,15 @@
         checksBox.querySelectorAll("[data-feature]"), function (c) { return c.checked; })
         .map(function (c) { return c.value; })
     };
+    /* Auto template owns the palette; manual accents only when template chosen */
+    if (vt === "auto") { delete form.accent; delete form.accent2; delete form.accent3; }
+    return form;
   }
   function writeForm(cfg) {
     $("f-name").value = cfg.name; $("f-type").value = cfg.type;
     $("f-desc").value = cfg.description; $("f-theme").value = cfg.theme;
     applyPersonality(cfg.personality);
+    if (vtSel && cfg.visualTemplate) vtSel.value = cfg.visualTemplate;
     $("f-accent").value = cfg.accent; $("f-accent2").value = cfg.accent2; $("f-accent3").value = cfg.accent3;
     Array.prototype.forEach.call(checksBox.querySelectorAll("[data-feature]"), function (c) {
       c.checked = cfg.features.indexOf(c.value) !== -1;
@@ -78,6 +91,10 @@
     var cfg = M.normalizeConfig(readForm());
     current = M.generateSite(cfg);
     $("type-blurb").textContent = T.TYPES[cfg.type].blurb;
+    var vtw = $("visual-template-why");
+    if (vtw) vtw.textContent = "Template applied: " + cfg.visualTemplateName +
+      " (" + cfg.visualTemplateWhy + ") · hero " + cfg.visualHero + " · layout " + cfg.visualLayout +
+      " · normal + 2.0 + phone forms.";
     renderStackDecision(cfg);
     var frame = $("preview");
     frame.srcdoc = current.previewHtml;

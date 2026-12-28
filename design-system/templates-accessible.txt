@@ -1,0 +1,20 @@
+VISUAL TEMPLATES — MAKER 2.0 DESIGN SYSTEM (accessible plain)
+By Anonymous of Peace. Free to use, no payment needed.
+12 templates, auto-selected per subject/domain on create (router scores domain
+keywords + site type), override in the Maker template picker. Normal + 2.0 +
+phone forms every template. Navy/blue/gold family throughout.
+1. Aurora Glass — general flagship default, aurora hero, bento layout.
+2. Neon Grid — tech/software/command/security/data, grid hero, dashboard.
+3. Orbit Mission — space/mission/satellite/astronomy, orbit hero, dashboard.
+4. Ledger Gold — legal/finance/tax/court, rings hero, editorial.
+5. Lab Spectrum — science/math/engineering, waves hero, lab layout.
+6. Market Bento — shop/commerce/food/travel, aurora hero, bento.
+7. Clinic Calm — health/care/wellness, waves hero, editorial.
+8. Studio Canvas — art/music/story/game, aurora hero, bento.
+9. Archive Ledger — archive/history/library/patent, grid hero, editorial.
+10. Chat Nebula — AI/chat/agent/singularity, orbit hero, chat layout.
+11. Field Guide — education/nature/lesson, waves hero, editorial.
+12. Maker Forge — maker/generator/workshop/repair, grid hero, bento.
+Gallery: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/templates.html
+Maker: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/
+Master Singularity AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/

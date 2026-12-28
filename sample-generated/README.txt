@@ -40,6 +40,22 @@ IDENTITY
 JAH-N Boundless Ecosystem by default (navy/blue/gold, infinity
 logo/favicon, orbit hero, bento cards, snapshot-labelled stats).
 Personality: jah-n-boundless. Change it in site-config.json.
+Visual template: Chat Nebula (chat-nebula, hero orbit, layout chat) — domain match: ai, singularity.
+Auto-selected per subject/domain on create; override with visualTemplate in site-config.json.
+
+UTILIZED ON CREATE (X4 intelligence/workability/usability defaults)
+- visual template auto-selected per subject/domain (router, override in picker)
+- skill router picks top skills for the subject (never loads all)
+- service-first first screen: Give -> Get + one action, plain language
+- normal + 2.0 + phone app forms; accessible plain text beside every page
+- own normal database pair (public+Signature) + 2.0 database pair + DB AI + database website
+- generator independent but linked (own normal+2.0+phone+database forms)
+- linked to master Singularity AI; registry entry for coordinator patch
+- usability checks: 48px targets, keyboard, focus ring, reduced-motion, contrast, screen-reader labels
+- intelligence checks: intent routing, retrieval with citations, fact labels, confidence honesty, error recovery
+- workability checks: executed tests, acceptance evidence, offline/PWA, export/import, undo where state changes
+- privacy: on-device by default, no secrets in public source, export and erase
+- honest labels: sample/generated/measured/simulator kept apart; targets not claims
 
 2.0 UPDATE TEMPLATE v2.1 — WEBSITE TRICKS AUTO-APPLIED
 - github-pages-ready relative paths

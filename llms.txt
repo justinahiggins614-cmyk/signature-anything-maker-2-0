@@ -29,3 +29,9 @@ Counts: verified snapshot 2026-12-21 (not live) — 88,336 databases, main and l
 Website Tricks Library (220 records, GitHub + free options): tricks/ original tricks/original.html database tricks/database.html
 Free Stack Builder: free-stack/ original free-stack/original.html
 2.0 Update Template v2.1 auto-applies website tricks in generated sites.
+
+## Skills Store 2.0 (2026-12-28)
+3,782 skill sets live (+300), 15,128 databases (normal pair + 2.0 pair every set), 181,536 records. Every set: normal + 2.0 + phone app + accessible, DB AI, database website, generator independent but linked. Router top-12 per task.
+- Store: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/
+- Manifest: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/data/manifest.json
+- Visual templates (12, auto-select per subject on create): https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/templates.html

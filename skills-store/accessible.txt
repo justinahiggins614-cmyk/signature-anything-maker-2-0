@@ -1,7 +1,31 @@
-Skills Store (accessible plain version)
-3,440 skills: Technical 900, Human Experience 1,040, Mission/Apex 1,500.
-Free to use, no payment needed, no checkout, no accounts. Install means download skill config JSON.
-Search registry.json by name/category/level/state; router picks top 12 per task across all three libraries.
-Exemplars: 24-point visitor audit, 10-item engineering acceptance, Apex Engine 14 steps, states 0-4.
-By Anonymous of Peace.
-Boundaries: commerce owner-provider checkout only, builder never touches funds; legal not licensed; security defensive/authorized-only; scraping respects robots/licensing; identity no private data; robotics/IoT simulator only; no deceptive patterns; authentic testimonials only; accessibility by default.
+SKILLS STORE 2.0 — ACCESSIBLE PLAIN VERSION
+By Anonymous of Peace. Free to use, no payment needed, no checkout, no accounts.
+
+COUNTS (2026-12-28, verified in data/manifest.json)
+3,782 skill sets live (was 3,482; +300 new sets).
+Technical 1,000 · Human Experience 1,140 · Mission/Apex 1,600 · Master/package/gap 42.
+15,128 databases: every set has a normal database pair (public + Signature)
+AND a 2.0 database pair (public + Signature). Before: 6,964 databases.
+181,536 records: 48 per set, hash-stamped.
+
+EVERY SET, EVERY FORM
+Normal page, 2.0 page, phone app view, accessible plain, database website,
+database 2.0 website, generator (independent but linked) in normal, 2.0 and
+phone app forms. DB AI reads each set's databases on your device and answers
+with record citations. Skill Router picks top 12 per task.
+
+LINKS (plain text)
+Store: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/
+Original store: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/original.html
+Skill 2.0 example: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/skill.html?slug=skill-router-knows-when&form=2.0
+Database 2.0 example: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/database.html?slug=skill-router-knows-when&form=2.0
+Generator example: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/generator.html?slug=skill-router-knows-when&form=2.0
+Data manifest: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/data/manifest.json
+Maker: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/
+Master Singularity AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
+
+HONEST LABELS
+State 3 Implemented: program + databases executed with proof; not mastery or
+certification. NASA/DARPA-inspired standards, not certification or approval.
+DB AI is local retrieval over published records; no cloud backend claimed.
+Install = download skill config JSON, or Add to Home Screen for the phone app.

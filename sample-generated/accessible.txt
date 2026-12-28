@@ -35,6 +35,22 @@ JAH-N Boundless Ecosystem identity by default: navy/blue/gold,
 infinity logo and favicon, orbit-globe hero, bento cards, and a
 stats strip labelled verified snapshot (not live) when stats are on.
 Personality: jah-n-boundless.
+Visual template: Chat Nebula (chat-nebula) — domain match: ai, singularity.
+Forms: normal + 2.0 + phone; template utilized on create.
+
+UTILIZED ON CREATE (intelligence / workability / usability defaults)
+- visual template auto-selected per subject/domain (router, override in picker)
+- skill router picks top skills for the subject (never loads all)
+- service-first first screen: Give -> Get + one action, plain language
+- normal + 2.0 + phone app forms; accessible plain text beside every page
+- own normal database pair (public+Signature) + 2.0 database pair + DB AI + database website
+- generator independent but linked (own normal+2.0+phone+database forms)
+- linked to master Singularity AI; registry entry for coordinator patch
+- usability checks: 48px targets, keyboard, focus ring, reduced-motion, contrast, screen-reader labels
+- intelligence checks: intent routing, retrieval with citations, fact labels, confidence honesty, error recovery
+- workability checks: executed tests, acceptance evidence, offline/PWA, export/import, undo where state changes
+- privacy: on-device by default, no secrets in public source, export and erase
+- honest labels: sample/generated/measured/simulator kept apart; targets not claims
 
 STACK DECISION — JAH-N WEB DEVELOPMENT KIT
 Chosen (smallest set): Static chat shell (labelled local demo brain); Cloudflare Worker + encrypted server-side key ONLY when a cloud brain is connected

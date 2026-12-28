@@ -32,11 +32,22 @@
       ? T.ALL_FEATURES.filter(function (f) { return input.features.indexOf(f) !== -1; })
       : T.ALL_FEATURES.slice();
     var name = String(input.name || "My 2.0 Website").trim().slice(0, 80) || "My 2.0 Website";
+    var desc0 = String(input.description || "");
+    var picked = null;
+    if (input.visualTemplate && input.visualTemplate !== "auto") {
+      var vt = T.VISUAL_TEMPLATES.filter(function (t) { return t.id === input.visualTemplate; })[0];
+      if (vt) picked = { template: vt, score: 99, why: input.visualTemplateWhy || "chosen in template picker" };
+    }
+    if (!picked) picked = T.pickVisualTemplate(name + " " + desc0, type);
+    var useTemplatePalette = !input.accent && !input.accent2 && !input.accent3 && personality === "jah-n-boundless";
     return {
       name: name, slug: slugify(input.slug || name), type: type, personality: personality,
-      accent: validColor(input.accent, pal.accent),
-      accent2: validColor(input.accent2, pal.accent2),
-      accent3: validColor(input.accent3, pal.accent3),
+      visualTemplate: picked.template.id, visualTemplateName: picked.template.name,
+      visualTemplateWhy: picked.why, visualHero: picked.template.hero, visualLayout: picked.template.layout,
+      utilizedOnCreate: T.UTILIZED_ON_CREATE.slice(),
+      accent: validColor(input.accent, useTemplatePalette ? picked.template.accent : pal.accent),
+      accent2: validColor(input.accent2, useTemplatePalette ? picked.template.accent2 : pal.accent2),
+      accent3: validColor(input.accent3, useTemplatePalette ? picked.template.accent3 : pal.accent3),
       description: String(input.description ||
         ("A modern " + T.TYPES[type].label.toLowerCase() + " website, built with Website Maker 2.0. Free to use."))
         .trim().slice(0, 300),
@@ -66,6 +77,7 @@
         ? "--card:#0a1733;--text:#f4f6ff;--muted:#a7b8d8;--line:rgba(140,180,255,.20);"
         : "--card:#10172c;--text:#f4f6ff;--muted:#a7b0cc;--line:rgba(255,255,255,.13);",
       "--accent:" + cfg.accent + ";--accent2:" + cfg.accent2 + ";--accent3:" + cfg.accent3 + ";",
+      "--vt-hero:" + cfg.visualHero + ";--vt-layout:" + cfg.visualLayout + ";",
       "--ok:#34d399;--warn:#fbbf24;--bad:#f87171;",
       "--grad:linear-gradient(120deg,var(--accent),var(--accent2) 55%,var(--accent3));",
       "--shadow:0 20px 50px rgba(0,0,0,.45);--shadow-sm:0 8px 24px rgba(0,0,0,.30);",
@@ -441,7 +453,9 @@
     var initial = esc((cfg.name.replace(/^[^A-Za-z0-9]+/, "")[0] || "S").toUpperCase());
     var parts = [];
     parts.push("<!DOCTYPE html>");
-    parts.push('<html lang="en" data-theme="' + cfg.theme + '" data-personality="' + cfg.personality + '"' +
+    parts.push('<html lang="en" data-theme="' + cfg.theme + '" data-personality="' + cfg.personality +
+      '" data-visual-template="' + cfg.visualTemplate + '" data-visual-hero="' + cfg.visualHero +
+      '" data-visual-layout="' + cfg.visualLayout + '"' +
       (has(cfg, "animations") ? "" : ' data-motion="off"') + ">");
     parts.push("<head>");
     parts.push('<meta charset="utf-8">');
@@ -484,8 +498,9 @@
       '<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="#top">Home</a><span aria-hidden="true">›</span>' +
       "<span>" + esc(typeLabel) + '</span><span aria-hidden="true">›</span><span aria-current="page">' + esc(cfg.name) + "</span></nav>");
     /* Hero — compact JAH-N identity: copy left, orbit globe right (stacks on phone) */
-    parts.push('<section class="hero hero-compact reveal" id="top"><div class="hero-grid"><div>');
-    parts.push('<span class="eyebrow">JAH-N Boundless Ecosystem · ' + esc(typeLabel) + " · 2.0 · Free to use</span>");
+    parts.push('<section class="hero hero-compact reveal vt-' + cfg.visualTemplate + ' vt-layout-' + cfg.visualLayout + '" id="top"><div class="hero-grid"><div>');
+    parts.push('<span class="eyebrow">JAH-N Boundless Ecosystem · ' + esc(typeLabel) + " · 2.0 · " +
+      esc(cfg.visualTemplateName) + " template · Free to use</span>");
     parts.push("<h1>" + esc(cfg.name) + ' <span class="grad-text">2.0</span></h1>');
     parts.push('<p class="lede">' + esc(cfg.description) + "</p>");
     parts.push('<div class="hero-cta"><a class="btn btn-primary" href="#workspace">Open the workspace</a>' +
@@ -601,7 +616,11 @@
       "JAH-N Boundless Ecosystem identity by default: navy/blue/gold,",
       "infinity logo and favicon, orbit-globe hero, bento cards, and a",
       "stats strip labelled verified snapshot (not live) when stats are on.",
-      "Personality: " + cfg.personality + ".", "",
+      "Personality: " + cfg.personality + ".",
+      "Visual template: " + cfg.visualTemplateName + " (" + cfg.visualTemplate + ") — " + cfg.visualTemplateWhy + ".",
+      "Forms: normal + 2.0 + phone; template utilized on create.", "",
+      "UTILIZED ON CREATE (intelligence / workability / usability defaults)",
+      cfg.utilizedOnCreate.map(function (x) { return "- " + x; }).join("\n"), "",
       "STACK DECISION — " + cfg.stackDecision.kit.toUpperCase(),
       "Chosen (smallest set): " + cfg.stackDecision.stack.join("; "),
       "Why: " + cfg.stackDecision.why,
@@ -632,7 +651,12 @@
       "The same decision is recorded in site-config.json (stackDecision).", "",
       "IDENTITY", "JAH-N Boundless Ecosystem by default (navy/blue/gold, infinity",
       "logo/favicon, orbit hero, bento cards, snapshot-labelled stats).",
-      "Personality: " + cfg.personality + ". Change it in site-config.json.", "",
+      "Personality: " + cfg.personality + ". Change it in site-config.json.",
+      "Visual template: " + cfg.visualTemplateName + " (" + cfg.visualTemplate + ", hero " +
+      cfg.visualHero + ", layout " + cfg.visualLayout + ") — " + cfg.visualTemplateWhy + ".",
+      "Auto-selected per subject/domain on create; override with visualTemplate in site-config.json.", "",
+      "UTILIZED ON CREATE (X4 intelligence/workability/usability defaults)",
+      cfg.utilizedOnCreate.map(function (x) { return "- " + x; }).join("\n"), "",
       "2.0 UPDATE TEMPLATE v2.1 — WEBSITE TRICKS AUTO-APPLIED",
       cfg.tricksApplied.map(function (s) { return "- " + s; }).join("\n"),
       "Full library (220 tricks, GitHub + free options): tricks/ in Anything Maker 2.0.",

@@ -419,10 +419,96 @@
     ].join("\n")
   };
 
+
+  /* Visual templates for the Maker 2.0 design system (all 2.0 sites; normal +
+     phone forms too). Router auto-selects per subject/domain on create —
+     utilized on create, never just listed. Navy/blue/gold family throughout. */
+  var VISUAL_TEMPLATES = [
+    { id:"aurora-glass", name:"Aurora Glass", hero:"aurora", layout:"bento",
+      accent:"#2b8cff", accent2:"#38e1ff", accent3:"#f6b73c",
+      domains:["general","website","platform","ecosystem","anything"], types:["database","ai","docs","tool"],
+      blurb:"Glass bento over aurora navy/blue/gold — the flagship default." },
+    { id:"neon-grid", name:"Neon Grid", hero:"grid", layout:"dashboard",
+      accent:"#2563eb", accent2:"#22d3ee", accent3:"#f5c542",
+      domains:["tech","software","code","developer","command","ops","security","data","dashboard","system"], types:["command","tool","database"],
+      blurb:"Neon grid dashboard for technical and command subjects." },
+    { id:"orbit-mission", name:"Orbit Mission", hero:"orbit", layout:"dashboard",
+      accent:"#1d4ed8", accent2:"#38bdf8", accent3:"#fbbf24",
+      domains:["space","mission","aerospace","satellite","orbit","astronomy","rocket","nasa"], types:["lab","command","database"],
+      blurb:"Orbit rings and mission telemetry for space subjects." },
+    { id:"ledger-gold", name:"Ledger Gold", hero:"rings", layout:"editorial",
+      accent:"#123a7a", accent2:"#0ea5a4", accent3:"#d4a017",
+      domains:["legal","law","finance","money","bank","tax","court","contract","insurance","accounting"], types:["docs","calculator","ai"],
+      blurb:"Calm editorial ledger with gold rules for legal/finance." },
+    { id:"lab-spectrum", name:"Lab Spectrum", hero:"waves", layout:"lab",
+      accent:"#0891b2", accent2:"#34d399", accent3:"#f6b73c",
+      domains:["science","lab","math","physics","chemistry","biology","experiment","research","engineering"], types:["lab","math","calculator"],
+      blurb:"Spectrum waves and instrument panels for science/math." },
+    { id:"market-bento", name:"Market Bento", hero:"aurora", layout:"bento",
+      accent:"#2563eb", accent2:"#f59e0b", accent3:"#38bdf8",
+      domains:["shop","store","market","commerce","product","restaurant","food","booking","travel","hotel"], types:["database","tool","generator"],
+      blurb:"Warm bento shelves for commerce and hospitality." },
+    { id:"clinic-calm", name:"Clinic Calm", hero:"waves", layout:"editorial",
+      accent:"#0e7490", accent2:"#38bdf8", accent3:"#f5c542",
+      domains:["health","clinic","care","wellness","nursing","therapy","medical"], types:["docs","ai","tool"],
+      blurb:"Calm waves, large type, gentle contrast for care subjects." },
+    { id:"studio-canvas", name:"Studio Canvas", hero:"aurora", layout:"bento",
+      accent:"#7c6cff", accent2:"#38e1ff", accent3:"#f6b73c",
+      domains:["art","design","music","story","creative","photo","video","game","studio"], types:["generator","tool","docs"],
+      blurb:"Canvas aurora and studio bento for creative subjects." },
+    { id:"archive-ledger", name:"Archive Ledger", hero:"grid", layout:"editorial",
+      accent:"#1e40af", accent2:"#93c5fd", accent3:"#f5c542",
+      domains:["archive","history","library","catalog","records","dictionary","wiki","patent","museum"], types:["database","docs"],
+      blurb:"Archive grid and ledger rows for records and history." },
+    { id:"chat-nebula", name:"Chat Nebula", hero:"orbit", layout:"chat",
+      accent:"#2b8cff", accent2:"#a78bfa", accent3:"#f6b73c",
+      domains:["ai","chat","assistant","agent","singularity","brain","intelligence"], types:["ai"],
+      blurb:"Nebula chat front door for AI subjects." },
+    { id:"field-guide", name:"Field Guide", hero:"waves", layout:"editorial",
+      accent:"#166534", accent2:"#38bdf8", accent3:"#f5c542",
+      domains:["education","learn","school","guide","nature","garden","farm","kids","lesson"], types:["docs","tool","lab"],
+      blurb:"Field-guide editorial for learning and nature." },
+    { id:"maker-forge", name:"Maker Forge", hero:"grid", layout:"bento",
+      accent:"#b45309", accent2:"#38bdf8", accent3:"#f6b73c",
+      domains:["maker","build","generator","calculator","workshop","craft","repair","forge"], types:["generator","calculator","tool"],
+      blurb:"Forge grid and tool bento for makers and generators." }
+  ];
+  function pickVisualTemplate(subject, type) {
+    var hay = String(subject || "").toLowerCase();
+    var best = VISUAL_TEMPLATES[0], bestScore = 0, why = "default flagship (no domain match)";
+    VISUAL_TEMPLATES.forEach(function (t) {
+      var score = 0, hits = [];
+      t.domains.forEach(function (d) { if (hay.indexOf(d) !== -1) { score += 3; hits.push(d); } });
+      if (type && t.types.indexOf(type) !== -1) score += 1;
+      if (score > bestScore) { best = t; bestScore = score;
+        why = hits.length ? "domain match: " + hits.join(", ") : "type match: " + type; }
+    });
+    return { template: best, score: bestScore, why: why,
+      rule: "auto-selected per subject/domain on create; picker can override; normal + 2.0 + phone forms" };
+  }
+  /* X4 intelligence/workability/usability — utilized-on-create defaults.
+     Every created site/skill ships these checks on, not as a list to admire. */
+  var UTILIZED_ON_CREATE = [
+    "visual template auto-selected per subject/domain (router, override in picker)",
+    "skill router picks top skills for the subject (never loads all)",
+    "service-first first screen: Give -> Get + one action, plain language",
+    "normal + 2.0 + phone app forms; accessible plain text beside every page",
+    "own normal database pair (public+Signature) + 2.0 database pair + DB AI + database website",
+    "generator independent but linked (own normal+2.0+phone+database forms)",
+    "linked to master Singularity AI; registry entry for coordinator patch",
+    "usability checks: 48px targets, keyboard, focus ring, reduced-motion, contrast, screen-reader labels",
+    "intelligence checks: intent routing, retrieval with citations, fact labels, confidence honesty, error recovery",
+    "workability checks: executed tests, acceptance evidence, offline/PWA, export/import, undo where state changes",
+    "privacy: on-device by default, no secrets in public source, export and erase",
+    "honest labels: sample/generated/measured/simulator kept apart; targets not claims"
+  ];
+
   var api = { esc: esc, TYPES: TYPES, PERSONALITIES: PERSONALITIES, TEMPLATES: TEMPLATES,
     ALL_FEATURES: ALL_FEATURES, SNAPSHOT: SNAPSHOT, KIT: KIT,
     STACK_DECISIONS: STACK_DECISIONS, stackDecision: stackDecision,
     COMMAND_ACTIONS: COMMAND_ACTIONS, searchCommands: searchCommands,
+    VISUAL_TEMPLATES: VISUAL_TEMPLATES, pickVisualTemplate: pickVisualTemplate,
+    UTILIZED_ON_CREATE: UTILIZED_ON_CREATE,
     section: section, appJs: function (t) { return APP_JS[t] || ""; } };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.JAH_TEMPLATES = api;
