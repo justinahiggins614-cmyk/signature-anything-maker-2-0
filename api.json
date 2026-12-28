@@ -47,5 +47,16 @@
   "skills_manifest": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/data/manifest.json",
   "visual_templates": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/templates.html",
   "visual_templates_count": 12,
-  "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+  "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+  "image_3d_master_instance": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/",
+  "image_3d_products": {
+    "image_studio": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/",
+    "holo_3d_studio": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/",
+    "image_fixer": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/"
+  },
+  "image_3d_databases": 16,
+  "image_3d_records": 292,
+  "image_3d_registry": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/singularity-registry.json",
+  "image_3d_cloud": "READY FOR TAP \u2014 nano-banana-grade cloud not connected; on-device engines live; no fake generation claim",
+  "image_3d_chatgpt": "BLOCKED \u2014 no connector/live browser in builder run; not asked, not claimed; question in registry"
 }

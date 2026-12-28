@@ -35,3 +35,14 @@ Free Stack Builder: free-stack/ original free-stack/original.html
 - Store: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/
 - Manifest: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/data/manifest.json
 - Visual templates (12, auto-select per subject on create): https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/templates.html
+
+## Image + 3D/Holographic AI Master Instance (2026-12-28)
+Separate product instances networked into one master Singularity instance. Each normal + 2.0 + phone + accessible,
+normal database pair + 2.0 database pair, DB AI, database website, generator independent but linked.
+16 databases, 292 records. On-device procedural art / canvas hologram OBJ / fixer brand kit live;
+nano-banana-grade cloud READY FOR TAP, honestly labelled. ChatGPT actual-vs-blocked: BLOCKED, not claimed.
+- Hub: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/
+- Image Studio: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/
+- 3D/Holographic Studio: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/
+- Image Fixer + Brand Kit: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/
+- Registry (sources + weeded + ChatGPT status): https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/singularity-registry.json

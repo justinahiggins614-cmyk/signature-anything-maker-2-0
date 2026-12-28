@@ -1,0 +1,173 @@
+{
+ "registry": "image-3d-master-instance",
+ "updated": "2026-12-28",
+ "author": "Anonymous of Peace",
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "hub": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/",
+ "products": {
+  "image-studio": {
+   "name": "Signature Image Studio",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/",
+   "normal": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/original.html",
+   "phone": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/app.html",
+   "accessible": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/accessible.txt",
+   "database": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/database.html",
+   "generator": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/generator.html",
+   "data": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/data.json",
+   "databases": 4,
+   "records": 100
+  },
+  "holo-3d-studio": {
+   "name": "Signature 3D / Holographic Studio",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/",
+   "normal": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/original.html",
+   "phone": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/app.html",
+   "accessible": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/accessible.txt",
+   "database": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/database.html",
+   "generator": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/generator.html",
+   "data": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/data.json",
+   "databases": 4,
+   "records": 88
+  },
+  "image-fixer": {
+   "name": "Signature Image Fixer + Brand Kit",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/",
+   "normal": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/original.html",
+   "phone": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/app.html",
+   "accessible": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/accessible.txt",
+   "database": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/database.html",
+   "generator": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/generator.html",
+   "data": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/data.json",
+   "databases": 4,
+   "records": 72
+  }
+ },
+ "chatgpt": {
+  "status": "BLOCKED",
+  "detail": "No ChatGPT connector available and this builder cannot operate a live browser; ChatGPT was NOT asked and no review is claimed. Question prepared for owner/coordinator to ask.",
+  "question": "Review this plan for a free on-device image + 3D/holographic studio suite (procedural SVG art, canvas hologram mesh renderer with OBJ export, on-device fixer/brand kit, cloud AI image ready-for-tap): what are the best features to add, what should be cut, and what quality bar should poster/thumbnail/cover output meet?"
+ },
+ "cloud": {
+  "status": "READY FOR TAP",
+  "detail": "Nano-banana-grade cloud image/3D/upscale needs owner provider tap in backend; on-device engines live now."
+ },
+ "sources": [
+  {
+   "title": "Google Gemini Apps Help \u2014 generate & edit images (Nano Banana)",
+   "url": "https://support.google.com/gemini/answer/14286560",
+   "used_for": "Object select, restyle, resize, erase, undo/redo, transparent background, accurate text, subject consistency."
+  },
+  {
+   "title": "AI Image Editors Compared: Nano Banana, GPT Image, Seedream",
+   "url": "https://www.promptvideo.pro/ai-image-editor",
+   "used_for": "Point-to-edit, layers, transparent assets, resolution/upscale comparison; checked Dec 2026 per source."
+  },
+  {
+   "title": "Nano Banana 3 vs 2.1 vs GPT Image 2.6",
+   "url": "https://sortwell.net/en/ai-tools/nano-banana-3-vs-nano-banana-2-1-vs-gpt-image-2-6-comparison",
+   "used_for": "Mask/object edits, layer decomposition, RGBA cutouts, layered SVG, HEX/font/style locking, upscale stages."
+  },
+  {
+   "title": "AI Prompt Formula for YouTube Covers",
+   "url": "https://coverecho.com/guides/ai-prompt-formula-youtube-covers",
+   "used_for": "Keep / Change / Title / Framing formula; 2-4 headline words; safe margins; prompt bloat is the enemy."
+  },
+  {
+   "title": "AI Poster Collage: layer-by-layer workflow",
+   "url": "https://phosphene.cc/blog/agentic-poster-collage-workflow",
+   "used_for": "Design vocabulary first, structured brief, lock identity, inspect layers \u2014 model as renderer, human as art director."
+  },
+  {
+   "title": "How to Make AI Images (tutorial)",
+   "url": "https://videoinprompt.com/tutorials/how-to-make-ai-images",
+   "used_for": "Subject/place/light prompt order, shape+size per platform, quoted poster text, transparent PNG, seed."
+  },
+  {
+   "title": "YouTube Thumbnail Generator with Nano Banana (skill)",
+   "url": "https://bytesagain.com/skill/youtube-cover-nano-banana",
+   "used_for": "One dominant idea, 2-6 overlay words, 16:9, high contrast, readable small, self-critique once."
+  },
+  {
+   "title": "Hologram Shader: Cyan Apparition (GLSL/WebGL)",
+   "url": "https://www.akshaypachouri.com/shaders/holo-scan-phantom/",
+   "used_for": "Edge glow, scan lines, climbing bars, glitch displacement, alpha from brightness."
+  },
+  {
+   "title": "Hologram & Glitch \u2014 raymarched 3D holographic display",
+   "url": "https://moonjump.com/forum/shaders-glsl/hologram-glitch-effect-raymarched-3d-holographic-display-in--89e49b",
+   "used_for": "Translucent object + scanlines + chromatic aberration + glitch + cyan glow stack."
+  },
+  {
+   "title": "Hologram \u2014 Shaders From Zero (MasterAllArts)",
+   "url": "https://www.masterallarts.com/learn/shaders-from-zero/09-hologram/",
+   "used_for": "Four layers: Fresnel rim, scanlines, flicker, glitch. Fresnel is the key cue."
+  },
+  {
+   "title": "Unity Learn \u2014 Create a Hologram shader",
+   "url": "https://learn.unity.com/tutorial/create-a-hologram-shader?language=en",
+   "used_for": "Fresnel + animated scan lines + noise flicker, time-based UV animation."
+  },
+  {
+   "title": "80 Level \u2014 Hologram effects in Unity URP (YouTube walkthroughs embedded)",
+   "url": "https://80.lv/articles/how-to-create-hologram-effects-in-unity-urp-with-shader-graph",
+   "used_for": "YouTube topic: Shader Graph hologram, dot patterns, dual edge detection, bloom. Videos: youtube.com/embed/JWlAchhswCQ and Xn5ZRHGQduY (as listed by source)."
+  },
+  {
+   "title": "HDR Holographic Effects with CSS/JS",
+   "url": "https://www.haasonsaas.com/blog/hdr-holographic-effects/",
+   "used_for": "Layered interference, diffraction lines, mouse-tracked shimmer, perspective tilt. HDR-only parts weeded out for phones."
+  },
+  {
+   "title": "Text to 3D: how AI makes 3D models",
+   "url": "https://cyborb.ai/blog/text-to-3d-models",
+   "used_for": "Shape then PBR materials; image-to-3D control; GLB/USDZ/FBX/OBJ/STL/3MF export guide."
+  },
+  {
+   "title": "Best AI 3D Model Generation Tools 2026",
+   "url": "https://stigstack.com/comparisons/ai-3d-model-generation-tools/",
+   "used_for": "Text/image-to-3D, PBR, auto-rig, topology, engine exports; cleanup still needed."
+  },
+  {
+   "title": "Best AI 3D Model Generators 2026",
+   "url": "https://www.toolzoo.io/ai-3d-tools",
+   "used_for": "Feature matrix: rigging, Blender, API, batch; export formats decide destination."
+  },
+  {
+   "title": "AI Image Tools for Designers: vectorize, remove BG, upscale",
+   "url": "https://vectosolve.com/blog/best-ai-image-tools-designers-2026",
+   "used_for": "Consolidation: SVG vectorize + background removal + 2x/4x upscale + logo in one place."
+  },
+  {
+   "title": "Best Background Remover Tools 2026",
+   "url": "https://www.cysoro.com/blog/best-background-remover-tools/",
+   "used_for": "Cutout quality, watermark traps, remove.bg standalone closed 1 Dec 2026 per source \u2014 do not build on it."
+  },
+  {
+   "title": "Best AI Logo & Graphic Design Tools 2026",
+   "url": "https://techsuccesscommunications.com/ai-tools/ai-logo-and-graphic-design-tools/",
+   "used_for": "Brand kit = logo + colors + fonts + templates; SVG matters for scaling; paywalled-download traps."
+  }
+ ],
+ "weeded": [
+  "Fake cloud claims \u2014 weeded: no page here pretends a cloud model ran. Cloud is labelled READY FOR TAP.",
+  "Watermarked / low-res free exports \u2014 weeded: every download here is full-size, no watermark, free to use.",
+  "remove.bg standalone workflow \u2014 weeded: sources report it closed 1 Dec 2026; on-device corner-key works now, cloud cutout is ready-for-tap.",
+  "Prompt bloat (buzzword walls) \u2014 weeded: Keep/Change/Title/Framing brief instead.",
+  "HDR-only hologram tricks \u2014 weeded as default: most phones are SDR; layered scanline/Fresnel/glitch works everywhere.",
+  "Heavy raymarching as the only 3D path \u2014 weeded for phone: software mesh renderer + OBJ export runs on-device; cloud text-to-3D ready-for-tap.",
+  "CC-BY / credit-required free 3D models \u2014 weeded: meshes here are original procedural, free to use.",
+  "Paywalled SVG logo downloads \u2014 weeded: brand-kit SVG downloads free.",
+  "ChatGPT review claim \u2014 weeded: BLOCKED, recorded honestly below, never claimed."
+ ],
+ "hub_databases": 4,
+ "total_databases": 16,
+ "total_records": 292,
+ "routes": {
+  "hub": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/",
+  "hub_normal": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/original.html",
+  "hub_phone": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/app.html",
+  "hub_accessible": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/accessible.txt",
+  "hub_database": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/database.html",
+  "hub_generator": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/generator.html"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "name": "Signature 3D / Holographic Studio",
+ "short_name": "3D / Holographic Studio",
+ "start_url": "app.html",
+ "display": "standalone",
+ "background_color": "#02081c",
+ "theme_color": "#02081c",
+ "icons": [
+  {
+   "src": "../../favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

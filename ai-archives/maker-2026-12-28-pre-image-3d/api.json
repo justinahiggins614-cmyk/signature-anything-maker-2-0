@@ -1,0 +1,51 @@
+{
+  "name": "Signature Anything Maker 2.0",
+  "author": "Anonymous of Peace",
+  "free": true,
+  "free_label": "free to use, no payment needed",
+  "updated": "2026-12-28",
+  "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+  "plain_text": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/accessible.txt",
+  "llms": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/llms.txt",
+  "api": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/api.json",
+  "skills_store": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/",
+  "kit": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/kit/",
+  "blueprint_maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/blueprint-maker/",
+  "pull_manifest": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/pull-manifest.json",
+  "design_preview": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-preview.html",
+  "subject_profile": {
+    "subject": "website builder and 2.0 website standard (standalone builder system tool)",
+    "separation": "Maker is the separate builder, not ELF; ELF 2.0 is legal-only, builder tools live in the Maker",
+    "rule": "subject-focused builder; pull Skills Store, Kit and Blueprint Maker on demand per site; honest labels, targets not claims",
+    "brain": "generated AI sites get a labelled local demo brain; no cloud backend claimed"
+  },
+  "privacy": "runs entirely in the browser; no account, no external calls; settings and questions stay on device",
+  "site_types": 9,
+  "templates": 18,
+  "acceptance_checks": 13,
+  "snapshot": {
+    "date": "2026-12-21",
+    "label": "Verified snapshot 2026-12-21 (not live) \u2014 main and live-shell match",
+    "databases_main": 88336,
+    "databases_live_shell": 88336,
+    "websites_main": 92247,
+    "records_main": 15215211
+  },
+  "design_system": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/",
+  "website_types": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+  "website_types_count": 513,
+  "website_type_categories": 40,
+  "website_types_variants": [
+    "static",
+    "non-static"
+  ],
+  "story_writer": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/story-writer/",
+  "theme_maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/theme-maker/",
+  "skills_store_sets": 3782,
+  "skills_store_databases": 15128,
+  "skills_store_records": 181536,
+  "skills_manifest": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/data/manifest.json",
+  "visual_templates": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/templates.html",
+  "visual_templates_count": 12,
+  "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+}

@@ -1,0 +1,520 @@
+{
+ "items": [
+  {
+   "title": "Signature Image Studio",
+   "kind": "separate product instance",
+   "detail": "Prompt to procedural SVG/canvas art: layered aurora gradients, cosmic/city/landscape/bauhaus motifs, real typography, 4 variants, edit controls, PNG/SVG download. Cloud AI image (nano-banana-grade target) ready for tap, honestly labelled.",
+   "url": "image-studio/"
+  },
+  {
+   "title": "Prompt formula",
+   "kind": "Image Studio \u00b7 method",
+   "detail": "Subject, place, light, framing, style \u2014 in that order. Short beats bloated.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Keep Change Title Framing",
+   "kind": "Image Studio \u00b7 method",
+   "detail": "Cloud-edit brief structure: keep traits, one change, exact quoted title, safe-margin framing.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Thumbnail rule",
+   "kind": "Image Studio \u00b7 template",
+   "detail": "One dominant subject, 2-6 headline words, high contrast, bottom-right clear, readable at phone size.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Poster layers",
+   "kind": "Image Studio \u00b7 method",
+   "detail": "Paper base, motif, diagonal/shape layer, cropped type, texture. Inspect at export size.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Cover rule",
+   "kind": "Image Studio \u00b7 template",
+   "detail": "Title huge, author small, one motif, spine-safe margins, test at thumbnail size.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Logo mark",
+   "kind": "Image Studio \u00b7 template",
+   "detail": "One shape, works one-color, SVG first, test at 16px favicon size.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Aurora style",
+   "kind": "Image Studio \u00b7 style",
+   "detail": "Layered ribbons, glow blobs, stars, ringed planet. Dream/magic/sky prompts auto-select it.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Neon city style",
+   "kind": "Image Studio \u00b7 style",
+   "detail": "Skyline layers, lit windows, wet-street reflections, moon. City/cyber prompts auto-select it.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Cosmic style",
+   "kind": "Image Studio \u00b7 style",
+   "detail": "Ringed planet, orbit rings, nebula glow, starfield.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Landscape style",
+   "kind": "Image Studio \u00b7 style",
+   "detail": "Sun disc, three ridge layers with rim light.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Bauhaus style",
+   "kind": "Image Studio \u00b7 style",
+   "detail": "Circles, bars, triangles, ring motif, Swiss grid energy.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Risograph style",
+   "kind": "Image Studio \u00b7 style",
+   "detail": "Paper palette, print shapes, misregistration feel.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Holographic style",
+   "kind": "Image Studio \u00b7 style",
+   "detail": "Scanlined planet, projector cone, cyan projection.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Object-level edit",
+   "kind": "Image Studio \u00b7 cloud-target",
+   "detail": "Nano-banana-grade target: tap/doodle/prompt to edit one object, rest unchanged. Ready for tap.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Layer split",
+   "kind": "Image Studio \u00b7 cloud-target",
+   "detail": "Split flat image into background/object/text layers; layered SVG with editable text. Ready for tap.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Transparent cutout",
+   "kind": "Image Studio \u00b7 cloud-target",
+   "detail": "Native RGBA subject cutout. On-device corner-key in Fixer now; cloud version ready for tap.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Style locking",
+   "kind": "Image Studio \u00b7 cloud-target",
+   "detail": "Exact HEX, named fonts, reference images, @style tags for brand consistency. Ready for tap.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Text in image",
+   "kind": "Image Studio \u00b7 method",
+   "detail": "Exact words in quotes, short headline, big type. Procedural engine renders text exactly \u2014 no spelling drift.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Variants",
+   "kind": "Image Studio \u00b7 method",
+   "detail": "Generate 4, keep the better one, shuffle seed. Same seed, same art.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Export sizes",
+   "kind": "Image Studio \u00b7 guide",
+   "detail": "Square 1080, poster 1080x1620, cover 1600x2400, thumbnail 1280x720, story 1080x1920, banner 1920x640.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "PNG vs SVG",
+   "kind": "Image Studio \u00b7 guide",
+   "detail": "PNG for posting/printing raster; SVG for scaling, editing, logos.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Palette boundless",
+   "kind": "Image Studio \u00b7 palette",
+   "detail": "Navy/blue/gold master palette.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Palette aurora",
+   "kind": "Image Studio \u00b7 palette",
+   "detail": "Mint/cyan/lime on deep teal.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Palette gold noir",
+   "kind": "Image Studio \u00b7 palette",
+   "detail": "Luxury black and gold.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Honest cloud label",
+   "kind": "Image Studio \u00b7 rule",
+   "detail": "Cloud AI image is ready for tap, not connected. Never claim a cloud model ran when it did not.",
+   "url": "image-studio/database.html"
+  },
+  {
+   "title": "Signature 3D / Holographic Studio",
+   "kind": "separate product instance",
+   "detail": "Canvas 3D wireframe/solid/holographic objects \u2014 icosahedron, torus, cube, sphere, pyramid, DNA helix, galaxy \u2014 rotate/zoom, Fresnel-style rim, scanlines, chromatic split, glitch slice, projector cone, PNG + OBJ export. Cloud text/image-to-3D ready for tap.",
+   "url": "holo-3d-studio/"
+  },
+  {
+   "title": "Fresnel rim",
+   "kind": "3D/Holo Studio \u00b7 shader",
+   "detail": "Edges glow brighter than center \u2014 the single most important hologram cue.",
+   "url": "holo-3d-studio/database.html"
+  },
+  {
+   "title": "Scanlines",
+   "kind": "3D/Holo Studio \u00b7 shader",
+   "detail": "Horizontal bands, sine on Y, moving projector raster.",
+   "url": "holo-3d-studio/database.html"
+  },
+  {
+   "title": "Flicker",
+   "kind": "3D/Holo Studio \u00b7 shader",
+   "detail": "Tiny brightness wobble sells the projector.",
+   "url": "holo-3d-studio/database.html"
+  },
+  {
+   "title": "Glitch slice",
+   "kind": "3D/Holo Studio \u00b7 shader",
+   "detail": "Rare horizontal displacement burst, chromatic split.",
+   "url": "holo-3d-studio/database.html"
+  },
+  {
+   "title": "Chromatic aberration",
+   "kind": "3D/Holo Studio \u00b7 shader",
+   "detail": "Red/cyan offset copies at edges.",
+   "url": "holo-3d-studio/database.html"
+  },
+  {
+   "title": "Projector cone",
+   "kind": "3D/Holo Studio \u00b7 scene",
+   "detail": "Base ellipse + light cone grounds the projection.",
+   "url": "holo-3d-studio/database.html"
+  },
+  {
+   "title": "Icosahedron",
+   "kind": "3D/Holo Studio \u00b7 object",
+   "detail": "20-face gem, default hero object.",
+   "url": "holo-3d-studio/database.html"
+  },
+  {
+   "title": "Torus",
+   "kind": "3D/Holo Studio \u00b7 object",
+   "detail": "Parametric donut mesh, smooth shading bands.",
+   "url": "holo-3d-studio/database.html"
+  },
+  {
+   "title": "Helix",
+   "kind": "3D/Holo Studio \u00b7 object",
+   "detail": "Double-helix chain of small icosahedra.",
+   "url": "holo-3d-studio/database.html"
+  },
+  {
+   "title": "Galaxy",
+   "kind": "3D/Holo Studio \u00b7 object",
+   "detail": "Spiral-arm point cloud, gold core stars.",
+   "url": "holo-3d-studio/database.html"
+  },
+  {
+   "title": "Cube sphere pyramid",
+   "kind": "3D/Holo Studio \u00b7 object",
+   "detail": "Classic solids, painter-sorted faces, lambert-style light.",
+   "url": "holo-3d-studio/database.html"
+  },
+  {
+   "title": "OBJ export",
+   "kind": "3D/Holo Studio \u00b7 export",
+   "detail": "Real vertices/faces, opens in Blender and most 3D apps.",
+   "url": "holo-3d-studio/database.html"
+  },
+  {
+   "title": "GLB guide",
+   "kind": "3D/Holo Studio \u00b7 export",
+   "detail": "GLB for web/Android AR, USDZ iPhone AR, FBX game engines, STL/3MF printing.",
+   "url": "holo-3d-studio/database.html"
+  },
+  {
+   "title": "Text to 3D",
+   "kind": "3D/Holo Studio \u00b7 cloud-target",
+   "detail": "Shape first, then PBR materials. Ready for tap; on-device mesh works now.",
+   "url": "holo-3d-studio/database.html"
+  },
+  {
+   "title": "Image to 3D",
+   "kind": "3D/Holo Studio \u00b7 cloud-target",
+   "detail": "Perfect the picture first, then convert \u2014 more control than text. Ready for tap.",
+   "url": "holo-3d-studio/database.html"
+  },
+  {
+   "title": "PBR materials",
+   "kind": "3D/Holo Studio \u00b7 cloud-target",
+   "detail": "Albedo/normal/roughness/metallic texture set. Ready for tap.",
+   "url": "holo-3d-studio/database.html"
+  },
+  {
+   "title": "Auto-rig",
+   "kind": "3D/Holo Studio \u00b7 cloud-target",
+   "detail": "Skeleton + preset animations for characters. Ready for tap.",
+   "url": "holo-3d-studio/database.html"
+  },
+  {
+   "title": "Topology",
+   "kind": "3D/Holo Studio \u00b7 guide",
+   "detail": "Quad/low-poly for engines, watertight for printing, cleanup almost always needed.",
+   "url": "holo-3d-studio/database.html"
+  },
+  {
+   "title": "Touch rotate",
+   "kind": "3D/Holo Studio \u00b7 interaction",
+   "detail": "Drag rotate, wheel/pinch/buttons zoom, 48px targets.",
+   "url": "holo-3d-studio/database.html"
+  },
+  {
+   "title": "Reduced motion",
+   "kind": "3D/Holo Studio \u00b7 accessibility",
+   "detail": "Spin off by default when the device asks for reduced motion.",
+   "url": "holo-3d-studio/database.html"
+  },
+  {
+   "title": "Wire solid holo",
+   "kind": "3D/Holo Studio \u00b7 mode",
+   "detail": "Three render modes: wireframe, lit solid, full hologram stack.",
+   "url": "holo-3d-studio/database.html"
+  },
+  {
+   "title": "Honest 3D label",
+   "kind": "3D/Holo Studio \u00b7 rule",
+   "detail": "Software renderer on-device; no cloud mesh generation claimed.",
+   "url": "holo-3d-studio/database.html"
+  },
+  {
+   "title": "Signature Image Fixer + Brand Kit",
+   "kind": "separate product instance",
+   "detail": "On-device image fixer: brightness/contrast/saturation, rotate/flip/square crop, 1x/2x/4x resample upscale with honest guide, corner-color background removal with feather, background replace, dominant-color palette extraction, brand-kit SVG. True AI upscale/cutout ready for tap.",
+   "url": "image-fixer/"
+  },
+  {
+   "title": "Upscale honest",
+   "kind": "Image Fixer \u00b7 guide",
+   "detail": "On-device = high-quality resampling. True AI detail invention is cloud ready-for-tap, not claimed.",
+   "url": "image-fixer/database.html"
+  },
+  {
+   "title": "Background key",
+   "kind": "Image Fixer \u00b7 method",
+   "detail": "Corner color sampled, tolerance + feather edge, transparent PNG out.",
+   "url": "image-fixer/database.html"
+  },
+  {
+   "title": "Background replace",
+   "kind": "Image Fixer \u00b7 method",
+   "detail": "Key then composite over brand color.",
+   "url": "image-fixer/database.html"
+  },
+  {
+   "title": "Palette extraction",
+   "kind": "Image Fixer \u00b7 method",
+   "detail": "Quantized dominant colors from the image itself, HEX swatches.",
+   "url": "image-fixer/database.html"
+  },
+  {
+   "title": "Brand kit",
+   "kind": "Image Fixer \u00b7 template",
+   "detail": "Logo lockup + palette + type in one downloadable SVG.",
+   "url": "image-fixer/database.html"
+  },
+  {
+   "title": "Logo SVG rule",
+   "kind": "Image Fixer \u00b7 guide",
+   "detail": "Vector scales card to billboard; PNG pixelates. Always keep an SVG master.",
+   "url": "image-fixer/database.html"
+  },
+  {
+   "title": "Favicon sizes",
+   "kind": "Image Fixer \u00b7 guide",
+   "detail": "Test mark at 16/32/180px; simplify until it reads.",
+   "url": "image-fixer/database.html"
+  },
+  {
+   "title": "Social sizes",
+   "kind": "Image Fixer \u00b7 guide",
+   "detail": "Square post, 1280x720 thumbnail, 1080x1920 story, banner safe strip center.",
+   "url": "image-fixer/database.html"
+  },
+  {
+   "title": "Contrast fix",
+   "kind": "Image Fixer \u00b7 method",
+   "detail": "Lift contrast before saturation; check skin/product color after.",
+   "url": "image-fixer/database.html"
+  },
+  {
+   "title": "Square crop",
+   "kind": "Image Fixer \u00b7 method",
+   "detail": "Center crop for posts and avatars.",
+   "url": "image-fixer/database.html"
+  },
+  {
+   "title": "Rotate flip",
+   "kind": "Image Fixer \u00b7 method",
+   "detail": "Orientation fixes without re-uploading anywhere.",
+   "url": "image-fixer/database.html"
+  },
+  {
+   "title": "Privacy",
+   "kind": "Image Fixer \u00b7 rule",
+   "detail": "Image never leaves the device. No upload, no account.",
+   "url": "image-fixer/database.html"
+  },
+  {
+   "title": "AI cutout",
+   "kind": "Image Fixer \u00b7 cloud-target",
+   "detail": "Hair/fur-perfect segmentation. Ready for tap; corner-key works now.",
+   "url": "image-fixer/database.html"
+  },
+  {
+   "title": "AI upscale 4K 8K",
+   "kind": "Image Fixer \u00b7 cloud-target",
+   "detail": "Prompt-free cloud upscaling stages. Ready for tap.",
+   "url": "image-fixer/database.html"
+  },
+  {
+   "title": "Face restore",
+   "kind": "Image Fixer \u00b7 cloud-target",
+   "detail": "Restoration of old/blurry faces. Ready for tap, consent matters.",
+   "url": "image-fixer/database.html"
+  },
+  {
+   "title": "Vectorize",
+   "kind": "Image Fixer \u00b7 cloud-target",
+   "detail": "Raster to clean production SVG. Ready for tap; brand SVG works now.",
+   "url": "image-fixer/database.html"
+  },
+  {
+   "title": "Watermark trap",
+   "kind": "Image Fixer \u00b7 weed",
+   "detail": "Free exports that are watermarked or tiny are weeded out \u2014 full-size here.",
+   "url": "image-fixer/database.html"
+  },
+  {
+   "title": "remove.bg closed",
+   "kind": "Image Fixer \u00b7 weed",
+   "detail": "Standalone site reported closed 1 Dec 2026 \u2014 do not build a workflow on it.",
+   "url": "image-fixer/database.html"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Google Gemini Apps Help \u2014 generate & edit images (Nano Banana)",
+   "url": "https://support.google.com/gemini/answer/14286560",
+   "used_for": "Object select, restyle, resize, erase, undo/redo, transparent background, accurate text, subject consistency."
+  },
+  {
+   "title": "AI Image Editors Compared: Nano Banana, GPT Image, Seedream",
+   "url": "https://www.promptvideo.pro/ai-image-editor",
+   "used_for": "Point-to-edit, layers, transparent assets, resolution/upscale comparison; checked Dec 2026 per source."
+  },
+  {
+   "title": "Nano Banana 3 vs 2.1 vs GPT Image 2.6",
+   "url": "https://sortwell.net/en/ai-tools/nano-banana-3-vs-nano-banana-2-1-vs-gpt-image-2-6-comparison",
+   "used_for": "Mask/object edits, layer decomposition, RGBA cutouts, layered SVG, HEX/font/style locking, upscale stages."
+  },
+  {
+   "title": "AI Prompt Formula for YouTube Covers",
+   "url": "https://coverecho.com/guides/ai-prompt-formula-youtube-covers",
+   "used_for": "Keep / Change / Title / Framing formula; 2-4 headline words; safe margins; prompt bloat is the enemy."
+  },
+  {
+   "title": "AI Poster Collage: layer-by-layer workflow",
+   "url": "https://phosphene.cc/blog/agentic-poster-collage-workflow",
+   "used_for": "Design vocabulary first, structured brief, lock identity, inspect layers \u2014 model as renderer, human as art director."
+  },
+  {
+   "title": "How to Make AI Images (tutorial)",
+   "url": "https://videoinprompt.com/tutorials/how-to-make-ai-images",
+   "used_for": "Subject/place/light prompt order, shape+size per platform, quoted poster text, transparent PNG, seed."
+  },
+  {
+   "title": "YouTube Thumbnail Generator with Nano Banana (skill)",
+   "url": "https://bytesagain.com/skill/youtube-cover-nano-banana",
+   "used_for": "One dominant idea, 2-6 overlay words, 16:9, high contrast, readable small, self-critique once."
+  },
+  {
+   "title": "Hologram Shader: Cyan Apparition (GLSL/WebGL)",
+   "url": "https://www.akshaypachouri.com/shaders/holo-scan-phantom/",
+   "used_for": "Edge glow, scan lines, climbing bars, glitch displacement, alpha from brightness."
+  },
+  {
+   "title": "Hologram & Glitch \u2014 raymarched 3D holographic display",
+   "url": "https://moonjump.com/forum/shaders-glsl/hologram-glitch-effect-raymarched-3d-holographic-display-in--89e49b",
+   "used_for": "Translucent object + scanlines + chromatic aberration + glitch + cyan glow stack."
+  },
+  {
+   "title": "Hologram \u2014 Shaders From Zero (MasterAllArts)",
+   "url": "https://www.masterallarts.com/learn/shaders-from-zero/09-hologram/",
+   "used_for": "Four layers: Fresnel rim, scanlines, flicker, glitch. Fresnel is the key cue."
+  },
+  {
+   "title": "Unity Learn \u2014 Create a Hologram shader",
+   "url": "https://learn.unity.com/tutorial/create-a-hologram-shader?language=en",
+   "used_for": "Fresnel + animated scan lines + noise flicker, time-based UV animation."
+  },
+  {
+   "title": "80 Level \u2014 Hologram effects in Unity URP (YouTube walkthroughs embedded)",
+   "url": "https://80.lv/articles/how-to-create-hologram-effects-in-unity-urp-with-shader-graph",
+   "used_for": "YouTube topic: Shader Graph hologram, dot patterns, dual edge detection, bloom. Videos: youtube.com/embed/JWlAchhswCQ and Xn5ZRHGQduY (as listed by source)."
+  },
+  {
+   "title": "HDR Holographic Effects with CSS/JS",
+   "url": "https://www.haasonsaas.com/blog/hdr-holographic-effects/",
+   "used_for": "Layered interference, diffraction lines, mouse-tracked shimmer, perspective tilt. HDR-only parts weeded out for phones."
+  },
+  {
+   "title": "Text to 3D: how AI makes 3D models",
+   "url": "https://cyborb.ai/blog/text-to-3d-models",
+   "used_for": "Shape then PBR materials; image-to-3D control; GLB/USDZ/FBX/OBJ/STL/3MF export guide."
+  },
+  {
+   "title": "Best AI 3D Model Generation Tools 2026",
+   "url": "https://stigstack.com/comparisons/ai-3d-model-generation-tools/",
+   "used_for": "Text/image-to-3D, PBR, auto-rig, topology, engine exports; cleanup still needed."
+  },
+  {
+   "title": "Best AI 3D Model Generators 2026",
+   "url": "https://www.toolzoo.io/ai-3d-tools",
+   "used_for": "Feature matrix: rigging, Blender, API, batch; export formats decide destination."
+  },
+  {
+   "title": "AI Image Tools for Designers: vectorize, remove BG, upscale",
+   "url": "https://vectosolve.com/blog/best-ai-image-tools-designers-2026",
+   "used_for": "Consolidation: SVG vectorize + background removal + 2x/4x upscale + logo in one place."
+  },
+  {
+   "title": "Best Background Remover Tools 2026",
+   "url": "https://www.cysoro.com/blog/best-background-remover-tools/",
+   "used_for": "Cutout quality, watermark traps, remove.bg standalone closed 1 Dec 2026 per source \u2014 do not build on it."
+  },
+  {
+   "title": "Best AI Logo & Graphic Design Tools 2026",
+   "url": "https://techsuccesscommunications.com/ai-tools/ai-logo-and-graphic-design-tools/",
+   "used_for": "Brand kit = logo + colors + fonts + templates; SVG matters for scaling; paywalled-download traps."
+  }
+ ],
+ "weeded": [
+  "Fake cloud claims \u2014 weeded: no page here pretends a cloud model ran. Cloud is labelled READY FOR TAP.",
+  "Watermarked / low-res free exports \u2014 weeded: every download here is full-size, no watermark, free to use.",
+  "remove.bg standalone workflow \u2014 weeded: sources report it closed 1 Dec 2026; on-device corner-key works now, cloud cutout is ready-for-tap.",
+  "Prompt bloat (buzzword walls) \u2014 weeded: Keep/Change/Title/Framing brief instead.",
+  "HDR-only hologram tricks \u2014 weeded as default: most phones are SDR; layered scanline/Fresnel/glitch works everywhere.",
+  "Heavy raymarching as the only 3D path \u2014 weeded for phone: software mesh renderer + OBJ export runs on-device; cloud text-to-3D ready-for-tap.",
+  "CC-BY / credit-required free 3D models \u2014 weeded: meshes here are original procedural, free to use.",
+  "Paywalled SVG logo downloads \u2014 weeded: brand-kit SVG downloads free.",
+  "ChatGPT review claim \u2014 weeded: BLOCKED, recorded honestly below, never claimed."
+ ]
+}

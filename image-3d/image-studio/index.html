@@ -1,0 +1,75 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Signature Image Studio</title><meta name="description" content="Prompt to procedural SVG/canvas art: layered aurora gradients, cosmic/city/landscape/bauhaus motifs, real typography, 4 variants, edit controls, PNG/SVG download. Cloud AI image (nano-banana-grade target) ready for tap, honestly labelled.">
+<meta name="theme-color" content="#02081c"><meta name="author" content="Anonymous of Peace">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="../studio.css"><script src="data.js"></script></head>
+<body class="" data-product="image-studio" data-sw="sw.js">
+<a class="skip" href="#main">Skip to main content</a><header class="topbar"><a class="logo" href="../index.html">◐ Image + 3D <span class="grad">Master Instance</span></a>
+<a href="../image-studio/">Image Studio</a><a href="../holo-3d-studio/">3D/Holo</a><a href="../image-fixer/">Fixer</a>
+<a href="../database.html">Database</a><a href="../generator.html">Generator</a>
+<a href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/">Master Singularity AI</a><a href="../../">Maker 2.0</a></header>
+<main id="main" class="wrap"><div class="aurora" aria-hidden="true"></div>
+<p><span class="badge">SEPARATE PRODUCT INSTANCE</span><span class="badge blue">ON-DEVICE ENGINE LIVE</span><span class="badge pink">CLOUD AI READY FOR TAP</span></p>
+<h1>Image Studio <span class="grad">— prompt to poster</span></h1>
+<p class="lede">Prompt to procedural SVG/canvas art: layered aurora gradients, cosmic/city/landscape/bauhaus motifs, real typography, 4 variants, edit controls, PNG/SVG download. Cloud AI image (nano-banana-grade target) ready for tap, honestly labelled.</p>
+<div class="giveget"><div class="gg"><b>You give</b><br>A prompt, a headline, a style.</div><div class="arr">→</div><div class="gg"><b>You get</b><br>Actually-good layered artwork — poster, cover, thumbnail, logo mark — as PNG + SVG, free.</div></div>
+<p class="row"><a class="btn" href="original.html">Normal version</a>
+<a class="btn primary" href="index.html">2.0 version</a><a class="btn" href="app.html">Phone app</a>
+<a class="btn" href="accessible.txt">Accessible plain</a><a class="btn" href="database.html">Database website</a>
+<a class="btn" href="generator.html">Generator (independent, linked)</a></p>
+<section class="card"><h2>Templates — tap one, style auto-selects</h2><div class="chips">
+<button class="chip" type="button" data-template="aurora sky over a ringed planet, dream magic" data-headline="BOUNDLESS LIGHT" data-sub="A new world opens" data-format="poster">Aurora poster</button>
+<button class="chip" type="button" data-template="neon city street at night, cyber rain" data-headline="NEON CITY" data-sub="Live after dark" data-format="wide">Neon city</button>
+<button class="chip" type="button" data-template="youtube thumbnail, shocked discovery, bold" data-headline="IT WORKS!" data-sub="Watch what happens" data-format="thumbnail">YouTube thumbnail</button>
+<button class="chip" type="button" data-template="book cover, cosmic galaxy voyage" data-headline="THE LONG ORBIT" data-sub="A novel" data-format="cover">Book cover</button>
+<button class="chip" type="button" data-template="logo mark emblem, gold luxury" data-headline="SIGNATURE" data-sub="Est. boundless" data-format="square">Logo mark</button>
+<button class="chip" type="button" data-template="mountain landscape sunset forest" data-headline="HIGH COUNTRY" data-sub="Go further" data-format="poster">Landscape</button>
+<button class="chip" type="button" data-template="bauhaus geometric festival poster" data-headline="FORM FEST" data-sub="Design week" data-format="poster">Bauhaus</button>
+<button class="chip" type="button" data-template="holographic projection of a planet" data-headline="HOLO WORLD" data-sub="Projected live" data-format="square">Holographic</button>
+</div></section>
+<div class="studio"><section class="card" aria-labelledby="make-h"><h2 id="make-h">Make it</h2>
+<label for="img-prompt">Prompt (subject, place, light)</label>
+<textarea id="img-prompt">aurora sky over a ringed planet, dream magic light</textarea>
+<label for="img-headline">Headline (exact text, rendered perfectly)</label>
+<input id="img-headline" value="BOUNDLESS LIGHT">
+<label for="img-sub">Sub-line</label><input id="img-sub" value="A new world opens">
+<label for="img-style">Style</label><select id="img-style">
+<option value="auto">Auto-select from prompt</option>
+<option value="aurora">aurora</option><option value="cosmic">cosmic</option><option value="neon-city">neon-city</option><option value="landscape">landscape</option><option value="poster">poster</option><option value="cover">cover</option><option value="thumbnail">thumbnail</option><option value="logo-mark">logo-mark</option><option value="bauhaus">bauhaus</option><option value="risograph">risograph</option><option value="holographic">holographic</option><option value="abstract">abstract</option>
+</select>
+<label for="img-palette">Palette</label><select id="img-palette"><option value="auto">Auto palette</option>
+<option value="boundless">Boundless navy/blue/gold</option><option value="aurora">Aurora neon</option>
+<option value="sunset">Sunset</option><option value="gold-noir">Gold noir</option><option value="candy">Candy pop</option>
+<option value="forest">Forest</option><option value="ice">Ice holographic</option><option value="ember">Ember</option>
+<option value="mono">Mono ink</option><option value="paper">Paper risograph</option></select>
+<label for="img-format">Format</label><select id="img-format">
+<option value="square">Square 1080×1080</option><option value="poster">Poster 1080×1620</option>
+<option value="cover">Cover 1600×2400</option><option value="thumbnail">Thumbnail 1280×720</option>
+<option value="story">Story 1080×1920</option><option value="banner">Banner 1920×640</option>
+<option value="wide">Wide 1920×1080</option></select>
+<label for="img-complexity">Detail</label><input id="img-complexity" type="range" min="0.4" max="2" step="0.2" value="1">
+<label for="img-textscale">Text size</label><input id="img-textscale" type="range" min="0.7" max="1.4" step="0.1" value="1">
+<p class="row"><button class="primary" id="img-shuffle" type="button">Shuffle seed</button>
+<button class="gold" id="img-dl-png" type="button">Download PNG</button>
+<button id="img-dl-svg" type="button">Download SVG</button></p>
+<div class="honest"><b>Cloud AI image — READY FOR TAP.</b> Nano-banana-grade target: object-level edits,
+layer split, transparent cutouts, style locking. Not connected yet; nothing is sent anywhere.
+Download the ready-made brief (Keep / Change / Title / Framing) for the day the owner taps a provider backend.
+<p><button id="img-brief" type="button">Download cloud brief (.txt)</button></p></div>
+</section>
+<section><div class="stage" id="img-stage" role="img" aria-label="Generated artwork preview"></div>
+<p class="muted small" id="img-meta" aria-live="polite"></p>
+<h3>4 variants — tap to use</h3><div class="variants" id="img-variants"></div></section></div>
+<section class="card" aria-labelledby="dbai-h"><h2 id="dbai-h">Database AI — ask this database</h2>
+<p class="muted">Local retrieval over this product's normal + 2.0 database pairs, with record ids. No cloud backend claimed.</p>
+<label for="dbai-q">Your question</label><input id="dbai-q" placeholder="e.g. thumbnail rules, fresnel, upscale">
+<p><button class="primary" id="dbai-go" type="button">Ask Database AI</button></p>
+<div id="dbai-out" aria-live="polite"></div></section></main>
+<footer><p>Signature Image + 3D Master Instance · by Anonymous of Peace · Free to use, no payment needed.
+Separate product instances, always networked into one master Singularity instance:
+<a href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/">https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/</a></p>
+<p class="small">Honest label: on-device procedural/canvas engines work now. Cloud AI image/3D/upscale
+(nano-banana-grade target) is READY FOR TAP — owner provider tap in a backend, never a key in a page.
+No fake generation claim. THE JAH NETWORK</p></footer>
+<script src="../studio.js"></script></body></html>

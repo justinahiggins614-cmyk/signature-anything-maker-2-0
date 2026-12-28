@@ -13,3 +13,7 @@ Live:
 - https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/blueprint-maker/
 
 ELF 2.0 (separate, legal only): https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/
+- https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/ (Image + 3D/Holographic AI Master Instance)
+- https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/
+- https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/
+- https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/

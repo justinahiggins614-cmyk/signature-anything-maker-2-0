@@ -1,0 +1,837 @@
+{
+ "product": "image-fixer",
+ "name": "Signature Image Fixer + Brand Kit",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/",
+ "databases": {
+  "normal-public": [
+   {
+    "id": "IMAGEFIXER-normal-PUB-001",
+    "title": "Upscale honest",
+    "kind": "guide",
+    "detail": "On-device = high-quality resampling. True AI detail invention is cloud ready-for-tap, not claimed.",
+    "tags": [
+     "upscale",
+     "honest"
+    ],
+    "hash": "40d470f89f981d1b"
+   },
+   {
+    "id": "IMAGEFIXER-normal-PUB-002",
+    "title": "Background key",
+    "kind": "method",
+    "detail": "Corner color sampled, tolerance + feather edge, transparent PNG out.",
+    "tags": [
+     "background",
+     "transparent",
+     "cutout"
+    ],
+    "hash": "bee796b4c0ca90d5"
+   },
+   {
+    "id": "IMAGEFIXER-normal-PUB-003",
+    "title": "Background replace",
+    "kind": "method",
+    "detail": "Key then composite over brand color.",
+    "tags": [
+     "background",
+     "replace"
+    ],
+    "hash": "b0f0d1deb81d65ea"
+   },
+   {
+    "id": "IMAGEFIXER-normal-PUB-004",
+    "title": "Palette extraction",
+    "kind": "method",
+    "detail": "Quantized dominant colors from the image itself, HEX swatches.",
+    "tags": [
+     "palette",
+     "brand",
+     "hex"
+    ],
+    "hash": "bee78136b79b9ee4"
+   },
+   {
+    "id": "IMAGEFIXER-normal-PUB-005",
+    "title": "Brand kit",
+    "kind": "template",
+    "detail": "Logo lockup + palette + type in one downloadable SVG.",
+    "tags": [
+     "brand",
+     "kit",
+     "svg"
+    ],
+    "hash": "393d719c79f191e1"
+   },
+   {
+    "id": "IMAGEFIXER-normal-PUB-006",
+    "title": "Logo SVG rule",
+    "kind": "guide",
+    "detail": "Vector scales card to billboard; PNG pixelates. Always keep an SVG master.",
+    "tags": [
+     "logo",
+     "svg"
+    ],
+    "hash": "1681823b6f90245b"
+   },
+   {
+    "id": "IMAGEFIXER-normal-PUB-007",
+    "title": "Favicon sizes",
+    "kind": "guide",
+    "detail": "Test mark at 16/32/180px; simplify until it reads.",
+    "tags": [
+     "favicon",
+     "icon"
+    ],
+    "hash": "978b3eaadb4be5a5"
+   },
+   {
+    "id": "IMAGEFIXER-normal-PUB-008",
+    "title": "Social sizes",
+    "kind": "guide",
+    "detail": "Square post, 1280x720 thumbnail, 1080x1920 story, banner safe strip center.",
+    "tags": [
+     "social",
+     "sizes"
+    ],
+    "hash": "1233dbb283533264"
+   },
+   {
+    "id": "IMAGEFIXER-normal-PUB-009",
+    "title": "Contrast fix",
+    "kind": "method",
+    "detail": "Lift contrast before saturation; check skin/product color after.",
+    "tags": [
+     "contrast",
+     "fix"
+    ],
+    "hash": "7c7a63556ab6b28a"
+   },
+   {
+    "id": "IMAGEFIXER-normal-PUB-010",
+    "title": "Square crop",
+    "kind": "method",
+    "detail": "Center crop for posts and avatars.",
+    "tags": [
+     "crop",
+     "square"
+    ],
+    "hash": "8fb2961871e67e88"
+   },
+   {
+    "id": "IMAGEFIXER-normal-PUB-011",
+    "title": "Rotate flip",
+    "kind": "method",
+    "detail": "Orientation fixes without re-uploading anywhere.",
+    "tags": [
+     "rotate",
+     "flip"
+    ],
+    "hash": "984ac0f562d9d583"
+   },
+   {
+    "id": "IMAGEFIXER-normal-PUB-012",
+    "title": "Privacy",
+    "kind": "rule",
+    "detail": "Image never leaves the device. No upload, no account.",
+    "tags": [
+     "privacy",
+     "on-device"
+    ],
+    "hash": "a6c22645fc4c9bf7"
+   },
+   {
+    "id": "IMAGEFIXER-normal-PUB-013",
+    "title": "AI cutout",
+    "kind": "cloud-target",
+    "detail": "Hair/fur-perfect segmentation. Ready for tap; corner-key works now.",
+    "tags": [
+     "cloud",
+     "cutout"
+    ],
+    "hash": "1112738187f6d9f1"
+   },
+   {
+    "id": "IMAGEFIXER-normal-PUB-014",
+    "title": "AI upscale 4K 8K",
+    "kind": "cloud-target",
+    "detail": "Prompt-free cloud upscaling stages. Ready for tap.",
+    "tags": [
+     "cloud",
+     "upscale"
+    ],
+    "hash": "32a01d6e00dac0c3"
+   },
+   {
+    "id": "IMAGEFIXER-normal-PUB-015",
+    "title": "Face restore",
+    "kind": "cloud-target",
+    "detail": "Restoration of old/blurry faces. Ready for tap, consent matters.",
+    "tags": [
+     "cloud",
+     "restore"
+    ],
+    "hash": "3e1b56f54215f6c5"
+   },
+   {
+    "id": "IMAGEFIXER-normal-PUB-016",
+    "title": "Vectorize",
+    "kind": "cloud-target",
+    "detail": "Raster to clean production SVG. Ready for tap; brand SVG works now.",
+    "tags": [
+     "cloud",
+     "vectorize",
+     "svg"
+    ],
+    "hash": "590c4239772c6e81"
+   },
+   {
+    "id": "IMAGEFIXER-normal-PUB-017",
+    "title": "Watermark trap",
+    "kind": "weed",
+    "detail": "Free exports that are watermarked or tiny are weeded out \u2014 full-size here.",
+    "tags": [
+     "weed",
+     "watermark"
+    ],
+    "hash": "5e768c1a3fc88664"
+   },
+   {
+    "id": "IMAGEFIXER-normal-PUB-018",
+    "title": "remove.bg closed",
+    "kind": "weed",
+    "detail": "Standalone site reported closed 1 Dec 2026 \u2014 do not build a workflow on it.",
+    "tags": [
+     "weed",
+     "background"
+    ],
+    "hash": "64b087ccfaccbb9b"
+   }
+  ],
+  "normal-signature": [
+   {
+    "id": "IMAGEFIXER-normal-SIG-001",
+    "title": "Upscale honest",
+    "kind": "guide",
+    "detail": "Signature version \u2014 On-device = high-quality resampling. True AI detail invention is cloud ready-for-tap, not claimed. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "upscale",
+     "honest"
+    ],
+    "hash": "60134660a5fc7e3a"
+   },
+   {
+    "id": "IMAGEFIXER-normal-SIG-002",
+    "title": "Background key",
+    "kind": "method",
+    "detail": "Signature version \u2014 Corner color sampled, tolerance + feather edge, transparent PNG out. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "background",
+     "transparent",
+     "cutout"
+    ],
+    "hash": "17bdeec031d43b02"
+   },
+   {
+    "id": "IMAGEFIXER-normal-SIG-003",
+    "title": "Background replace",
+    "kind": "method",
+    "detail": "Signature version \u2014 Key then composite over brand color. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "background",
+     "replace"
+    ],
+    "hash": "6d963263503935ab"
+   },
+   {
+    "id": "IMAGEFIXER-normal-SIG-004",
+    "title": "Palette extraction",
+    "kind": "method",
+    "detail": "Signature version \u2014 Quantized dominant colors from the image itself, HEX swatches. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "palette",
+     "brand",
+     "hex"
+    ],
+    "hash": "a827aebcc2c5b2f4"
+   },
+   {
+    "id": "IMAGEFIXER-normal-SIG-005",
+    "title": "Brand kit",
+    "kind": "template",
+    "detail": "Signature version \u2014 Logo lockup + palette + type in one downloadable SVG. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "brand",
+     "kit",
+     "svg"
+    ],
+    "hash": "e5024592b1275cf0"
+   },
+   {
+    "id": "IMAGEFIXER-normal-SIG-006",
+    "title": "Logo SVG rule",
+    "kind": "guide",
+    "detail": "Signature version \u2014 Vector scales card to billboard; PNG pixelates. Always keep an SVG master. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "logo",
+     "svg"
+    ],
+    "hash": "a86fd4c3efc39027"
+   },
+   {
+    "id": "IMAGEFIXER-normal-SIG-007",
+    "title": "Favicon sizes",
+    "kind": "guide",
+    "detail": "Signature version \u2014 Test mark at 16/32/180px; simplify until it reads. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "favicon",
+     "icon"
+    ],
+    "hash": "5faaf530f0adf1d0"
+   },
+   {
+    "id": "IMAGEFIXER-normal-SIG-008",
+    "title": "Social sizes",
+    "kind": "guide",
+    "detail": "Signature version \u2014 Square post, 1280x720 thumbnail, 1080x1920 story, banner safe strip center. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "social",
+     "sizes"
+    ],
+    "hash": "745d7acd574c3a55"
+   },
+   {
+    "id": "IMAGEFIXER-normal-SIG-009",
+    "title": "Contrast fix",
+    "kind": "method",
+    "detail": "Signature version \u2014 Lift contrast before saturation; check skin/product color after. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "contrast",
+     "fix"
+    ],
+    "hash": "b4475a64ab109a7b"
+   },
+   {
+    "id": "IMAGEFIXER-normal-SIG-010",
+    "title": "Square crop",
+    "kind": "method",
+    "detail": "Signature version \u2014 Center crop for posts and avatars. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "crop",
+     "square"
+    ],
+    "hash": "887aa2f5a7651c33"
+   },
+   {
+    "id": "IMAGEFIXER-normal-SIG-011",
+    "title": "Rotate flip",
+    "kind": "method",
+    "detail": "Signature version \u2014 Orientation fixes without re-uploading anywhere. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "rotate",
+     "flip"
+    ],
+    "hash": "3d28048cb3059e18"
+   },
+   {
+    "id": "IMAGEFIXER-normal-SIG-012",
+    "title": "Privacy",
+    "kind": "rule",
+    "detail": "Signature version \u2014 Image never leaves the device. No upload, no account. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "privacy",
+     "on-device"
+    ],
+    "hash": "d25edc34a6a90888"
+   },
+   {
+    "id": "IMAGEFIXER-normal-SIG-013",
+    "title": "AI cutout",
+    "kind": "cloud-target",
+    "detail": "Signature version \u2014 Hair/fur-perfect segmentation. Ready for tap; corner-key works now. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "cloud",
+     "cutout"
+    ],
+    "hash": "e364bc0d1d3d0f99"
+   },
+   {
+    "id": "IMAGEFIXER-normal-SIG-014",
+    "title": "AI upscale 4K 8K",
+    "kind": "cloud-target",
+    "detail": "Signature version \u2014 Prompt-free cloud upscaling stages. Ready for tap. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "cloud",
+     "upscale"
+    ],
+    "hash": "2daa91fcb58db584"
+   },
+   {
+    "id": "IMAGEFIXER-normal-SIG-015",
+    "title": "Face restore",
+    "kind": "cloud-target",
+    "detail": "Signature version \u2014 Restoration of old/blurry faces. Ready for tap, consent matters. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "cloud",
+     "restore"
+    ],
+    "hash": "30e12f582df90c40"
+   },
+   {
+    "id": "IMAGEFIXER-normal-SIG-016",
+    "title": "Vectorize",
+    "kind": "cloud-target",
+    "detail": "Signature version \u2014 Raster to clean production SVG. Ready for tap; brand SVG works now. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "cloud",
+     "vectorize",
+     "svg"
+    ],
+    "hash": "db3f51d98182a3b0"
+   },
+   {
+    "id": "IMAGEFIXER-normal-SIG-017",
+    "title": "Watermark trap",
+    "kind": "weed",
+    "detail": "Signature version \u2014 Free exports that are watermarked or tiny are weeded out \u2014 full-size here. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "weed",
+     "watermark"
+    ],
+    "hash": "a3e33f7f57cbc312"
+   },
+   {
+    "id": "IMAGEFIXER-normal-SIG-018",
+    "title": "remove.bg closed",
+    "kind": "weed",
+    "detail": "Signature version \u2014 Standalone site reported closed 1 Dec 2026 \u2014 do not build a workflow on it. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "weed",
+     "background"
+    ],
+    "hash": "ff187a826c007757"
+   }
+  ],
+  "2.0-public": [
+   {
+    "id": "IMAGEFIXER-20-PUB-001",
+    "title": "Upscale honest",
+    "kind": "guide",
+    "detail": "On-device = high-quality resampling. True AI detail invention is cloud ready-for-tap, not claimed. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "upscale",
+     "honest"
+    ],
+    "hash": "53af868e40fa5a88"
+   },
+   {
+    "id": "IMAGEFIXER-20-PUB-002",
+    "title": "Background key",
+    "kind": "method",
+    "detail": "Corner color sampled, tolerance + feather edge, transparent PNG out. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "background",
+     "transparent",
+     "cutout"
+    ],
+    "hash": "7e94cb9f0158e3a1"
+   },
+   {
+    "id": "IMAGEFIXER-20-PUB-003",
+    "title": "Background replace",
+    "kind": "method",
+    "detail": "Key then composite over brand color. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "background",
+     "replace"
+    ],
+    "hash": "5e79504546ded13c"
+   },
+   {
+    "id": "IMAGEFIXER-20-PUB-004",
+    "title": "Palette extraction",
+    "kind": "method",
+    "detail": "Quantized dominant colors from the image itself, HEX swatches. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "palette",
+     "brand",
+     "hex"
+    ],
+    "hash": "f9842a6c1510c7e6"
+   },
+   {
+    "id": "IMAGEFIXER-20-PUB-005",
+    "title": "Brand kit",
+    "kind": "template",
+    "detail": "Logo lockup + palette + type in one downloadable SVG. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "brand",
+     "kit",
+     "svg"
+    ],
+    "hash": "c3fb6106dde8fe70"
+   },
+   {
+    "id": "IMAGEFIXER-20-PUB-006",
+    "title": "Logo SVG rule",
+    "kind": "guide",
+    "detail": "Vector scales card to billboard; PNG pixelates. Always keep an SVG master. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "logo",
+     "svg"
+    ],
+    "hash": "fb5c41c772cf4598"
+   },
+   {
+    "id": "IMAGEFIXER-20-PUB-007",
+    "title": "Favicon sizes",
+    "kind": "guide",
+    "detail": "Test mark at 16/32/180px; simplify until it reads. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "favicon",
+     "icon"
+    ],
+    "hash": "1cc69a8b206407e3"
+   },
+   {
+    "id": "IMAGEFIXER-20-PUB-008",
+    "title": "Social sizes",
+    "kind": "guide",
+    "detail": "Square post, 1280x720 thumbnail, 1080x1920 story, banner safe strip center. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "social",
+     "sizes"
+    ],
+    "hash": "17d6569df210055e"
+   },
+   {
+    "id": "IMAGEFIXER-20-PUB-009",
+    "title": "Contrast fix",
+    "kind": "method",
+    "detail": "Lift contrast before saturation; check skin/product color after. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "contrast",
+     "fix"
+    ],
+    "hash": "106503d9ae7a8847"
+   },
+   {
+    "id": "IMAGEFIXER-20-PUB-010",
+    "title": "Square crop",
+    "kind": "method",
+    "detail": "Center crop for posts and avatars. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "crop",
+     "square"
+    ],
+    "hash": "13b6a2602c74d596"
+   },
+   {
+    "id": "IMAGEFIXER-20-PUB-011",
+    "title": "Rotate flip",
+    "kind": "method",
+    "detail": "Orientation fixes without re-uploading anywhere. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "rotate",
+     "flip"
+    ],
+    "hash": "f72db3a20bc50146"
+   },
+   {
+    "id": "IMAGEFIXER-20-PUB-012",
+    "title": "Privacy",
+    "kind": "rule",
+    "detail": "Image never leaves the device. No upload, no account. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "privacy",
+     "on-device"
+    ],
+    "hash": "6e226bcc6153c7e4"
+   },
+   {
+    "id": "IMAGEFIXER-20-PUB-013",
+    "title": "AI cutout",
+    "kind": "cloud-target",
+    "detail": "Hair/fur-perfect segmentation. Ready for tap; corner-key works now. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "cloud",
+     "cutout"
+    ],
+    "hash": "911eb983dd676b7d"
+   },
+   {
+    "id": "IMAGEFIXER-20-PUB-014",
+    "title": "AI upscale 4K 8K",
+    "kind": "cloud-target",
+    "detail": "Prompt-free cloud upscaling stages. Ready for tap. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "cloud",
+     "upscale"
+    ],
+    "hash": "e8678258830f0a24"
+   },
+   {
+    "id": "IMAGEFIXER-20-PUB-015",
+    "title": "Face restore",
+    "kind": "cloud-target",
+    "detail": "Restoration of old/blurry faces. Ready for tap, consent matters. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "cloud",
+     "restore"
+    ],
+    "hash": "6a80466fd401de43"
+   },
+   {
+    "id": "IMAGEFIXER-20-PUB-016",
+    "title": "Vectorize",
+    "kind": "cloud-target",
+    "detail": "Raster to clean production SVG. Ready for tap; brand SVG works now. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "cloud",
+     "vectorize",
+     "svg"
+    ],
+    "hash": "d1c2d8d316848514"
+   },
+   {
+    "id": "IMAGEFIXER-20-PUB-017",
+    "title": "Watermark trap",
+    "kind": "weed",
+    "detail": "Free exports that are watermarked or tiny are weeded out \u2014 full-size here. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "weed",
+     "watermark"
+    ],
+    "hash": "141992e7bce030da"
+   },
+   {
+    "id": "IMAGEFIXER-20-PUB-018",
+    "title": "remove.bg closed",
+    "kind": "weed",
+    "detail": "Standalone site reported closed 1 Dec 2026 \u2014 do not build a workflow on it. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "weed",
+     "background"
+    ],
+    "hash": "be72d2939a6e7f6f"
+   }
+  ],
+  "2.0-signature": [
+   {
+    "id": "IMAGEFIXER-20-SIG-001",
+    "title": "Upscale honest",
+    "kind": "guide",
+    "detail": "Signature version \u2014 On-device = high-quality resampling. True AI detail invention is cloud ready-for-tap, not claimed. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "upscale",
+     "honest"
+    ],
+    "hash": "f3bb6c42fdd73353"
+   },
+   {
+    "id": "IMAGEFIXER-20-SIG-002",
+    "title": "Background key",
+    "kind": "method",
+    "detail": "Signature version \u2014 Corner color sampled, tolerance + feather edge, transparent PNG out. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "background",
+     "transparent",
+     "cutout"
+    ],
+    "hash": "1816eb6643b1b83d"
+   },
+   {
+    "id": "IMAGEFIXER-20-SIG-003",
+    "title": "Background replace",
+    "kind": "method",
+    "detail": "Signature version \u2014 Key then composite over brand color. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "background",
+     "replace"
+    ],
+    "hash": "6217b15967645c7b"
+   },
+   {
+    "id": "IMAGEFIXER-20-SIG-004",
+    "title": "Palette extraction",
+    "kind": "method",
+    "detail": "Signature version \u2014 Quantized dominant colors from the image itself, HEX swatches. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "palette",
+     "brand",
+     "hex"
+    ],
+    "hash": "a0565004a579cbba"
+   },
+   {
+    "id": "IMAGEFIXER-20-SIG-005",
+    "title": "Brand kit",
+    "kind": "template",
+    "detail": "Signature version \u2014 Logo lockup + palette + type in one downloadable SVG. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "brand",
+     "kit",
+     "svg"
+    ],
+    "hash": "5a3e35f650cf6f92"
+   },
+   {
+    "id": "IMAGEFIXER-20-SIG-006",
+    "title": "Logo SVG rule",
+    "kind": "guide",
+    "detail": "Signature version \u2014 Vector scales card to billboard; PNG pixelates. Always keep an SVG master. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "logo",
+     "svg"
+    ],
+    "hash": "7bcc571c8ce8261a"
+   },
+   {
+    "id": "IMAGEFIXER-20-SIG-007",
+    "title": "Favicon sizes",
+    "kind": "guide",
+    "detail": "Signature version \u2014 Test mark at 16/32/180px; simplify until it reads. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "favicon",
+     "icon"
+    ],
+    "hash": "55ae58a4846d413e"
+   },
+   {
+    "id": "IMAGEFIXER-20-SIG-008",
+    "title": "Social sizes",
+    "kind": "guide",
+    "detail": "Signature version \u2014 Square post, 1280x720 thumbnail, 1080x1920 story, banner safe strip center. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "social",
+     "sizes"
+    ],
+    "hash": "28c3fc292af7fd49"
+   },
+   {
+    "id": "IMAGEFIXER-20-SIG-009",
+    "title": "Contrast fix",
+    "kind": "method",
+    "detail": "Signature version \u2014 Lift contrast before saturation; check skin/product color after. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "contrast",
+     "fix"
+    ],
+    "hash": "5961dece1801733c"
+   },
+   {
+    "id": "IMAGEFIXER-20-SIG-010",
+    "title": "Square crop",
+    "kind": "method",
+    "detail": "Signature version \u2014 Center crop for posts and avatars. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "crop",
+     "square"
+    ],
+    "hash": "47bba68edc8d516e"
+   },
+   {
+    "id": "IMAGEFIXER-20-SIG-011",
+    "title": "Rotate flip",
+    "kind": "method",
+    "detail": "Signature version \u2014 Orientation fixes without re-uploading anywhere. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "rotate",
+     "flip"
+    ],
+    "hash": "d557795e2a1c8def"
+   },
+   {
+    "id": "IMAGEFIXER-20-SIG-012",
+    "title": "Privacy",
+    "kind": "rule",
+    "detail": "Signature version \u2014 Image never leaves the device. No upload, no account. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "privacy",
+     "on-device"
+    ],
+    "hash": "8d54554af62e8f4d"
+   },
+   {
+    "id": "IMAGEFIXER-20-SIG-013",
+    "title": "AI cutout",
+    "kind": "cloud-target",
+    "detail": "Signature version \u2014 Hair/fur-perfect segmentation. Ready for tap; corner-key works now. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "cloud",
+     "cutout"
+    ],
+    "hash": "f66bf224ee6f61ba"
+   },
+   {
+    "id": "IMAGEFIXER-20-SIG-014",
+    "title": "AI upscale 4K 8K",
+    "kind": "cloud-target",
+    "detail": "Signature version \u2014 Prompt-free cloud upscaling stages. Ready for tap. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "cloud",
+     "upscale"
+    ],
+    "hash": "7ae8dbd492fe9b23"
+   },
+   {
+    "id": "IMAGEFIXER-20-SIG-015",
+    "title": "Face restore",
+    "kind": "cloud-target",
+    "detail": "Signature version \u2014 Restoration of old/blurry faces. Ready for tap, consent matters. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "cloud",
+     "restore"
+    ],
+    "hash": "a1fa3bc24fbeee75"
+   },
+   {
+    "id": "IMAGEFIXER-20-SIG-016",
+    "title": "Vectorize",
+    "kind": "cloud-target",
+    "detail": "Signature version \u2014 Raster to clean production SVG. Ready for tap; brand SVG works now. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "cloud",
+     "vectorize",
+     "svg"
+    ],
+    "hash": "ab07421e085b0ae9"
+   },
+   {
+    "id": "IMAGEFIXER-20-SIG-017",
+    "title": "Watermark trap",
+    "kind": "weed",
+    "detail": "Signature version \u2014 Free exports that are watermarked or tiny are weeded out \u2014 full-size here. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "weed",
+     "watermark"
+    ],
+    "hash": "775ff4f9ff4e31ed"
+   },
+   {
+    "id": "IMAGEFIXER-20-SIG-018",
+    "title": "remove.bg closed",
+    "kind": "weed",
+    "detail": "Signature version \u2014 Standalone site reported closed 1 Dec 2026 \u2014 do not build a workflow on it. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "weed",
+     "background"
+    ],
+    "hash": "a466aade328450ab"
+   }
+  ]
+ },
+ "forms": [
+  "normal",
+  "2.0",
+  "phone",
+  "accessible",
+  "database",
+  "database-2.0",
+  "generator"
+ ],
+ "cloud": "READY FOR TAP",
+ "records": 72
+}

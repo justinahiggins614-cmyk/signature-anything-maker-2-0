@@ -1,0 +1,1037 @@
+{
+ "product": "holo-3d-studio",
+ "name": "Signature 3D / Holographic Studio",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/",
+ "databases": {
+  "normal-public": [
+   {
+    "id": "HOLO3DSTUDIO-normal-PUB-001",
+    "title": "Fresnel rim",
+    "kind": "shader",
+    "detail": "Edges glow brighter than center \u2014 the single most important hologram cue.",
+    "tags": [
+     "fresnel",
+     "shader",
+     "hologram"
+    ],
+    "hash": "b4c80e7c01ab504e"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-PUB-002",
+    "title": "Scanlines",
+    "kind": "shader",
+    "detail": "Horizontal bands, sine on Y, moving projector raster.",
+    "tags": [
+     "scanlines",
+     "shader"
+    ],
+    "hash": "5f297a84574a9e61"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-PUB-003",
+    "title": "Flicker",
+    "kind": "shader",
+    "detail": "Tiny brightness wobble sells the projector.",
+    "tags": [
+     "flicker",
+     "shader"
+    ],
+    "hash": "6323631ad328154f"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-PUB-004",
+    "title": "Glitch slice",
+    "kind": "shader",
+    "detail": "Rare horizontal displacement burst, chromatic split.",
+    "tags": [
+     "glitch",
+     "shader"
+    ],
+    "hash": "fcbfe481eabc6e5e"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-PUB-005",
+    "title": "Chromatic aberration",
+    "kind": "shader",
+    "detail": "Red/cyan offset copies at edges.",
+    "tags": [
+     "chromatic",
+     "shader"
+    ],
+    "hash": "ed815964953730cb"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-PUB-006",
+    "title": "Projector cone",
+    "kind": "scene",
+    "detail": "Base ellipse + light cone grounds the projection.",
+    "tags": [
+     "projector",
+     "scene"
+    ],
+    "hash": "ab4ed9bca967a39c"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-PUB-007",
+    "title": "Icosahedron",
+    "kind": "object",
+    "detail": "20-face gem, default hero object.",
+    "tags": [
+     "icosahedron",
+     "mesh"
+    ],
+    "hash": "98c2fd997096759a"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-PUB-008",
+    "title": "Torus",
+    "kind": "object",
+    "detail": "Parametric donut mesh, smooth shading bands.",
+    "tags": [
+     "torus",
+     "mesh"
+    ],
+    "hash": "af2514d27484e949"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-PUB-009",
+    "title": "Helix",
+    "kind": "object",
+    "detail": "Double-helix chain of small icosahedra.",
+    "tags": [
+     "helix",
+     "dna",
+     "mesh"
+    ],
+    "hash": "dc679e872bec7d52"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-PUB-010",
+    "title": "Galaxy",
+    "kind": "object",
+    "detail": "Spiral-arm point cloud, gold core stars.",
+    "tags": [
+     "galaxy",
+     "points"
+    ],
+    "hash": "7035eab008fd0319"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-PUB-011",
+    "title": "Cube sphere pyramid",
+    "kind": "object",
+    "detail": "Classic solids, painter-sorted faces, lambert-style light.",
+    "tags": [
+     "cube",
+     "sphere",
+     "pyramid"
+    ],
+    "hash": "de1099a2778b3c91"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-PUB-012",
+    "title": "OBJ export",
+    "kind": "export",
+    "detail": "Real vertices/faces, opens in Blender and most 3D apps.",
+    "tags": [
+     "obj",
+     "export",
+     "blender"
+    ],
+    "hash": "d1c4850c1a718a29"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-PUB-013",
+    "title": "GLB guide",
+    "kind": "export",
+    "detail": "GLB for web/Android AR, USDZ iPhone AR, FBX game engines, STL/3MF printing.",
+    "tags": [
+     "glb",
+     "usdz",
+     "fbx",
+     "stl"
+    ],
+    "hash": "5e78a0434adb5fbe"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-PUB-014",
+    "title": "Text to 3D",
+    "kind": "cloud-target",
+    "detail": "Shape first, then PBR materials. Ready for tap; on-device mesh works now.",
+    "tags": [
+     "cloud",
+     "text-to-3d"
+    ],
+    "hash": "6535df0ca95e703f"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-PUB-015",
+    "title": "Image to 3D",
+    "kind": "cloud-target",
+    "detail": "Perfect the picture first, then convert \u2014 more control than text. Ready for tap.",
+    "tags": [
+     "cloud",
+     "image-to-3d"
+    ],
+    "hash": "c8d110c7df7cf610"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-PUB-016",
+    "title": "PBR materials",
+    "kind": "cloud-target",
+    "detail": "Albedo/normal/roughness/metallic texture set. Ready for tap.",
+    "tags": [
+     "cloud",
+     "pbr",
+     "texture"
+    ],
+    "hash": "26bb1f02fb2bf2ab"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-PUB-017",
+    "title": "Auto-rig",
+    "kind": "cloud-target",
+    "detail": "Skeleton + preset animations for characters. Ready for tap.",
+    "tags": [
+     "cloud",
+     "rig",
+     "animation"
+    ],
+    "hash": "3efb7ff2c5ec212c"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-PUB-018",
+    "title": "Topology",
+    "kind": "guide",
+    "detail": "Quad/low-poly for engines, watertight for printing, cleanup almost always needed.",
+    "tags": [
+     "topology",
+     "mesh"
+    ],
+    "hash": "d75c7adad40c0f93"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-PUB-019",
+    "title": "Touch rotate",
+    "kind": "interaction",
+    "detail": "Drag rotate, wheel/pinch/buttons zoom, 48px targets.",
+    "tags": [
+     "touch",
+     "rotate",
+     "zoom"
+    ],
+    "hash": "39443590d540cbf7"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-PUB-020",
+    "title": "Reduced motion",
+    "kind": "accessibility",
+    "detail": "Spin off by default when the device asks for reduced motion.",
+    "tags": [
+     "accessibility",
+     "motion"
+    ],
+    "hash": "9af6e954ede4d9d7"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-PUB-021",
+    "title": "Wire solid holo",
+    "kind": "mode",
+    "detail": "Three render modes: wireframe, lit solid, full hologram stack.",
+    "tags": [
+     "wireframe",
+     "solid",
+     "holo"
+    ],
+    "hash": "e4531e61f60046e8"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-PUB-022",
+    "title": "Honest 3D label",
+    "kind": "rule",
+    "detail": "Software renderer on-device; no cloud mesh generation claimed.",
+    "tags": [
+     "honest",
+     "cloud"
+    ],
+    "hash": "1fc32a63ed1c38e3"
+   }
+  ],
+  "normal-signature": [
+   {
+    "id": "HOLO3DSTUDIO-normal-SIG-001",
+    "title": "Fresnel rim",
+    "kind": "shader",
+    "detail": "Signature version \u2014 Edges glow brighter than center \u2014 the single most important hologram cue. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "fresnel",
+     "shader",
+     "hologram"
+    ],
+    "hash": "8e8d2ef164e50d20"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-SIG-002",
+    "title": "Scanlines",
+    "kind": "shader",
+    "detail": "Signature version \u2014 Horizontal bands, sine on Y, moving projector raster. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "scanlines",
+     "shader"
+    ],
+    "hash": "1ad8f8f54159de0c"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-SIG-003",
+    "title": "Flicker",
+    "kind": "shader",
+    "detail": "Signature version \u2014 Tiny brightness wobble sells the projector. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "flicker",
+     "shader"
+    ],
+    "hash": "fc733aec611b2f94"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-SIG-004",
+    "title": "Glitch slice",
+    "kind": "shader",
+    "detail": "Signature version \u2014 Rare horizontal displacement burst, chromatic split. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "glitch",
+     "shader"
+    ],
+    "hash": "45f6c6ee117f34fb"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-SIG-005",
+    "title": "Chromatic aberration",
+    "kind": "shader",
+    "detail": "Signature version \u2014 Red/cyan offset copies at edges. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "chromatic",
+     "shader"
+    ],
+    "hash": "a84e091d64600bd8"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-SIG-006",
+    "title": "Projector cone",
+    "kind": "scene",
+    "detail": "Signature version \u2014 Base ellipse + light cone grounds the projection. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "projector",
+     "scene"
+    ],
+    "hash": "c7edb1b23cc4810c"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-SIG-007",
+    "title": "Icosahedron",
+    "kind": "object",
+    "detail": "Signature version \u2014 20-face gem, default hero object. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "icosahedron",
+     "mesh"
+    ],
+    "hash": "1138c0fd6e584092"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-SIG-008",
+    "title": "Torus",
+    "kind": "object",
+    "detail": "Signature version \u2014 Parametric donut mesh, smooth shading bands. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "torus",
+     "mesh"
+    ],
+    "hash": "2a12dffd47fcfd63"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-SIG-009",
+    "title": "Helix",
+    "kind": "object",
+    "detail": "Signature version \u2014 Double-helix chain of small icosahedra. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "helix",
+     "dna",
+     "mesh"
+    ],
+    "hash": "ae5a37dda711ba91"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-SIG-010",
+    "title": "Galaxy",
+    "kind": "object",
+    "detail": "Signature version \u2014 Spiral-arm point cloud, gold core stars. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "galaxy",
+     "points"
+    ],
+    "hash": "1dcf9514391f1748"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-SIG-011",
+    "title": "Cube sphere pyramid",
+    "kind": "object",
+    "detail": "Signature version \u2014 Classic solids, painter-sorted faces, lambert-style light. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "cube",
+     "sphere",
+     "pyramid"
+    ],
+    "hash": "5eff255371af7e91"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-SIG-012",
+    "title": "OBJ export",
+    "kind": "export",
+    "detail": "Signature version \u2014 Real vertices/faces, opens in Blender and most 3D apps. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "obj",
+     "export",
+     "blender"
+    ],
+    "hash": "3f73111172e89620"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-SIG-013",
+    "title": "GLB guide",
+    "kind": "export",
+    "detail": "Signature version \u2014 GLB for web/Android AR, USDZ iPhone AR, FBX game engines, STL/3MF printing. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "glb",
+     "usdz",
+     "fbx",
+     "stl"
+    ],
+    "hash": "9c2458cbe825283a"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-SIG-014",
+    "title": "Text to 3D",
+    "kind": "cloud-target",
+    "detail": "Signature version \u2014 Shape first, then PBR materials. Ready for tap; on-device mesh works now. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "cloud",
+     "text-to-3d"
+    ],
+    "hash": "bd303108bd7bafc3"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-SIG-015",
+    "title": "Image to 3D",
+    "kind": "cloud-target",
+    "detail": "Signature version \u2014 Perfect the picture first, then convert \u2014 more control than text. Ready for tap. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "cloud",
+     "image-to-3d"
+    ],
+    "hash": "f5e94910c7cc92bf"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-SIG-016",
+    "title": "PBR materials",
+    "kind": "cloud-target",
+    "detail": "Signature version \u2014 Albedo/normal/roughness/metallic texture set. Ready for tap. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "cloud",
+     "pbr",
+     "texture"
+    ],
+    "hash": "f1a6c27855dda492"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-SIG-017",
+    "title": "Auto-rig",
+    "kind": "cloud-target",
+    "detail": "Signature version \u2014 Skeleton + preset animations for characters. Ready for tap. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "cloud",
+     "rig",
+     "animation"
+    ],
+    "hash": "4ed9dc2d4b1f79e0"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-SIG-018",
+    "title": "Topology",
+    "kind": "guide",
+    "detail": "Signature version \u2014 Quad/low-poly for engines, watertight for printing, cleanup almost always needed. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "topology",
+     "mesh"
+    ],
+    "hash": "76349a3d2cfadde4"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-SIG-019",
+    "title": "Touch rotate",
+    "kind": "interaction",
+    "detail": "Signature version \u2014 Drag rotate, wheel/pinch/buttons zoom, 48px targets. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "touch",
+     "rotate",
+     "zoom"
+    ],
+    "hash": "e8d13a5dc1def686"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-SIG-020",
+    "title": "Reduced motion",
+    "kind": "accessibility",
+    "detail": "Signature version \u2014 Spin off by default when the device asks for reduced motion. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "accessibility",
+     "motion"
+    ],
+    "hash": "6226c07fd76e4625"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-SIG-021",
+    "title": "Wire solid holo",
+    "kind": "mode",
+    "detail": "Signature version \u2014 Three render modes: wireframe, lit solid, full hologram stack. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "wireframe",
+     "solid",
+     "holo"
+    ],
+    "hash": "58a6f27ecbcdda97"
+   },
+   {
+    "id": "HOLO3DSTUDIO-normal-SIG-022",
+    "title": "Honest 3D label",
+    "kind": "rule",
+    "detail": "Signature version \u2014 Software renderer on-device; no cloud mesh generation claimed. Networked to Master Singularity; free to use; honest labels stand.",
+    "tags": [
+     "honest",
+     "cloud"
+    ],
+    "hash": "cfad2c9961fbf570"
+   }
+  ],
+  "2.0-public": [
+   {
+    "id": "HOLO3DSTUDIO-20-PUB-001",
+    "title": "Fresnel rim",
+    "kind": "shader",
+    "detail": "Edges glow brighter than center \u2014 the single most important hologram cue. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "fresnel",
+     "shader",
+     "hologram"
+    ],
+    "hash": "5cdf24deecc26f4a"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-PUB-002",
+    "title": "Scanlines",
+    "kind": "shader",
+    "detail": "Horizontal bands, sine on Y, moving projector raster. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "scanlines",
+     "shader"
+    ],
+    "hash": "b09ec0d0bdb27dcc"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-PUB-003",
+    "title": "Flicker",
+    "kind": "shader",
+    "detail": "Tiny brightness wobble sells the projector. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "flicker",
+     "shader"
+    ],
+    "hash": "db0ab548b9d13dcc"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-PUB-004",
+    "title": "Glitch slice",
+    "kind": "shader",
+    "detail": "Rare horizontal displacement burst, chromatic split. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "glitch",
+     "shader"
+    ],
+    "hash": "3c34da5aae87fcf2"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-PUB-005",
+    "title": "Chromatic aberration",
+    "kind": "shader",
+    "detail": "Red/cyan offset copies at edges. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "chromatic",
+     "shader"
+    ],
+    "hash": "119763ecc151b4fa"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-PUB-006",
+    "title": "Projector cone",
+    "kind": "scene",
+    "detail": "Base ellipse + light cone grounds the projection. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "projector",
+     "scene"
+    ],
+    "hash": "30f8bd52b61b6ab7"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-PUB-007",
+    "title": "Icosahedron",
+    "kind": "object",
+    "detail": "20-face gem, default hero object. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "icosahedron",
+     "mesh"
+    ],
+    "hash": "38d15c1733ddfc13"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-PUB-008",
+    "title": "Torus",
+    "kind": "object",
+    "detail": "Parametric donut mesh, smooth shading bands. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "torus",
+     "mesh"
+    ],
+    "hash": "52bf871b610c818f"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-PUB-009",
+    "title": "Helix",
+    "kind": "object",
+    "detail": "Double-helix chain of small icosahedra. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "helix",
+     "dna",
+     "mesh"
+    ],
+    "hash": "2adf094b9d721e0a"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-PUB-010",
+    "title": "Galaxy",
+    "kind": "object",
+    "detail": "Spiral-arm point cloud, gold core stars. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "galaxy",
+     "points"
+    ],
+    "hash": "708d75b216f1178f"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-PUB-011",
+    "title": "Cube sphere pyramid",
+    "kind": "object",
+    "detail": "Classic solids, painter-sorted faces, lambert-style light. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "cube",
+     "sphere",
+     "pyramid"
+    ],
+    "hash": "7f756c6853adb12f"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-PUB-012",
+    "title": "OBJ export",
+    "kind": "export",
+    "detail": "Real vertices/faces, opens in Blender and most 3D apps. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "obj",
+     "export",
+     "blender"
+    ],
+    "hash": "4cb5f7fde0396c32"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-PUB-013",
+    "title": "GLB guide",
+    "kind": "export",
+    "detail": "GLB for web/Android AR, USDZ iPhone AR, FBX game engines, STL/3MF printing. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "glb",
+     "usdz",
+     "fbx",
+     "stl"
+    ],
+    "hash": "f524e172da226c60"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-PUB-014",
+    "title": "Text to 3D",
+    "kind": "cloud-target",
+    "detail": "Shape first, then PBR materials. Ready for tap; on-device mesh works now. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "cloud",
+     "text-to-3d"
+    ],
+    "hash": "3302401170d08aa5"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-PUB-015",
+    "title": "Image to 3D",
+    "kind": "cloud-target",
+    "detail": "Perfect the picture first, then convert \u2014 more control than text. Ready for tap. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "cloud",
+     "image-to-3d"
+    ],
+    "hash": "9083cc00f37b596f"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-PUB-016",
+    "title": "PBR materials",
+    "kind": "cloud-target",
+    "detail": "Albedo/normal/roughness/metallic texture set. Ready for tap. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "cloud",
+     "pbr",
+     "texture"
+    ],
+    "hash": "59e338a847330f88"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-PUB-017",
+    "title": "Auto-rig",
+    "kind": "cloud-target",
+    "detail": "Skeleton + preset animations for characters. Ready for tap. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "cloud",
+     "rig",
+     "animation"
+    ],
+    "hash": "e7c0dec3a3514e38"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-PUB-018",
+    "title": "Topology",
+    "kind": "guide",
+    "detail": "Quad/low-poly for engines, watertight for printing, cleanup almost always needed. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "topology",
+     "mesh"
+    ],
+    "hash": "c631162ed84a1ba2"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-PUB-019",
+    "title": "Touch rotate",
+    "kind": "interaction",
+    "detail": "Drag rotate, wheel/pinch/buttons zoom, 48px targets. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "touch",
+     "rotate",
+     "zoom"
+    ],
+    "hash": "a3d4408920a75332"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-PUB-020",
+    "title": "Reduced motion",
+    "kind": "accessibility",
+    "detail": "Spin off by default when the device asks for reduced motion. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "accessibility",
+     "motion"
+    ],
+    "hash": "99d289da4c3d8759"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-PUB-021",
+    "title": "Wire solid holo",
+    "kind": "mode",
+    "detail": "Three render modes: wireframe, lit solid, full hologram stack. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "wireframe",
+     "solid",
+     "holo"
+    ],
+    "hash": "12ce3fff465fa73f"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-PUB-022",
+    "title": "Honest 3D label",
+    "kind": "rule",
+    "detail": "Software renderer on-device; no cloud mesh generation claimed. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "honest",
+     "cloud"
+    ],
+    "hash": "b7b6a362f35c40ef"
+   }
+  ],
+  "2.0-signature": [
+   {
+    "id": "HOLO3DSTUDIO-20-SIG-001",
+    "title": "Fresnel rim",
+    "kind": "shader",
+    "detail": "Signature version \u2014 Edges glow brighter than center \u2014 the single most important hologram cue. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "fresnel",
+     "shader",
+     "hologram"
+    ],
+    "hash": "bb5872fb77c445b3"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-SIG-002",
+    "title": "Scanlines",
+    "kind": "shader",
+    "detail": "Signature version \u2014 Horizontal bands, sine on Y, moving projector raster. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "scanlines",
+     "shader"
+    ],
+    "hash": "70e801cb0e388879"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-SIG-003",
+    "title": "Flicker",
+    "kind": "shader",
+    "detail": "Signature version \u2014 Tiny brightness wobble sells the projector. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "flicker",
+     "shader"
+    ],
+    "hash": "3813c7e70b807ed1"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-SIG-004",
+    "title": "Glitch slice",
+    "kind": "shader",
+    "detail": "Signature version \u2014 Rare horizontal displacement burst, chromatic split. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "glitch",
+     "shader"
+    ],
+    "hash": "0a260f341b6696c9"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-SIG-005",
+    "title": "Chromatic aberration",
+    "kind": "shader",
+    "detail": "Signature version \u2014 Red/cyan offset copies at edges. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "chromatic",
+     "shader"
+    ],
+    "hash": "1a767cfd3d209815"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-SIG-006",
+    "title": "Projector cone",
+    "kind": "scene",
+    "detail": "Signature version \u2014 Base ellipse + light cone grounds the projection. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "projector",
+     "scene"
+    ],
+    "hash": "f60665af933877a0"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-SIG-007",
+    "title": "Icosahedron",
+    "kind": "object",
+    "detail": "Signature version \u2014 20-face gem, default hero object. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "icosahedron",
+     "mesh"
+    ],
+    "hash": "cdcc8556ce16699f"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-SIG-008",
+    "title": "Torus",
+    "kind": "object",
+    "detail": "Signature version \u2014 Parametric donut mesh, smooth shading bands. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "torus",
+     "mesh"
+    ],
+    "hash": "b657461b9115faab"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-SIG-009",
+    "title": "Helix",
+    "kind": "object",
+    "detail": "Signature version \u2014 Double-helix chain of small icosahedra. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "helix",
+     "dna",
+     "mesh"
+    ],
+    "hash": "82c14d7f6e388858"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-SIG-010",
+    "title": "Galaxy",
+    "kind": "object",
+    "detail": "Signature version \u2014 Spiral-arm point cloud, gold core stars. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "galaxy",
+     "points"
+    ],
+    "hash": "a8f9c85f1bd6b86e"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-SIG-011",
+    "title": "Cube sphere pyramid",
+    "kind": "object",
+    "detail": "Signature version \u2014 Classic solids, painter-sorted faces, lambert-style light. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "cube",
+     "sphere",
+     "pyramid"
+    ],
+    "hash": "e11ab668d6033d3f"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-SIG-012",
+    "title": "OBJ export",
+    "kind": "export",
+    "detail": "Signature version \u2014 Real vertices/faces, opens in Blender and most 3D apps. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "obj",
+     "export",
+     "blender"
+    ],
+    "hash": "33e1ec769eca7901"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-SIG-013",
+    "title": "GLB guide",
+    "kind": "export",
+    "detail": "Signature version \u2014 GLB for web/Android AR, USDZ iPhone AR, FBX game engines, STL/3MF printing. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "glb",
+     "usdz",
+     "fbx",
+     "stl"
+    ],
+    "hash": "ab4b2e888504dabe"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-SIG-014",
+    "title": "Text to 3D",
+    "kind": "cloud-target",
+    "detail": "Signature version \u2014 Shape first, then PBR materials. Ready for tap; on-device mesh works now. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "cloud",
+     "text-to-3d"
+    ],
+    "hash": "d8da31de6354a0a2"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-SIG-015",
+    "title": "Image to 3D",
+    "kind": "cloud-target",
+    "detail": "Signature version \u2014 Perfect the picture first, then convert \u2014 more control than text. Ready for tap. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "cloud",
+     "image-to-3d"
+    ],
+    "hash": "ecd628db26a8b6c5"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-SIG-016",
+    "title": "PBR materials",
+    "kind": "cloud-target",
+    "detail": "Signature version \u2014 Albedo/normal/roughness/metallic texture set. Ready for tap. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "cloud",
+     "pbr",
+     "texture"
+    ],
+    "hash": "2d43fdd041855695"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-SIG-017",
+    "title": "Auto-rig",
+    "kind": "cloud-target",
+    "detail": "Signature version \u2014 Skeleton + preset animations for characters. Ready for tap. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "cloud",
+     "rig",
+     "animation"
+    ],
+    "hash": "74db98fdc6e42880"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-SIG-018",
+    "title": "Topology",
+    "kind": "guide",
+    "detail": "Signature version \u2014 Quad/low-poly for engines, watertight for printing, cleanup almost always needed. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "topology",
+     "mesh"
+    ],
+    "hash": "097ec7cf2375419b"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-SIG-019",
+    "title": "Touch rotate",
+    "kind": "interaction",
+    "detail": "Signature version \u2014 Drag rotate, wheel/pinch/buttons zoom, 48px targets. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "touch",
+     "rotate",
+     "zoom"
+    ],
+    "hash": "062bcebb3b44822e"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-SIG-020",
+    "title": "Reduced motion",
+    "kind": "accessibility",
+    "detail": "Signature version \u2014 Spin off by default when the device asks for reduced motion. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "accessibility",
+     "motion"
+    ],
+    "hash": "6412449cde2d0f1a"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-SIG-021",
+    "title": "Wire solid holo",
+    "kind": "mode",
+    "detail": "Signature version \u2014 Three render modes: wireframe, lit solid, full hologram stack. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "wireframe",
+     "solid",
+     "holo"
+    ],
+    "hash": "d5857047b705db82"
+   },
+   {
+    "id": "HOLO3DSTUDIO-20-SIG-022",
+    "title": "Honest 3D label",
+    "kind": "rule",
+    "detail": "Signature version \u2014 Software renderer on-device; no cloud mesh generation claimed. Networked to Master Singularity; free to use; honest labels stand. [2.0: aurora/neon, phone-first, 48px, reduced-motion, DB AI + generator linked.]",
+    "tags": [
+     "honest",
+     "cloud"
+    ],
+    "hash": "906c57c8a16fa3dc"
+   }
+  ]
+ },
+ "forms": [
+  "normal",
+  "2.0",
+  "phone",
+  "accessible",
+  "database",
+  "database-2.0",
+  "generator"
+ ],
+ "cloud": "READY FOR TAP",
+ "records": 88
+}

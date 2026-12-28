@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Signature Image Fixer + Brand Kit — phone app</title><meta name="description" content="On-device image fixer: brightness/contrast/saturation, rotate/flip/square crop, 1x/2x/4x resample upscale with honest guide, corner-color background removal with feather, background replace, dominant-color palette extraction, brand-kit SVG. True AI upscale/cutout ready for tap.">
+<meta name="theme-color" content="#02081c"><meta name="author" content="Anonymous of Peace">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="../studio.css"><script src="data.js"></script></head>
+<body class="phone" data-product="image-fixer" data-sw="sw.js">
+<a class="skip" href="#main">Skip to main content</a><header class="topbar"><a class="logo" href="../index.html">◐ Image + 3D <span class="grad">Master Instance</span></a>
+<a href="../image-studio/">Image Studio</a><a href="../holo-3d-studio/">3D/Holo</a><a href="../image-fixer/">Fixer</a>
+<a href="../database.html">Database</a><a href="../generator.html">Generator</a>
+<a href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/">Master Singularity AI</a><a href="../../">Maker 2.0</a></header>
+<main id="main" class="wrap"><div class="aurora" aria-hidden="true"></div>
+<p><span class="badge">SEPARATE PRODUCT INSTANCE</span><span class="badge blue">ON-DEVICE, NO UPLOAD</span><span class="badge pink">AI UPSCALE READY FOR TAP</span></p>
+<h1>Image Fixer + Brand Kit <span class="grad">— fix it here</span></h1>
+<p class="lede">On-device image fixer: brightness/contrast/saturation, rotate/flip/square crop, 1x/2x/4x resample upscale with honest guide, corner-color background removal with feather, background replace, dominant-color palette extraction, brand-kit SVG. True AI upscale/cutout ready for tap.</p>
+<div class="giveget"><div class="gg"><b>You give</b><br>Your photo or logo.</div><div class="arr">→</div><div class="gg"><b>You get</b><br>Fixed, resized, background-keyed image + extracted brand palette + brand-kit SVG — on-device, free.</div></div>
+<p class="row"><a class="btn" href="original.html">Normal version</a>
+<a class="btn primary" href="index.html">2.0 version</a><a class="btn" href="app.html">Phone app</a>
+<a class="btn" href="accessible.txt">Accessible plain</a><a class="btn" href="database.html">Database website</a>
+<a class="btn" href="generator.html">Generator (independent, linked)</a></p>
+<div class="studio"><section class="card"><h2>Fix controls</h2>
+<label for="fix-file">Your image (stays on this device)</label>
+<input id="fix-file" type="file" accept="image/*">
+<label for="fix-bright">Brightness</label><input id="fix-bright" type="range" min="0.5" max="1.6" step="0.02" value="1">
+<label for="fix-contrast">Contrast</label><input id="fix-contrast" type="range" min="0.5" max="1.8" step="0.02" value="1">
+<label for="fix-sat">Saturation</label><input id="fix-sat" type="range" min="0" max="2.2" step="0.02" value="1">
+<label for="fix-scale">Upscale resample</label><select id="fix-scale">
+<option value="1">1× original</option><option value="2">2× upscale</option><option value="4">4× upscale</option></select>
+<label for="fix-bgmode">Background</label><select id="fix-bgmode">
+<option value="keep">Keep background</option>
+<option value="transparent">Remove corner-color background → transparent</option>
+<option value="key">Remove + replace with color below</option>
+<option value="color">Pad with color below</option></select>
+<label for="fix-bgcolor">Background / brand color</label><input id="fix-bgcolor" type="color" value="#0a2a6b">
+<label for="fix-tol">Background tolerance</label><input id="fix-tol" type="range" min="8" max="140" step="2" value="42">
+<p class="row"><button id="fix-rotate" type="button">Rotate 90°</button><button id="fix-flip" type="button">Flip</button>
+<button id="fix-square" type="button">Square crop</button></p>
+<p class="row"><button class="gold" id="fix-download" type="button">Download PNG</button>
+<button id="brand-guide" type="button">Upscale guide (.txt)</button></p>
+<div class="honest"><b>Honest upscale:</b> on-device 2×/4× is high-quality resampling, not AI detail invention.
+True AI upscale, hair-perfect cutouts and face restore are <b>READY FOR TAP</b> cloud targets.</div>
+</section>
+<section><div class="stage"><canvas id="fix-canvas" width="960" height="640" role="img" aria-label="Image being fixed"></canvas></div>
+<p class="muted small" id="fix-meta" aria-live="polite"></p>
+<section class="card"><h2>Brand kit from your image</h2>
+<p><button class="primary" id="brand-extract" type="button">Extract palette</button></p>
+<div class="swatches" id="brand-swatches"></div><p id="brand-out" aria-live="polite"></p>
+<label for="brand-name">Brand name</label><input id="brand-name" value="SIGNATURE">
+<p><button class="gold" id="brand-kit" type="button">Download brand-kit SVG</button></p></section>
+</section></div>
+<section class="card" aria-labelledby="dbai-h"><h2 id="dbai-h">Database AI — ask this database</h2>
+<p class="muted">Local retrieval over this product's normal + 2.0 database pairs, with record ids. No cloud backend claimed.</p>
+<label for="dbai-q">Your question</label><input id="dbai-q" placeholder="e.g. thumbnail rules, fresnel, upscale">
+<p><button class="primary" id="dbai-go" type="button">Ask Database AI</button></p>
+<div id="dbai-out" aria-live="polite"></div></section></main>
+<footer><p>Signature Image + 3D Master Instance · by Anonymous of Peace · Free to use, no payment needed.
+Separate product instances, always networked into one master Singularity instance:
+<a href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/">https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/</a></p>
+<p class="small">Honest label: on-device procedural/canvas engines work now. Cloud AI image/3D/upscale
+(nano-banana-grade target) is READY FOR TAP — owner provider tap in a backend, never a key in a page.
+No fake generation claim. THE JAH NETWORK</p></footer><nav class="bottomnav" aria-label="Phone"><a href="../index.html">Hub</a><a href="../image-studio/app.html">Image</a><a href="../holo-3d-studio/app.html">3D/Holo</a><a href="../image-fixer/app.html">Fixer</a><a href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/">Singularity</a></nav>
+<script src="../studio.js"></script></body></html>

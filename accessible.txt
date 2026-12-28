@@ -119,3 +119,7 @@ Visual templates: 12 navy/blue/gold templates auto-selected per subject/domain
 on create, override in the Maker picker, normal + 2.0 + phone forms.
 Gallery: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/templates.html
 Master Singularity AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
+
+Image + 3D/Holographic AI Master Instance: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/
+Image Studio: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/  3D/Holo: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/  Fixer: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/
+Cloud AI ready for tap, honestly labelled. ChatGPT blocked, not claimed.
