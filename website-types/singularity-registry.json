@@ -35,7 +35,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:marketplace",
@@ -66,7 +76,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:auction-house",
@@ -97,7 +117,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:classified-ads",
@@ -128,7 +158,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:price-comparison",
@@ -159,7 +199,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:coupon-deals",
@@ -190,7 +240,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:subscription-box",
@@ -221,7 +281,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:wholesale-catalog",
@@ -252,7 +322,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:digital-downloads",
@@ -283,7 +363,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:crowdfunding",
@@ -314,7 +404,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:freelance-exchange",
@@ -345,7 +445,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:real-estate-listings",
@@ -376,7 +486,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:booking-appointments",
@@ -407,7 +527,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:repair-service",
@@ -438,7 +568,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:cleaning-service",
@@ -469,7 +609,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:moving-company",
@@ -500,7 +650,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:tutoring-service",
@@ -531,7 +691,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:consulting-practice",
@@ -562,7 +732,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:legal-preparation",
@@ -596,7 +776,17 @@
         "2.0-dynamic"
       ],
       "status": "live-example",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:accounting-practice",
@@ -627,7 +817,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:design-studio",
@@ -658,7 +858,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:photography-studio",
@@ -689,7 +899,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:catering-service",
@@ -720,7 +940,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:pet-care-service",
@@ -751,7 +981,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:standards-library",
@@ -782,7 +1022,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:api-documentation",
@@ -813,7 +1063,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:dictionary",
@@ -847,7 +1107,17 @@
         "2.0-dynamic"
       ],
       "status": "live-example",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:encyclopedia",
@@ -881,7 +1151,17 @@
         "2.0-dynamic"
       ],
       "status": "live-example",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:style-guide",
@@ -912,7 +1192,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:code-of-conduct",
@@ -943,7 +1233,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:compliance-center",
@@ -974,7 +1274,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:accessibility-guide",
@@ -1005,7 +1315,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:units-conversions",
@@ -1036,7 +1356,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:calendar-holidays",
@@ -1067,7 +1397,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:online-course",
@@ -1098,7 +1438,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:school-portal",
@@ -1129,7 +1479,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:flashcard-trainer",
@@ -1160,7 +1520,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:quiz-maker",
@@ -1191,7 +1561,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:language-learner",
@@ -1222,7 +1602,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:math-tutor",
@@ -1253,7 +1643,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:science-classroom",
@@ -1284,7 +1684,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:exam-prep",
@@ -1315,7 +1725,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:library-catalog",
@@ -1346,7 +1766,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:homework-helper",
@@ -1377,7 +1807,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:research-lab",
@@ -1408,7 +1848,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:astronomy-observatory",
@@ -1439,7 +1889,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:weather-station",
@@ -1470,7 +1930,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:earthquake-monitor",
@@ -1501,7 +1971,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:periodic-table",
@@ -1532,7 +2012,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:physics-simulator",
@@ -1563,7 +2053,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:chemistry-lab",
@@ -1594,7 +2094,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:biology-atlas",
@@ -1625,7 +2135,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:climate-dashboard",
@@ -1656,7 +2176,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:space-mission",
@@ -1687,7 +2217,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:ai-chat-assistant",
@@ -1721,7 +2261,17 @@
         "2.0-dynamic"
       ],
       "status": "live-example",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:ai-research-agent",
@@ -1752,7 +2302,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:ai-coding-agent",
@@ -1783,7 +2343,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:ai-writing-agent",
@@ -1814,7 +2384,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:ai-data-analyst",
@@ -1845,7 +2425,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:ai-support-agent",
@@ -1876,7 +2466,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:ai-tutor-agent",
@@ -1907,7 +2507,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:agent-directory",
@@ -1941,7 +2551,17 @@
         "2.0-dynamic"
       ],
       "status": "live-example",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:prompt-library",
@@ -1972,7 +2592,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:model-catalog",
@@ -2003,7 +2633,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:text-workshop",
@@ -2034,7 +2674,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:password-generator",
@@ -2065,7 +2715,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:qr-code-maker",
@@ -2096,7 +2756,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:image-resizer",
@@ -2127,7 +2797,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:pdf-toolkit",
@@ -2158,7 +2838,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:color-picker",
@@ -2189,7 +2879,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:regex-tester",
@@ -2220,7 +2920,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:json-formatter",
@@ -2251,7 +2961,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:unit-converter-pro",
@@ -2282,7 +3002,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:timer-stopwatch",
@@ -2313,7 +3043,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:task-manager",
@@ -2344,7 +3084,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:notes-app",
@@ -2375,7 +3125,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:habit-tracker",
@@ -2406,7 +3166,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:budget-planner",
@@ -2437,7 +3207,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:crm-dashboard",
@@ -2468,7 +3248,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:project-board",
@@ -2499,7 +3289,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:email-client-ui",
@@ -2530,7 +3330,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:calendar-app",
@@ -2561,7 +3371,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:file-manager",
@@ -2592,7 +3412,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:password-vault-ui",
@@ -2623,7 +3453,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:circuit-simulator",
@@ -2654,7 +3494,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:flight-simulator-ui",
@@ -2685,7 +3535,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:city-builder-sim",
@@ -2716,7 +3576,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:ecosystem-sim",
@@ -2747,7 +3617,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:economy-sim",
@@ -2778,7 +3658,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:robot-lab",
@@ -2809,7 +3699,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:chemistry-mixer",
@@ -2840,7 +3740,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:gravity-lab",
@@ -2871,7 +3781,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:traffic-sim",
@@ -2902,7 +3822,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:weather-sim",
@@ -2933,7 +3863,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:name-generator",
@@ -2964,7 +3904,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:password-key-gen",
@@ -2995,7 +3945,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:logo-generator",
@@ -3026,7 +3986,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:website-generator",
@@ -3060,7 +4030,17 @@
         "2.0-dynamic"
       ],
       "status": "live-example",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:database-generator",
@@ -3091,7 +4071,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:speck-generator",
@@ -3125,7 +4115,17 @@
         "2.0-dynamic"
       ],
       "status": "live-example",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:idea-generator",
@@ -3156,7 +4156,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:character-generator",
@@ -3187,7 +4197,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:world-generator",
@@ -3218,7 +4238,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:music-generator",
@@ -3249,7 +4279,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:story-writer",
@@ -3283,7 +4323,17 @@
         "2.0-dynamic"
       ],
       "status": "live-example",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:novel-planner",
@@ -3314,7 +4364,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:poetry-studio",
@@ -3345,7 +4405,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:screenplay-writer",
@@ -3376,7 +4446,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:blog-platform",
@@ -3407,7 +4487,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:newsletter-studio",
@@ -3438,7 +4528,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:journal-app",
@@ -3469,7 +4569,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:resume-builder",
@@ -3500,7 +4610,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:letter-writer",
@@ -3531,7 +4651,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:song-lyric-studio",
@@ -3562,7 +4692,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:theme-maker",
@@ -3596,7 +4736,17 @@
         "2.0-dynamic"
       ],
       "status": "live-example",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:ui-kit-library",
@@ -3627,7 +4777,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:icon-library",
@@ -3658,7 +4818,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:font-showcase",
@@ -3689,7 +4859,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:palette-studio",
@@ -3720,7 +4900,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:gradient-lab",
@@ -3751,7 +4941,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:pattern-maker",
@@ -3782,7 +4982,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:mockup-studio",
@@ -3813,7 +5023,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:brand-board",
@@ -3844,7 +5064,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:design-system-docs",
@@ -3878,7 +5108,17 @@
         "2.0-dynamic"
       ],
       "status": "live-example",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:video-channel",
@@ -3909,7 +5149,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:music-player",
@@ -3940,7 +5190,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:podcast-hub",
@@ -3971,7 +5231,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:photo-gallery",
@@ -4002,7 +5272,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:comic-reader",
@@ -4033,7 +5313,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:movie-database",
@@ -4064,7 +5354,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:book-store",
@@ -4095,7 +5395,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:game-arcade",
@@ -4126,7 +5436,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:streaming-guide",
@@ -4157,7 +5477,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:art-portfolio",
@@ -4188,7 +5518,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:forum",
@@ -4219,7 +5559,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:social-network-ui",
@@ -4250,7 +5600,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:chat-rooms",
@@ -4281,7 +5641,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:event-community",
@@ -4312,7 +5682,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:club-website",
@@ -4343,7 +5723,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:fan-community",
@@ -4374,7 +5764,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:q-a-community",
@@ -4405,7 +5805,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:wiki-community",
@@ -4436,7 +5846,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:volunteer-hub",
@@ -4467,7 +5887,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:neighborhood-board",
@@ -4498,7 +5928,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:city-hall-portal",
@@ -4529,7 +5969,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:permit-center",
@@ -4560,7 +6010,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:public-records",
@@ -4591,7 +6051,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:election-guide",
@@ -4622,7 +6092,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:court-information",
@@ -4653,7 +6133,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:emergency-alerts",
@@ -4684,7 +6174,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:public-library",
@@ -4715,7 +6215,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:transit-authority",
@@ -4746,7 +6256,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:parks-recreation",
@@ -4777,7 +6297,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:open-data-portal",
@@ -4808,7 +6338,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:health-information",
@@ -4839,7 +6379,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:fitness-tracker",
@@ -4870,7 +6420,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:meal-planner",
@@ -4901,7 +6461,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:sleep-coach",
@@ -4932,7 +6502,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:meditation-studio",
@@ -4963,7 +6543,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:symptom-organizer",
@@ -4994,7 +6584,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:clinic-website",
@@ -5025,7 +6625,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:pharmacy-info",
@@ -5056,7 +6666,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:mental-wellness",
@@ -5087,7 +6707,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:first-aid-guide",
@@ -5118,7 +6748,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:banking-dashboard-ui",
@@ -5149,7 +6789,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:investment-tracker",
@@ -5180,7 +6830,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:loan-calculator",
@@ -5211,7 +6871,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:tax-helper",
@@ -5242,7 +6912,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:invoice-maker",
@@ -5273,7 +6953,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:expense-tracker",
@@ -5304,7 +6994,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:retirement-planner",
@@ -5335,7 +7035,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:currency-exchange",
@@ -5366,7 +7076,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:crypto-dashboard-ui",
@@ -5397,7 +7117,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:charity-giving",
@@ -5428,7 +7158,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:travel-guide",
@@ -5459,7 +7199,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:hotel-booking-ui",
@@ -5490,7 +7240,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:flight-search-ui",
@@ -5521,7 +7281,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:restaurant-finder",
@@ -5552,7 +7322,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:map-explorer",
@@ -5583,7 +7363,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:tour-operator",
@@ -5614,7 +7404,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:road-trip-planner",
@@ -5645,7 +7445,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:local-directory",
@@ -5676,7 +7486,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:weather-travel",
@@ -5707,7 +7527,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:language-phrasebook",
@@ -5738,7 +7568,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:recipe-site",
@@ -5769,7 +7609,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:cookbook-library",
@@ -5800,7 +7650,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:grocery-planner",
@@ -5831,7 +7691,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:restaurant-website",
@@ -5862,7 +7732,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:home-renovation",
@@ -5893,7 +7773,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:garden-planner",
@@ -5924,7 +7814,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:interior-design-studio",
@@ -5955,7 +7855,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:smart-home-dashboard",
@@ -5986,7 +7896,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:cleaning-schedule",
@@ -6017,7 +7937,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:pet-care-guide",
@@ -6048,7 +7978,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:puzzle-game",
@@ -6079,7 +8019,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:trivia-game",
@@ -6110,7 +8060,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:card-game-table",
@@ -6141,7 +8101,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:board-game-hub",
@@ -6172,7 +8142,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:word-game",
@@ -6203,7 +8183,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:chess-club",
@@ -6234,7 +8224,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:racing-game-ui",
@@ -6265,7 +8265,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:adventure-game",
@@ -6296,7 +8306,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:game-store",
@@ -6327,7 +8347,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:esports-hub",
@@ -6358,7 +8388,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:personal-portfolio",
@@ -6389,7 +8429,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:photographer-portfolio",
@@ -6420,7 +8470,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:developer-portfolio",
@@ -6451,7 +8511,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:artist-portfolio",
@@ -6482,7 +8552,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:wedding-website",
@@ -6513,7 +8593,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:family-website",
@@ -6544,7 +8634,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:memorial-page",
@@ -6575,7 +8675,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:resume-site",
@@ -6606,7 +8716,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:link-hub",
@@ -6637,7 +8757,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:personal-blog",
@@ -6668,7 +8798,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:news-site",
@@ -6699,7 +8839,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:magazine",
@@ -6730,7 +8880,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:newspaper-archive",
@@ -6761,7 +8921,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:press-release-hub",
@@ -6792,7 +8962,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:journal-platform",
@@ -6823,7 +9003,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:documentation-site",
@@ -6854,7 +9044,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:knowledge-base",
@@ -6885,7 +9085,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:changelog-site",
@@ -6916,7 +9126,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:status-page",
@@ -6947,7 +9167,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:podcast-network",
@@ -6978,7 +9208,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:analytics-dashboard",
@@ -7009,7 +9249,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:sales-dashboard",
@@ -7040,7 +9290,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:operations-center",
@@ -7071,7 +9331,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:inventory-system",
@@ -7102,7 +9372,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:fleet-tracker-ui",
@@ -7133,7 +9413,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:energy-dashboard",
@@ -7164,7 +9454,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:social-analytics",
@@ -7195,7 +9495,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:database-browser",
@@ -7229,7 +9539,17 @@
         "2.0-dynamic"
       ],
       "status": "live-example",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:report-builder",
@@ -7260,7 +9580,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:survey-platform",
@@ -7291,7 +9621,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:ai-operating-system-ui",
@@ -7322,7 +9662,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:digital-twin-studio",
@@ -7353,7 +9703,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:robot-control-ui",
@@ -7384,7 +9744,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:space-station-ui",
@@ -7415,7 +9785,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:smart-city-console",
@@ -7446,7 +9826,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:brain-interface-ui",
@@ -7477,7 +9867,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:quantum-lab-ui",
@@ -7508,7 +9908,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:metaverse-gallery",
@@ -7539,7 +9949,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:autonomous-fleet-ui",
@@ -7570,7 +9990,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:climate-control-center",
@@ -7601,7 +10031,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:database-website",
@@ -7632,7 +10072,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:registry",
@@ -7663,7 +10113,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:catalog",
@@ -7694,7 +10154,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:archive",
@@ -7725,7 +10195,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:api-portal",
@@ -7756,7 +10236,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:search-engine",
@@ -7787,7 +10277,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:directory",
@@ -7818,7 +10318,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:index-site",
@@ -7849,7 +10359,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:knowledge-graph",
@@ -7880,7 +10400,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:records-vault",
@@ -7911,7 +10441,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:data-dashboard",
@@ -7942,7 +10482,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:dataset-library",
@@ -7973,7 +10523,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:nothing-website",
@@ -8004,7 +10564,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:blank-page",
@@ -8035,7 +10605,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:zero-counter",
@@ -8066,7 +10646,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:void-gallery",
@@ -8097,7 +10687,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:null-database",
@@ -8128,7 +10728,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:empty-store",
@@ -8159,7 +10769,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:silence-player",
@@ -8190,7 +10810,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     },
     {
       "id": "website-type:do-nothing-app",
@@ -8221,7 +10851,17 @@
         "2.0-dynamic"
       ],
       "status": "generator-live-example-gap",
-      "test": "tests/test-wave1-1227.js"
+      "test": "tests/test-wave1-1227.js",
+      "database": {
+        "own": true,
+        "explorer": "database.html in generated package",
+        "ai": "database AI over records",
+        "network": "Singularity AI route in invocation"
+      },
+      "phoneApp": {
+        "separate": true,
+        "manifest": "manifest.webmanifest in package"
+      }
     }
   ]
 }

@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en" data-theme="dark" data-personality="jah-n-boundless"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Maker Database 2.0 — own database, own AI</title>
+<meta name="description" content="Anything Maker own database with database AI over website types, templates and skills. Networked to Singularity AI, phone-app linked.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../design-tokens.css"><link rel="stylesheet" href="../design-system.css"><link rel="stylesheet" href="../components.css"><link rel="stylesheet" href="../responsive.css"><link rel="stylesheet" href="../accessibility.css"><link rel="stylesheet" href="../flagship.css"></head>
+<body><main class="wrap" id="main">
+<p><a href="../">← Anything Maker 2.0</a> · <a href="../website-types/">Website types</a> · <a href="accessible.txt">Plain text</a></p>
+<span class="service-label">Database 2.0 · Own AI</span>
+<h1>Maker database. <span class="grad-text">Ask it anything.</span></h1>
+<p class="lede">The Maker's own database — website types, categories, generators — with its own AI answering over the records, networked to Singularity AI, phone-app linked.</p>
+<section class="glass panel-box" style="padding:20px"><h2>Database AI</h2>
+<div class="field"><label for="q">Question</label><input id="q" type="text" placeholder="e.g. which types are about data?"></div>
+<p><button class="btn btn-primary" type="button" id="ask">Ask database AI</button>
+<a class="btn btn-ghost" href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Ask+the+Maker+database">Ask Singularity AI</a></p>
+<p id="ans" aria-live="polite"></p></section>
+<section><h2>Records</h2><div class="field"><label for="s">Search records</label><input id="s" type="search"></div>
+<p class="muted" id="count"></p><div class="type-grid" id="grid"></div></section>
+<footer><p class="muted">By Anonymous of Peace. Free to use.</p></footer></main>
+<script src="../website-types/types-data.js"></script>
+<script>
+var types=window.WEBSITE_TYPES;
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function render(){var v=document.getElementById("s").value.toLowerCase();
+var list=types.filter(function(t){return JSON.stringify(t).toLowerCase().indexOf(v)>-1;});
+document.getElementById("count").textContent=list.length+" records";
+document.getElementById("grid").innerHTML=list.slice(0,60).map(function(t){return '<article class="type-card"><span class="chip">'+esc(t.category)+'</span><h3>'+esc(t.name)+'</h3><p>'+esc(t.definition)+'</p></article>';}).join("");}
+document.getElementById("s").oninput=render;render();
+document.getElementById("ask").onclick=function(){var q=document.getElementById("q").value.toLowerCase();
+var words=q.split(/\s+/).filter(function(w){return w.length>2;});
+var hits=types.filter(function(t){return words.some(function(w){return JSON.stringify(t).toLowerCase().indexOf(w)>-1;});});
+document.getElementById("ans").textContent=hits.length?("Database AI found "+hits.length+" record(s). First: "+hits.slice(0,8).map(function(t){return t.name;}).join(", ")+"."):"Database AI: no record matches. Try a category like data, service, story, nothing — or ask Singularity AI.";};
+if("serviceWorker" in navigator){navigator.serviceWorker.register("../sw.js").catch(function(){});}
+</script></body></html>

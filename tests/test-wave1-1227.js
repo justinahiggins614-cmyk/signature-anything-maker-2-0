@@ -89,5 +89,10 @@ const pf2=engine.buildFiles(TYPES[1],{variant:"static",version:"original"});
 ok(JSON.parse(pf2["manifest.webmanifest"]).id!==pm.id&&pf2["icon.svg"]!==pf["icon.svg"],"separate icon/identity across types");
 ok(fs.existsSync(path.join(root,"manifest.webmanifest"))&&fs.existsSync(path.join(root,"sw.js")),"maker own phone app separate");
 ok(bm.criteria.includes("phoneApp"),"checksum criteria phoneApp");
+
+ok(pf["database.json"]&&pf["database.html"].includes("Database AI")&&pf["database.html"].includes("Database 2.0"),"own database + db AI + db 2.0 in package");
+ok(JSON.parse(pf["database.json"]).records.length>0,"database records present");
+ok(bm.criteria.includes("ownDatabase")&&bm.criteria.includes("databaseAI")&&bm.criteria.includes("database2"),"checksum criteria db");
+ok(fs.existsSync(path.join(root,"database/index.html")),"maker own database page");
 console.log(`Wave1: ${pass} passed, ${fail} failed · types ${TYPES.length} · categories ${CATEGORIES.length}`);
 process.exit(fail?1:0);
