@@ -1,0 +1,1 @@
+Prior preserved 2026-12-29 before close-gaps: flagship index.html (no no-claim line), design-system/index.html (no rel=manifest, design-system/manifest.webmanifest absent/404 live), sw.js maker-v2-coverall1229. Rollback: git revert the close-gaps commit, or restore these copies and delete design-system/manifest.webmanifest.
