@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "signature-math-calculator",
+    "subject": "Signature Math Calculator",
+    "form": "2.0",
+    "template": "T35-calculator-starfield-orbit",
+    "archetype": "calculator",
+    "mode": "starfield-orbit",
+    "palette": "math",
+    "reason": "archetype=calculator mode=starfield-orbit palette=math score=92.2",
+    "alternates": [
+      "T33-calculator-aurora-glass",
+      "T36-calculator-gradient-mesh",
+      "T34-calculator-neon-grid"
+    ]
+  },
+  {
+    "slug": "legal-elf-case-help",
+    "subject": "Legal ELF Case Help",
+    "form": "2.0",
+    "template": "T19-ai-chat-starfield-orbit",
+    "archetype": "ai-chat",
+    "mode": "starfield-orbit",
+    "palette": "legal",
+    "reason": "archetype=ai-chat mode=starfield-orbit palette=legal score=62.5",
+    "alternates": [
+      "T17-ai-chat-aurora-glass",
+      "T20-ai-chat-gradient-mesh",
+      "T18-ai-chat-neon-grid"
+    ]
+  },
+  {
+    "slug": "patent-catalog",
+    "subject": "Patent Catalog",
+    "form": "normal",
+    "template": "T12-catalog-archive-gradient-mesh",
+    "archetype": "catalog-archive",
+    "mode": "gradient-mesh",
+    "palette": "patents",
+    "reason": "archetype=catalog-archive mode=gradient-mesh palette=patents score=138.6",
+    "alternates": [
+      "T11-catalog-archive-starfield-orbit",
+      "T10-catalog-archive-neon-grid",
+      "T09-catalog-archive-aurora-glass"
+    ]
+  },
+  {
+    "slug": "jah-dictionary",
+    "subject": "Signature Dictionary",
+    "form": "2.0",
+    "template": "T25-editorial-aurora-glass",
+    "archetype": "editorial",
+    "mode": "aurora-glass",
+    "palette": "dictionary",
+    "reason": "archetype=editorial mode=aurora-glass palette=dictionary score=92.5",
+    "alternates": [
+      "T27-editorial-starfield-orbit",
+      "T26-editorial-neon-grid",
+      "T28-editorial-gradient-mesh"
+    ]
+  },
+  {
+    "slug": "space-map-explorer",
+    "subject": "Space Map Explorer",
+    "form": "phone",
+    "template": "T40-map-explorer-gradient-mesh",
+    "archetype": "map-explorer",
+    "mode": "gradient-mesh",
+    "palette": "space",
+    "reason": "archetype=map-explorer mode=gradient-mesh palette=space score=160.6",
+    "alternates": [
+      "T39-map-explorer-starfield-orbit",
+      "T38-map-explorer-neon-grid",
+      "T37-map-explorer-aurora-glass"
+    ]
+  },
+  {
+    "slug": "jobs-service-plumber",
+    "subject": "Jobs Service — Plumber",
+    "form": "2.0",
+    "template": "T03-hero-service-starfield-orbit",
+    "archetype": "hero-service",
+    "mode": "starfield-orbit",
+    "palette": "jobs",
+    "reason": "archetype=hero-service mode=starfield-orbit palette=jobs score=92.5",
+    "alternates": [
+      "T01-hero-service-aurora-glass",
+      "T04-hero-service-gradient-mesh",
+      "T02-hero-service-neon-grid"
+    ]
+  },
+  {
+    "slug": "maker-theme-studio",
+    "subject": "Maker Theme Studio",
+    "form": "2.0",
+    "template": "T15-generator-studio-starfield-orbit",
+    "archetype": "generator-studio",
+    "mode": "starfield-orbit",
+    "palette": "maker",
+    "reason": "archetype=generator-studio mode=starfield-orbit palette=maker score=92.4",
+    "alternates": [
+      "T13-generator-studio-aurora-glass",
+      "T16-generator-studio-gradient-mesh",
+      "T14-generator-studio-neon-grid"
+    ]
+  },
+  {
+    "slug": "singularity-brain",
+    "subject": "Singularity Brain",
+    "form": "2.0",
+    "template": "T17-ai-chat-aurora-glass",
+    "archetype": "ai-chat",
+    "mode": "aurora-glass",
+    "palette": "singularity",
+    "reason": "archetype=ai-chat mode=aurora-glass palette=singularity score=92.5",
+    "alternates": [
+      "T19-ai-chat-starfield-orbit",
+      "T18-ai-chat-neon-grid",
+      "T20-ai-chat-gradient-mesh"
+    ]
+  }
+]

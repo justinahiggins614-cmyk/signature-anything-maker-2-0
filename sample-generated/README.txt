@@ -42,9 +42,12 @@ logo/favicon, orbit hero, bento cards, snapshot-labelled stats).
 Personality: jah-n-boundless. Change it in site-config.json.
 Visual template: Chat Nebula (chat-nebula, hero orbit, layout chat) — domain match: ai, singularity.
 Auto-selected per subject/domain on create; override with visualTemplate in site-config.json.
+Future Design template: Generator Studio — Starfield Orbit (T15-generator-studio-starfield-orbit, generator-studio / starfield-orbit / palette master) — future router: archetype=generator-studio mode=starfield-orbit palette=master.
+48 future templates + 12 classic at design-system/future/ in Maker 2.0; normal + 2.0 + phone + accessible forms.
 
 UTILIZED ON CREATE (X4 intelligence/workability/usability defaults)
-- visual template auto-selected per subject/domain (router, override in picker)
+- visual template auto-selected per subject/domain (router, override in picker; 12 classic + 48 future = 60)
+- future design template auto-selected per subject (48 templates, design-system/future/, picker override)
 - skill router picks top skills for the subject (never loads all)
 - service-first first screen: Give -> Get + one action, plain language
 - normal + 2.0 + phone app forms; accessible plain text beside every page

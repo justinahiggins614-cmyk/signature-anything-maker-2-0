@@ -33,17 +33,34 @@
       : T.ALL_FEATURES.slice();
     var name = String(input.name || "My 2.0 Website").trim().slice(0, 80) || "My 2.0 Website";
     var desc0 = String(input.description || "");
-    var picked = null;
+    var picked = null, futurePicked = null;
     if (input.visualTemplate && input.visualTemplate !== "auto") {
       var vt = T.VISUAL_TEMPLATES.filter(function (t) { return t.id === input.visualTemplate; })[0];
       if (vt) picked = { template: vt, score: 99, why: input.visualTemplateWhy || "chosen in template picker" };
+      if (!picked && T.FUTURE_TEMPLATES) {
+        var ft = T.FUTURE_TEMPLATES.filter(function (t) { return t.id === input.visualTemplate; })[0];
+        if (ft) { picked = { template: ft, score: 99, why: input.visualTemplateWhy || "chosen in template picker (Future Design System)" };
+          futurePicked = { template: ft, score: 99, palette: ft.palette, why: picked.why }; }
+      }
     }
     if (!picked) picked = T.pickVisualTemplate(name + " " + desc0, type);
+    if (!futurePicked && input.futureTemplate && T.FUTURE_TEMPLATES) {
+      var ft2 = T.FUTURE_TEMPLATES.filter(function (t) { return t.id === input.futureTemplate; })[0];
+      if (ft2) futurePicked = { template: ft2, score: 99, palette: input.futurePalette || ft2.palette,
+        why: input.futureTemplateWhy || "chosen in template picker (Future Design System)" };
+    }
+    if (!futurePicked && T.pickFutureTemplate) futurePicked = T.pickFutureTemplate(name + " " + desc0, "2.0");
     var useTemplatePalette = !input.accent && !input.accent2 && !input.accent3 && personality === "jah-n-boundless";
     return {
       name: name, slug: slugify(input.slug || name), type: type, personality: personality,
       visualTemplate: picked.template.id, visualTemplateName: picked.template.name,
       visualTemplateWhy: picked.why, visualHero: picked.template.hero, visualLayout: picked.template.layout,
+      futureTemplate: futurePicked ? futurePicked.template.id : null,
+      futureTemplateName: futurePicked ? futurePicked.template.name : null,
+      futureArchetype: futurePicked ? futurePicked.template.archetype : null,
+      futureMode: futurePicked ? futurePicked.template.mode : null,
+      futurePalette: futurePicked ? futurePicked.palette : null,
+      futureTemplateWhy: futurePicked ? futurePicked.why : null,
       utilizedOnCreate: T.UTILIZED_ON_CREATE.slice(),
       accent: validColor(input.accent, useTemplatePalette ? picked.template.accent : pal.accent),
       accent2: validColor(input.accent2, useTemplatePalette ? picked.template.accent2 : pal.accent2),
@@ -654,7 +671,9 @@
       "Personality: " + cfg.personality + ". Change it in site-config.json.",
       "Visual template: " + cfg.visualTemplateName + " (" + cfg.visualTemplate + ", hero " +
       cfg.visualHero + ", layout " + cfg.visualLayout + ") — " + cfg.visualTemplateWhy + ".",
-      "Auto-selected per subject/domain on create; override with visualTemplate in site-config.json.", "",
+      "Auto-selected per subject/domain on create; override with visualTemplate in site-config.json.",
+      "Future Design template: " + cfg.futureTemplateName + " (" + cfg.futureTemplate + ", " + cfg.futureArchetype + " / " + cfg.futureMode + " / palette " + cfg.futurePalette + ") — " + cfg.futureTemplateWhy + ".",
+      "48 future templates + 12 classic at design-system/future/ in Maker 2.0; normal + 2.0 + phone + accessible forms.", "",
       "UTILIZED ON CREATE (X4 intelligence/workability/usability defaults)",
       cfg.utilizedOnCreate.map(function (x) { return "- " + x; }).join("\n"), "",
       "2.0 UPDATE TEMPLATE v2.1 — WEBSITE TRICKS AUTO-APPLIED",

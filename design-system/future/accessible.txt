@@ -1,0 +1,157 @@
+SIGNATURE FUTURE DESIGN SYSTEM — PLAIN TEXT
+48 templates = 12 archetypes x 4 modes; 18 palettes; navy/blue/gold master.
+Hub: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/
+Normal: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/original.html
+Phone: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/app.html
+Database + DB AI: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/database.html
+Generator: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/generator.html
+Apply: Maker create flow picker / router auto-select per subject.
+Databases: 192 instances (48 x normal public+Signature + 2.0 public+Signature), 1152 records.
+Skills: 3,782 sets / 15,128 databases live (delta 0 this wave). Website types: 513 live.
+By Anonymous of Peace. Free to use, no payment needed.
+
+ALL 48 TEMPLATES
+T01-hero-service-aurora-glass | Hero Service — Aurora Glass | hero-service | aurora-glass | palette jobs | Give -> Get hero, one action, proof strip; aurora mesh + glass panels
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T01-hero-service-aurora-glass.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T01-hero-service-aurora-glass&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T02-hero-service-neon-grid | Hero Service — Neon Grid | hero-service | neon-grid | palette jobs | Give -> Get hero, one action, proof strip; grid floor + neon edges
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T02-hero-service-neon-grid.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T02-hero-service-neon-grid&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T03-hero-service-starfield-orbit | Hero Service — Starfield Orbit | hero-service | starfield-orbit | palette jobs | Give -> Get hero, one action, proof strip; canvas stars + orbit rings SVG
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T03-hero-service-starfield-orbit.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T03-hero-service-starfield-orbit&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T04-hero-service-gradient-mesh | Hero Service — Gradient Mesh | hero-service | gradient-mesh | palette jobs | Give -> Get hero, one action, proof strip; 5-blob mesh, clay-soft cards
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T04-hero-service-gradient-mesh.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T04-hero-service-gradient-mesh&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T05-bento-hub-aurora-glass | Bento Hub — Aurora Glass | bento-hub | aurora-glass | palette master | Bento grid hierarchy, size=importance; aurora mesh + glass panels
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T05-bento-hub-aurora-glass.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T05-bento-hub-aurora-glass&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T06-bento-hub-neon-grid | Bento Hub — Neon Grid | bento-hub | neon-grid | palette master | Bento grid hierarchy, size=importance; grid floor + neon edges
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T06-bento-hub-neon-grid.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T06-bento-hub-neon-grid&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T07-bento-hub-starfield-orbit | Bento Hub — Starfield Orbit | bento-hub | starfield-orbit | palette master | Bento grid hierarchy, size=importance; canvas stars + orbit rings SVG
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T07-bento-hub-starfield-orbit.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T07-bento-hub-starfield-orbit&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T08-bento-hub-gradient-mesh | Bento Hub — Gradient Mesh | bento-hub | gradient-mesh | palette master | Bento grid hierarchy, size=importance; 5-blob mesh, clay-soft cards
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T08-bento-hub-gradient-mesh.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T08-bento-hub-gradient-mesh&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T09-catalog-archive-aurora-glass | Catalog Archive — Aurora Glass | catalog-archive | aurora-glass | palette databases | Collapsible A-Z catalog last, search first; aurora mesh + glass panels
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T09-catalog-archive-aurora-glass.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T09-catalog-archive-aurora-glass&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T10-catalog-archive-neon-grid | Catalog Archive — Neon Grid | catalog-archive | neon-grid | palette databases | Collapsible A-Z catalog last, search first; grid floor + neon edges
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T10-catalog-archive-neon-grid.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T10-catalog-archive-neon-grid&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T11-catalog-archive-starfield-orbit | Catalog Archive — Starfield Orbit | catalog-archive | starfield-orbit | palette databases | Collapsible A-Z catalog last, search first; canvas stars + orbit rings SVG
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T11-catalog-archive-starfield-orbit.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T11-catalog-archive-starfield-orbit&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T12-catalog-archive-gradient-mesh | Catalog Archive — Gradient Mesh | catalog-archive | gradient-mesh | palette databases | Collapsible A-Z catalog last, search first; 5-blob mesh, clay-soft cards
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T12-catalog-archive-gradient-mesh.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T12-catalog-archive-gradient-mesh&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T13-generator-studio-aurora-glass | Generator Studio — Aurora Glass | generator-studio | aurora-glass | palette maker | Controls left, live preview, export; aurora mesh + glass panels
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T13-generator-studio-aurora-glass.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T13-generator-studio-aurora-glass&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T14-generator-studio-neon-grid | Generator Studio — Neon Grid | generator-studio | neon-grid | palette maker | Controls left, live preview, export; grid floor + neon edges
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T14-generator-studio-neon-grid.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T14-generator-studio-neon-grid&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T15-generator-studio-starfield-orbit | Generator Studio — Starfield Orbit | generator-studio | starfield-orbit | palette maker | Controls left, live preview, export; canvas stars + orbit rings SVG
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T15-generator-studio-starfield-orbit.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T15-generator-studio-starfield-orbit&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T16-generator-studio-gradient-mesh | Generator Studio — Gradient Mesh | generator-studio | gradient-mesh | palette maker | Controls left, live preview, export; 5-blob mesh, clay-soft cards
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T16-generator-studio-gradient-mesh.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T16-generator-studio-gradient-mesh&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T17-ai-chat-aurora-glass | AI Chat Console — Aurora Glass | ai-chat | aurora-glass | palette singularity | Chat-first, solver panel, sources drawer; aurora mesh + glass panels
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T17-ai-chat-aurora-glass.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T17-ai-chat-aurora-glass&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T18-ai-chat-neon-grid | AI Chat Console — Neon Grid | ai-chat | neon-grid | palette singularity | Chat-first, solver panel, sources drawer; grid floor + neon edges
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T18-ai-chat-neon-grid.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T18-ai-chat-neon-grid&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T19-ai-chat-starfield-orbit | AI Chat Console — Starfield Orbit | ai-chat | starfield-orbit | palette singularity | Chat-first, solver panel, sources drawer; canvas stars + orbit rings SVG
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T19-ai-chat-starfield-orbit.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T19-ai-chat-starfield-orbit&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T20-ai-chat-gradient-mesh | AI Chat Console — Gradient Mesh | ai-chat | gradient-mesh | palette singularity | Chat-first, solver panel, sources drawer; 5-blob mesh, clay-soft cards
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T20-ai-chat-gradient-mesh.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T20-ai-chat-gradient-mesh&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T21-dashboard-aurora-glass | Data Dashboard — Aurora Glass | dashboard | aurora-glass | palette databases | KPI bento, charts, map, timeline; aurora mesh + glass panels
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T21-dashboard-aurora-glass.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T21-dashboard-aurora-glass&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T22-dashboard-neon-grid | Data Dashboard — Neon Grid | dashboard | neon-grid | palette databases | KPI bento, charts, map, timeline; grid floor + neon edges
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T22-dashboard-neon-grid.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T22-dashboard-neon-grid&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T23-dashboard-starfield-orbit | Data Dashboard — Starfield Orbit | dashboard | starfield-orbit | palette databases | KPI bento, charts, map, timeline; canvas stars + orbit rings SVG
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T23-dashboard-starfield-orbit.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T23-dashboard-starfield-orbit&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T24-dashboard-gradient-mesh | Data Dashboard — Gradient Mesh | dashboard | gradient-mesh | palette databases | KPI bento, charts, map, timeline; 5-blob mesh, clay-soft cards
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T24-dashboard-gradient-mesh.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T24-dashboard-gradient-mesh&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T25-editorial-aurora-glass | Editorial Article — Aurora Glass | editorial | aurora-glass | palette dictionary | Kinetic type, pull-quote, timeline; aurora mesh + glass panels
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T25-editorial-aurora-glass.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T25-editorial-aurora-glass&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T26-editorial-neon-grid | Editorial Article — Neon Grid | editorial | neon-grid | palette dictionary | Kinetic type, pull-quote, timeline; grid floor + neon edges
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T26-editorial-neon-grid.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T26-editorial-neon-grid&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T27-editorial-starfield-orbit | Editorial Article — Starfield Orbit | editorial | starfield-orbit | palette dictionary | Kinetic type, pull-quote, timeline; canvas stars + orbit rings SVG
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T27-editorial-starfield-orbit.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T27-editorial-starfield-orbit&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T28-editorial-gradient-mesh | Editorial Article — Gradient Mesh | editorial | gradient-mesh | palette dictionary | Kinetic type, pull-quote, timeline; 5-blob mesh, clay-soft cards
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T28-editorial-gradient-mesh.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T28-editorial-gradient-mesh&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T29-product-aurora-glass | Product / Store — Aurora Glass | product | aurora-glass | palette commerce | Cover poster, specs, free-use CTA; aurora mesh + glass panels
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T29-product-aurora-glass.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T29-product-aurora-glass&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T30-product-neon-grid | Product / Store — Neon Grid | product | neon-grid | palette commerce | Cover poster, specs, free-use CTA; grid floor + neon edges
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T30-product-neon-grid.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T30-product-neon-grid&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T31-product-starfield-orbit | Product / Store — Starfield Orbit | product | starfield-orbit | palette commerce | Cover poster, specs, free-use CTA; canvas stars + orbit rings SVG
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T31-product-starfield-orbit.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T31-product-starfield-orbit&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T32-product-gradient-mesh | Product / Store — Gradient Mesh | product | gradient-mesh | palette commerce | Cover poster, specs, free-use CTA; 5-blob mesh, clay-soft cards
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T32-product-gradient-mesh.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T32-product-gradient-mesh&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T33-calculator-aurora-glass | Calculator Tool — Aurora Glass | calculator | aurora-glass | palette math | Inputs, live result, worked steps; aurora mesh + glass panels
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T33-calculator-aurora-glass.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T33-calculator-aurora-glass&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T34-calculator-neon-grid | Calculator Tool — Neon Grid | calculator | neon-grid | palette math | Inputs, live result, worked steps; grid floor + neon edges
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T34-calculator-neon-grid.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T34-calculator-neon-grid&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T35-calculator-starfield-orbit | Calculator Tool — Starfield Orbit | calculator | starfield-orbit | palette math | Inputs, live result, worked steps; canvas stars + orbit rings SVG
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T35-calculator-starfield-orbit.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T35-calculator-starfield-orbit&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T36-calculator-gradient-mesh | Calculator Tool — Gradient Mesh | calculator | gradient-mesh | palette math | Inputs, live result, worked steps; 5-blob mesh, clay-soft cards
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T36-calculator-gradient-mesh.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T36-calculator-gradient-mesh&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T37-map-explorer-aurora-glass | Map Explorer — Aurora Glass | map-explorer | aurora-glass | palette space | Schematic node map + list sync; aurora mesh + glass panels
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T37-map-explorer-aurora-glass.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T37-map-explorer-aurora-glass&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T38-map-explorer-neon-grid | Map Explorer — Neon Grid | map-explorer | neon-grid | palette space | Schematic node map + list sync; grid floor + neon edges
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T38-map-explorer-neon-grid.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T38-map-explorer-neon-grid&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T39-map-explorer-starfield-orbit | Map Explorer — Starfield Orbit | map-explorer | starfield-orbit | palette space | Schematic node map + list sync; canvas stars + orbit rings SVG
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T39-map-explorer-starfield-orbit.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T39-map-explorer-starfield-orbit&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T40-map-explorer-gradient-mesh | Map Explorer — Gradient Mesh | map-explorer | gradient-mesh | palette space | Schematic node map + list sync; 5-blob mesh, clay-soft cards
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T40-map-explorer-gradient-mesh.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T40-map-explorer-gradient-mesh&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T41-timeline-story-aurora-glass | Timeline Story — Aurora Glass | timeline-story | aurora-glass | palette history | Scroll scenes, dated milestones; aurora mesh + glass panels
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T41-timeline-story-aurora-glass.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T41-timeline-story-aurora-glass&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T42-timeline-story-neon-grid | Timeline Story — Neon Grid | timeline-story | neon-grid | palette history | Scroll scenes, dated milestones; grid floor + neon edges
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T42-timeline-story-neon-grid.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T42-timeline-story-neon-grid&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T43-timeline-story-starfield-orbit | Timeline Story — Starfield Orbit | timeline-story | starfield-orbit | palette history | Scroll scenes, dated milestones; canvas stars + orbit rings SVG
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T43-timeline-story-starfield-orbit.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T43-timeline-story-starfield-orbit&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T44-timeline-story-gradient-mesh | Timeline Story — Gradient Mesh | timeline-story | gradient-mesh | palette history | Scroll scenes, dated milestones; 5-blob mesh, clay-soft cards
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T44-timeline-story-gradient-mesh.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T44-timeline-story-gradient-mesh&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T45-phone-app-aurora-glass | Phone App Shell — Aurora Glass | phone-app | aurora-glass | palette master | Bottom nav, 48px targets, cards stack; aurora mesh + glass panels
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T45-phone-app-aurora-glass.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T45-phone-app-aurora-glass&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T46-phone-app-neon-grid | Phone App Shell — Neon Grid | phone-app | neon-grid | palette master | Bottom nav, 48px targets, cards stack; grid floor + neon edges
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T46-phone-app-neon-grid.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T46-phone-app-neon-grid&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T47-phone-app-starfield-orbit | Phone App Shell — Starfield Orbit | phone-app | starfield-orbit | palette master | Bottom nav, 48px targets, cards stack; canvas stars + orbit rings SVG
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T47-phone-app-starfield-orbit.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T47-phone-app-starfield-orbit&form=normal (also 2.0, app, accessible, database, database-2.0, generator)
+T48-phone-app-gradient-mesh | Phone App Shell — Gradient Mesh | phone-app | gradient-mesh | palette master | Bottom nav, 48px targets, cards stack; 5-blob mesh, clay-soft cards
+  preview https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/templates/all/T48-phone-app-gradient-mesh.html
+  forms https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/template.html?slug=T48-phone-app-gradient-mesh&form=normal (also 2.0, app, accessible, database, database-2.0, generator)

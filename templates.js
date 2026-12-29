@@ -486,10 +486,107 @@
     return { template: best, score: bestScore, why: why,
       rule: "auto-selected per subject/domain on create; picker can override; normal + 2.0 + phone forms" };
   }
+
+  /* Future Design System: 48 templates (12 archetypes x 4 modes), live at
+     design-system/future/. Router auto-selects per subject on create;
+     picker can override any of the 48 (plus 12 classic = 60 selectable). */
+  var FUTURE_TEMPLATES = [
+    { id:"T01-hero-service-aurora-glass", name:"Hero Service \u2014 Aurora Glass", archetype:"hero-service", mode:"aurora-glass", palette:"jobs", hero:"aurora-glass", layout:"hero-service", accent:"#22C55E", accent2:"#86EFAC", accent3:"#FFC94D", blurb:"Give -> Get hero, one action, proof strip; aurora mesh + glass panels" },
+    { id:"T02-hero-service-neon-grid", name:"Hero Service \u2014 Neon Grid", archetype:"hero-service", mode:"neon-grid", palette:"jobs", hero:"neon-grid", layout:"hero-service", accent:"#22C55E", accent2:"#86EFAC", accent3:"#FFC94D", blurb:"Give -> Get hero, one action, proof strip; grid floor + neon edges" },
+    { id:"T03-hero-service-starfield-orbit", name:"Hero Service \u2014 Starfield Orbit", archetype:"hero-service", mode:"starfield-orbit", palette:"jobs", hero:"starfield-orbit", layout:"hero-service", accent:"#22C55E", accent2:"#86EFAC", accent3:"#FFC94D", blurb:"Give -> Get hero, one action, proof strip; canvas stars + orbit rings SVG" },
+    { id:"T04-hero-service-gradient-mesh", name:"Hero Service \u2014 Gradient Mesh", archetype:"hero-service", mode:"gradient-mesh", palette:"jobs", hero:"gradient-mesh", layout:"hero-service", accent:"#22C55E", accent2:"#86EFAC", accent3:"#FFC94D", blurb:"Give -> Get hero, one action, proof strip; 5-blob mesh, clay-soft cards" },
+    { id:"T05-bento-hub-aurora-glass", name:"Bento Hub \u2014 Aurora Glass", archetype:"bento-hub", mode:"aurora-glass", palette:"master", hero:"aurora-glass", layout:"bento-hub", accent:"#2E7CF6", accent2:"#6EE7FF", accent3:"#FFC94D", blurb:"Bento grid hierarchy, size=importance; aurora mesh + glass panels" },
+    { id:"T06-bento-hub-neon-grid", name:"Bento Hub \u2014 Neon Grid", archetype:"bento-hub", mode:"neon-grid", palette:"master", hero:"neon-grid", layout:"bento-hub", accent:"#2E7CF6", accent2:"#6EE7FF", accent3:"#FFC94D", blurb:"Bento grid hierarchy, size=importance; grid floor + neon edges" },
+    { id:"T07-bento-hub-starfield-orbit", name:"Bento Hub \u2014 Starfield Orbit", archetype:"bento-hub", mode:"starfield-orbit", palette:"master", hero:"starfield-orbit", layout:"bento-hub", accent:"#2E7CF6", accent2:"#6EE7FF", accent3:"#FFC94D", blurb:"Bento grid hierarchy, size=importance; canvas stars + orbit rings SVG" },
+    { id:"T08-bento-hub-gradient-mesh", name:"Bento Hub \u2014 Gradient Mesh", archetype:"bento-hub", mode:"gradient-mesh", palette:"master", hero:"gradient-mesh", layout:"bento-hub", accent:"#2E7CF6", accent2:"#6EE7FF", accent3:"#FFC94D", blurb:"Bento grid hierarchy, size=importance; 5-blob mesh, clay-soft cards" },
+    { id:"T09-catalog-archive-aurora-glass", name:"Catalog Archive \u2014 Aurora Glass", archetype:"catalog-archive", mode:"aurora-glass", palette:"databases", hero:"aurora-glass", layout:"catalog-archive", accent:"#14B8A6", accent2:"#5EEAD4", accent3:"#FFC94D", blurb:"Collapsible A-Z catalog last, search first; aurora mesh + glass panels" },
+    { id:"T10-catalog-archive-neon-grid", name:"Catalog Archive \u2014 Neon Grid", archetype:"catalog-archive", mode:"neon-grid", palette:"databases", hero:"neon-grid", layout:"catalog-archive", accent:"#14B8A6", accent2:"#5EEAD4", accent3:"#FFC94D", blurb:"Collapsible A-Z catalog last, search first; grid floor + neon edges" },
+    { id:"T11-catalog-archive-starfield-orbit", name:"Catalog Archive \u2014 Starfield Orbit", archetype:"catalog-archive", mode:"starfield-orbit", palette:"databases", hero:"starfield-orbit", layout:"catalog-archive", accent:"#14B8A6", accent2:"#5EEAD4", accent3:"#FFC94D", blurb:"Collapsible A-Z catalog last, search first; canvas stars + orbit rings SVG" },
+    { id:"T12-catalog-archive-gradient-mesh", name:"Catalog Archive \u2014 Gradient Mesh", archetype:"catalog-archive", mode:"gradient-mesh", palette:"databases", hero:"gradient-mesh", layout:"catalog-archive", accent:"#14B8A6", accent2:"#5EEAD4", accent3:"#FFC94D", blurb:"Collapsible A-Z catalog last, search first; 5-blob mesh, clay-soft cards" },
+    { id:"T13-generator-studio-aurora-glass", name:"Generator Studio \u2014 Aurora Glass", archetype:"generator-studio", mode:"aurora-glass", palette:"maker", hero:"aurora-glass", layout:"generator-studio", accent:"#3B82F6", accent2:"#A78BFA", accent3:"#FFC94D", blurb:"Controls left, live preview, export; aurora mesh + glass panels" },
+    { id:"T14-generator-studio-neon-grid", name:"Generator Studio \u2014 Neon Grid", archetype:"generator-studio", mode:"neon-grid", palette:"maker", hero:"neon-grid", layout:"generator-studio", accent:"#3B82F6", accent2:"#A78BFA", accent3:"#FFC94D", blurb:"Controls left, live preview, export; grid floor + neon edges" },
+    { id:"T15-generator-studio-starfield-orbit", name:"Generator Studio \u2014 Starfield Orbit", archetype:"generator-studio", mode:"starfield-orbit", palette:"maker", hero:"starfield-orbit", layout:"generator-studio", accent:"#3B82F6", accent2:"#A78BFA", accent3:"#FFC94D", blurb:"Controls left, live preview, export; canvas stars + orbit rings SVG" },
+    { id:"T16-generator-studio-gradient-mesh", name:"Generator Studio \u2014 Gradient Mesh", archetype:"generator-studio", mode:"gradient-mesh", palette:"maker", hero:"gradient-mesh", layout:"generator-studio", accent:"#3B82F6", accent2:"#A78BFA", accent3:"#FFC94D", blurb:"Controls left, live preview, export; 5-blob mesh, clay-soft cards" },
+    { id:"T17-ai-chat-aurora-glass", name:"AI Chat Console \u2014 Aurora Glass", archetype:"ai-chat", mode:"aurora-glass", palette:"singularity", hero:"aurora-glass", layout:"ai-chat", accent:"#2563EB", accent2:"#22D3EE", accent3:"#FFD166", blurb:"Chat-first, solver panel, sources drawer; aurora mesh + glass panels" },
+    { id:"T18-ai-chat-neon-grid", name:"AI Chat Console \u2014 Neon Grid", archetype:"ai-chat", mode:"neon-grid", palette:"singularity", hero:"neon-grid", layout:"ai-chat", accent:"#2563EB", accent2:"#22D3EE", accent3:"#FFD166", blurb:"Chat-first, solver panel, sources drawer; grid floor + neon edges" },
+    { id:"T19-ai-chat-starfield-orbit", name:"AI Chat Console \u2014 Starfield Orbit", archetype:"ai-chat", mode:"starfield-orbit", palette:"singularity", hero:"starfield-orbit", layout:"ai-chat", accent:"#2563EB", accent2:"#22D3EE", accent3:"#FFD166", blurb:"Chat-first, solver panel, sources drawer; canvas stars + orbit rings SVG" },
+    { id:"T20-ai-chat-gradient-mesh", name:"AI Chat Console \u2014 Gradient Mesh", archetype:"ai-chat", mode:"gradient-mesh", palette:"singularity", hero:"gradient-mesh", layout:"ai-chat", accent:"#2563EB", accent2:"#22D3EE", accent3:"#FFD166", blurb:"Chat-first, solver panel, sources drawer; 5-blob mesh, clay-soft cards" },
+    { id:"T21-dashboard-aurora-glass", name:"Data Dashboard \u2014 Aurora Glass", archetype:"dashboard", mode:"aurora-glass", palette:"databases", hero:"aurora-glass", layout:"dashboard", accent:"#14B8A6", accent2:"#5EEAD4", accent3:"#FFC94D", blurb:"KPI bento, charts, map, timeline; aurora mesh + glass panels" },
+    { id:"T22-dashboard-neon-grid", name:"Data Dashboard \u2014 Neon Grid", archetype:"dashboard", mode:"neon-grid", palette:"databases", hero:"neon-grid", layout:"dashboard", accent:"#14B8A6", accent2:"#5EEAD4", accent3:"#FFC94D", blurb:"KPI bento, charts, map, timeline; grid floor + neon edges" },
+    { id:"T23-dashboard-starfield-orbit", name:"Data Dashboard \u2014 Starfield Orbit", archetype:"dashboard", mode:"starfield-orbit", palette:"databases", hero:"starfield-orbit", layout:"dashboard", accent:"#14B8A6", accent2:"#5EEAD4", accent3:"#FFC94D", blurb:"KPI bento, charts, map, timeline; canvas stars + orbit rings SVG" },
+    { id:"T24-dashboard-gradient-mesh", name:"Data Dashboard \u2014 Gradient Mesh", archetype:"dashboard", mode:"gradient-mesh", palette:"databases", hero:"gradient-mesh", layout:"dashboard", accent:"#14B8A6", accent2:"#5EEAD4", accent3:"#FFC94D", blurb:"KPI bento, charts, map, timeline; 5-blob mesh, clay-soft cards" },
+    { id:"T25-editorial-aurora-glass", name:"Editorial Article \u2014 Aurora Glass", archetype:"editorial", mode:"aurora-glass", palette:"dictionary", hero:"aurora-glass", layout:"editorial", accent:"#E8C476", accent2:"#FDE68A", accent3:"#6EE7FF", blurb:"Kinetic type, pull-quote, timeline; aurora mesh + glass panels" },
+    { id:"T26-editorial-neon-grid", name:"Editorial Article \u2014 Neon Grid", archetype:"editorial", mode:"neon-grid", palette:"dictionary", hero:"neon-grid", layout:"editorial", accent:"#E8C476", accent2:"#FDE68A", accent3:"#6EE7FF", blurb:"Kinetic type, pull-quote, timeline; grid floor + neon edges" },
+    { id:"T27-editorial-starfield-orbit", name:"Editorial Article \u2014 Starfield Orbit", archetype:"editorial", mode:"starfield-orbit", palette:"dictionary", hero:"starfield-orbit", layout:"editorial", accent:"#E8C476", accent2:"#FDE68A", accent3:"#6EE7FF", blurb:"Kinetic type, pull-quote, timeline; canvas stars + orbit rings SVG" },
+    { id:"T28-editorial-gradient-mesh", name:"Editorial Article \u2014 Gradient Mesh", archetype:"editorial", mode:"gradient-mesh", palette:"dictionary", hero:"gradient-mesh", layout:"editorial", accent:"#E8C476", accent2:"#FDE68A", accent3:"#6EE7FF", blurb:"Kinetic type, pull-quote, timeline; 5-blob mesh, clay-soft cards" },
+    { id:"T29-product-aurora-glass", name:"Product / Store \u2014 Aurora Glass", archetype:"product", mode:"aurora-glass", palette:"commerce", hero:"aurora-glass", layout:"product", accent:"#EC4899", accent2:"#F9A8D4", accent3:"#FFC94D", blurb:"Cover poster, specs, free-use CTA; aurora mesh + glass panels" },
+    { id:"T30-product-neon-grid", name:"Product / Store \u2014 Neon Grid", archetype:"product", mode:"neon-grid", palette:"commerce", hero:"neon-grid", layout:"product", accent:"#EC4899", accent2:"#F9A8D4", accent3:"#FFC94D", blurb:"Cover poster, specs, free-use CTA; grid floor + neon edges" },
+    { id:"T31-product-starfield-orbit", name:"Product / Store \u2014 Starfield Orbit", archetype:"product", mode:"starfield-orbit", palette:"commerce", hero:"starfield-orbit", layout:"product", accent:"#EC4899", accent2:"#F9A8D4", accent3:"#FFC94D", blurb:"Cover poster, specs, free-use CTA; canvas stars + orbit rings SVG" },
+    { id:"T32-product-gradient-mesh", name:"Product / Store \u2014 Gradient Mesh", archetype:"product", mode:"gradient-mesh", palette:"commerce", hero:"gradient-mesh", layout:"product", accent:"#EC4899", accent2:"#F9A8D4", accent3:"#FFC94D", blurb:"Cover poster, specs, free-use CTA; 5-blob mesh, clay-soft cards" },
+    { id:"T33-calculator-aurora-glass", name:"Calculator Tool \u2014 Aurora Glass", archetype:"calculator", mode:"aurora-glass", palette:"math", hero:"aurora-glass", layout:"calculator", accent:"#38BDF8", accent2:"#A5F3FC", accent3:"#FFC94D", blurb:"Inputs, live result, worked steps; aurora mesh + glass panels" },
+    { id:"T34-calculator-neon-grid", name:"Calculator Tool \u2014 Neon Grid", archetype:"calculator", mode:"neon-grid", palette:"math", hero:"neon-grid", layout:"calculator", accent:"#38BDF8", accent2:"#A5F3FC", accent3:"#FFC94D", blurb:"Inputs, live result, worked steps; grid floor + neon edges" },
+    { id:"T35-calculator-starfield-orbit", name:"Calculator Tool \u2014 Starfield Orbit", archetype:"calculator", mode:"starfield-orbit", palette:"math", hero:"starfield-orbit", layout:"calculator", accent:"#38BDF8", accent2:"#A5F3FC", accent3:"#FFC94D", blurb:"Inputs, live result, worked steps; canvas stars + orbit rings SVG" },
+    { id:"T36-calculator-gradient-mesh", name:"Calculator Tool \u2014 Gradient Mesh", archetype:"calculator", mode:"gradient-mesh", palette:"math", hero:"gradient-mesh", layout:"calculator", accent:"#38BDF8", accent2:"#A5F3FC", accent3:"#FFC94D", blurb:"Inputs, live result, worked steps; 5-blob mesh, clay-soft cards" },
+    { id:"T37-map-explorer-aurora-glass", name:"Map Explorer \u2014 Aurora Glass", archetype:"map-explorer", mode:"aurora-glass", palette:"space", hero:"aurora-glass", layout:"map-explorer", accent:"#6366F1", accent2:"#C4B5FD", accent3:"#FFD166", blurb:"Schematic node map + list sync; aurora mesh + glass panels" },
+    { id:"T38-map-explorer-neon-grid", name:"Map Explorer \u2014 Neon Grid", archetype:"map-explorer", mode:"neon-grid", palette:"space", hero:"neon-grid", layout:"map-explorer", accent:"#6366F1", accent2:"#C4B5FD", accent3:"#FFD166", blurb:"Schematic node map + list sync; grid floor + neon edges" },
+    { id:"T39-map-explorer-starfield-orbit", name:"Map Explorer \u2014 Starfield Orbit", archetype:"map-explorer", mode:"starfield-orbit", palette:"space", hero:"starfield-orbit", layout:"map-explorer", accent:"#6366F1", accent2:"#C4B5FD", accent3:"#FFD166", blurb:"Schematic node map + list sync; canvas stars + orbit rings SVG" },
+    { id:"T40-map-explorer-gradient-mesh", name:"Map Explorer \u2014 Gradient Mesh", archetype:"map-explorer", mode:"gradient-mesh", palette:"space", hero:"gradient-mesh", layout:"map-explorer", accent:"#6366F1", accent2:"#C4B5FD", accent3:"#FFD166", blurb:"Schematic node map + list sync; 5-blob mesh, clay-soft cards" },
+    { id:"T41-timeline-story-aurora-glass", name:"Timeline Story \u2014 Aurora Glass", archetype:"timeline-story", mode:"aurora-glass", palette:"history", hero:"aurora-glass", layout:"timeline-story", accent:"#D97706", accent2:"#FCD34D", accent3:"#6EE7FF", blurb:"Scroll scenes, dated milestones; aurora mesh + glass panels" },
+    { id:"T42-timeline-story-neon-grid", name:"Timeline Story \u2014 Neon Grid", archetype:"timeline-story", mode:"neon-grid", palette:"history", hero:"neon-grid", layout:"timeline-story", accent:"#D97706", accent2:"#FCD34D", accent3:"#6EE7FF", blurb:"Scroll scenes, dated milestones; grid floor + neon edges" },
+    { id:"T43-timeline-story-starfield-orbit", name:"Timeline Story \u2014 Starfield Orbit", archetype:"timeline-story", mode:"starfield-orbit", palette:"history", hero:"starfield-orbit", layout:"timeline-story", accent:"#D97706", accent2:"#FCD34D", accent3:"#6EE7FF", blurb:"Scroll scenes, dated milestones; canvas stars + orbit rings SVG" },
+    { id:"T44-timeline-story-gradient-mesh", name:"Timeline Story \u2014 Gradient Mesh", archetype:"timeline-story", mode:"gradient-mesh", palette:"history", hero:"gradient-mesh", layout:"timeline-story", accent:"#D97706", accent2:"#FCD34D", accent3:"#6EE7FF", blurb:"Scroll scenes, dated milestones; 5-blob mesh, clay-soft cards" },
+    { id:"T45-phone-app-aurora-glass", name:"Phone App Shell \u2014 Aurora Glass", archetype:"phone-app", mode:"aurora-glass", palette:"master", hero:"aurora-glass", layout:"phone-app", accent:"#2E7CF6", accent2:"#6EE7FF", accent3:"#FFC94D", blurb:"Bottom nav, 48px targets, cards stack; aurora mesh + glass panels" },
+    { id:"T46-phone-app-neon-grid", name:"Phone App Shell \u2014 Neon Grid", archetype:"phone-app", mode:"neon-grid", palette:"master", hero:"neon-grid", layout:"phone-app", accent:"#2E7CF6", accent2:"#6EE7FF", accent3:"#FFC94D", blurb:"Bottom nav, 48px targets, cards stack; grid floor + neon edges" },
+    { id:"T47-phone-app-starfield-orbit", name:"Phone App Shell \u2014 Starfield Orbit", archetype:"phone-app", mode:"starfield-orbit", palette:"master", hero:"starfield-orbit", layout:"phone-app", accent:"#2E7CF6", accent2:"#6EE7FF", accent3:"#FFC94D", blurb:"Bottom nav, 48px targets, cards stack; canvas stars + orbit rings SVG" },
+    { id:"T48-phone-app-gradient-mesh", name:"Phone App Shell \u2014 Gradient Mesh", archetype:"phone-app", mode:"gradient-mesh", palette:"master", hero:"gradient-mesh", layout:"phone-app", accent:"#2E7CF6", accent2:"#6EE7FF", accent3:"#FFC94D", blurb:"Bottom nav, 48px targets, cards stack; 5-blob mesh, clay-soft cards" }
+  ];
+  var FUTURE_RULES = [
+    [/math|calculat|algebra|geometry|proof|equation/i,"calculator","math"],
+    [/legal|law|court|elf|case|attorney/i,"ai-chat","legal"],
+    [/patent|spec|invention/i,"catalog-archive","patents"],
+    [/dictionar|wiki|encycloped|definition|word/i,"editorial","dictionary"],
+    [/database|archive|records|library|catalog/i,"catalog-archive","databases"],
+    [/maker|build|create|design|theme|template/i,"generator-studio","maker"],
+    [/singularity|brain|ai model|agent|router/i,"ai-chat","singularity"],
+    [/job|service|hire|profession|nurse|plumber/i,"hero-service","jobs"],
+    [/health|medical|clinic|care/i,"hero-service","health"],
+    [/space|star|orbit|planet|astronom/i,"map-explorer","space"],
+    [/science|lab|physics|chem|biolog/i,"dashboard","science"],
+    [/school|learn|course|education|teach/i,"bento-hub","education"],
+    [/shop|store|product|commerce|buy/i,"product","commerce"],
+    [/music|song|audio/i,"product","music"],
+    [/history|timeline|story|chronicle/i,"timeline-story","history"],
+    [/map|place|city|travel|geo/i,"map-explorer","space"],
+    [/chart|data|statistic|dashboard|analytics/i,"dashboard","databases"],
+    [/phone|mobile|app/i,"phone-app","master"],
+    [/generat|speck|spec maker/i,"generator-studio","maker"],
+    [/home|hub|portal|front door|network/i,"bento-hub","master"]
+  ];
+  function pickFutureTemplate(subject, form) {
+    var text = String(subject || "").toLowerCase(), best = FUTURE_TEMPLATES[0], bestScore = -1;
+    FUTURE_TEMPLATES.forEach(function (t) {
+      var s = 0;
+      FUTURE_RULES.forEach(function (r) {
+        if (r[0].test(text)) { if (t.archetype === r[1]) s += 50; if (t.palette === r[2]) s += 30; }
+      });
+      if (form === "phone" && t.archetype === "phone-app") s += 40;
+      if (form === "2.0" && (t.mode === "aurora-glass" || t.mode === "starfield-orbit")) s += 12;
+      if (form === "normal" && t.mode === "gradient-mesh") s += 8;
+      var h = 0; for (var i = 0; i < text.length; i++) h = (h * 31 + text.charCodeAt(i)) >>> 0;
+      s += ((h + parseInt(t.id.slice(1, 3), 10)) % 7) / 10;
+      if (s > bestScore) { bestScore = s; best = t; }
+    });
+    var palId = best.palette;
+    FUTURE_RULES.forEach(function (r) { if (r[0].test(text)) palId = r[2]; });
+    return { template: best, score: bestScore, palette: palId,
+      why: "future router: archetype=" + best.archetype + " mode=" + best.mode + " palette=" + palId,
+      rule: "auto-selected per subject/domain on create; picker can override; normal + 2.0 + phone + accessible forms" };
+  }
   /* X4 intelligence/workability/usability — utilized-on-create defaults.
      Every created site/skill ships these checks on, not as a list to admire. */
   var UTILIZED_ON_CREATE = [
-    "visual template auto-selected per subject/domain (router, override in picker)",
+    "visual template auto-selected per subject/domain (router, override in picker; 12 classic + 48 future = 60)",
+    "future design template auto-selected per subject (48 templates, design-system/future/, picker override)",
     "skill router picks top skills for the subject (never loads all)",
     "service-first first screen: Give -> Get + one action, plain language",
     "normal + 2.0 + phone app forms; accessible plain text beside every page",
@@ -508,6 +605,7 @@
     STACK_DECISIONS: STACK_DECISIONS, stackDecision: stackDecision,
     COMMAND_ACTIONS: COMMAND_ACTIONS, searchCommands: searchCommands,
     VISUAL_TEMPLATES: VISUAL_TEMPLATES, pickVisualTemplate: pickVisualTemplate,
+    FUTURE_TEMPLATES: FUTURE_TEMPLATES, pickFutureTemplate: pickFutureTemplate,
     UTILIZED_ON_CREATE: UTILIZED_ON_CREATE,
     section: section, appJs: function (t) { return APP_JS[t] || ""; } };
   if (typeof module !== "undefined" && module.exports) module.exports = api;

@@ -58,3 +58,4 @@ labelled sample. Generated AI chat is a labelled local demo brain.
 No cloud/backend claim anywhere.
 
 By Anonymous of Peace. Free forever. No payments, no upsells.
+Future Design System live: design-system/future/ — 48 templates utilized on create (60 selectable), 192 database instances, DB AI, independent generator.

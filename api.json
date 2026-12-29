@@ -58,5 +58,21 @@
   "image_3d_records": 292,
   "image_3d_registry": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/singularity-registry.json",
   "image_3d_cloud": "READY FOR TAP \u2014 nano-banana-grade cloud not connected; on-device engines live; no fake generation claim",
-  "image_3d_chatgpt": "BLOCKED \u2014 no connector/live browser in builder run; not asked, not claimed; question in registry"
+  "image_3d_chatgpt": "BLOCKED \u2014 no connector/live browser in builder run; not asked, not claimed; question in registry",
+  "future_design_system": {
+    "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/",
+    "templates": 48,
+    "classic_visual_templates": 12,
+    "visual_templates_total": 60,
+    "palettes": 18,
+    "database_instances": 192,
+    "records": 1152,
+    "utilized_on_create": true,
+    "singularity_patch": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/SINGULARITY-PATCH.json"
+  },
+  "skills": {
+    "sets": 3782,
+    "databases": 15128,
+    "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/"
+  }
 }

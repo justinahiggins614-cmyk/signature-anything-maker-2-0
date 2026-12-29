@@ -39,7 +39,8 @@ Visual template: Chat Nebula (chat-nebula) — domain match: ai, singularity.
 Forms: normal + 2.0 + phone; template utilized on create.
 
 UTILIZED ON CREATE (intelligence / workability / usability defaults)
-- visual template auto-selected per subject/domain (router, override in picker)
+- visual template auto-selected per subject/domain (router, override in picker; 12 classic + 48 future = 60)
+- future design template auto-selected per subject (48 templates, design-system/future/, picker override)
 - skill router picks top skills for the subject (never loads all)
 - service-first first screen: Give -> Get + one action, plain language
 - normal + 2.0 + phone app forms; accessible plain text beside every page

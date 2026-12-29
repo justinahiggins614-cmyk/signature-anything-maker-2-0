@@ -1,0 +1,48 @@
+# Signature Anything Maker 2.0
+By Anonymous of Peace. Free to use. No payment needed.
+Subject: website builder and the 2.0 website standard — a standalone builder system tool. It builds complete standalone 2.0 websites in the browser: design system, working workspace, accessible plain text, config and README, downloadable as one ZIP or file by file.
+Separation: the Maker is the separate builder/standard, not ELF. ELF 2.0 is legal-only and was the first product built with the Maker plus old ELF; builder tools live here in the Maker, not inside ELF.
+What it does: name a site, pick one of 9 types (database, calculator, generator, AI chat, lab, command, math, tool, docs), pick a personality and colours, flip features, preview live, download. 18 templates, 13 acceptance checks auto-run with evidence, command palette (Ctrl+K), stack decision per type from the JAH-N Web Development Kit. Skills Store, Kit and Blueprint Maker are pulled on demand per site.
+Honest labels: quality figures (Lighthouse 95+/100, LCP under 2.5s) are targets to measure on a real device, not claimed scores. Sample data says sample. Generated AI chat sites get a labelled local demo brain; no cloud backend is claimed.
+Privacy: runs entirely in your browser. No account, no external calls, settings and questions stay on your device.
+Counts: verified snapshot 2026-12-21 (not live) — 88,336 databases, main and live-shell match in this snapshot; 92,247 websites (main), 15,215,211 records (main), 18 templates, 13 acceptance checks.
+
+## Links
+- Site: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/
+- Plain text: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/accessible.txt
+- Accessible HTML: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/accessible.html
+- LLMs: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/llms.txt
+- API: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/api.json
+- Skills Store: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/
+- Web Development Kit: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/kit/
+- Blueprint Maker: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/blueprint-maker/
+- Pull manifest: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/pull-manifest.json
+- Design preview: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-preview.html
+- Singularity 2.0 (hub): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
+- ELF 2.0 (legal-only, separate): https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/
+
+## Wave 1 2026-12-27
+- Design System 2030: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/ (tokens.css, tokens.json, icons.svg pullable)
+- Website Types Universe: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/ — 513 types, 40 categories, data to services to nothing; every type static + non-static starter download; universal type maker.
+- Story Writer: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/story-writer/
+- Theme Maker: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/theme-maker/
+Website Tricks Library (220 records, GitHub + free options): tricks/ original tricks/original.html database tricks/database.html
+Free Stack Builder: free-stack/ original free-stack/original.html
+2.0 Update Template v2.1 auto-applies website tricks in generated sites.
+
+## Skills Store 2.0 (2026-12-28)
+3,782 skill sets live (+300), 15,128 databases (normal pair + 2.0 pair every set), 181,536 records. Every set: normal + 2.0 + phone app + accessible, DB AI, database website, generator independent but linked. Router top-12 per task.
+- Store: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/
+- Manifest: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/data/manifest.json
+- Visual templates (12, auto-select per subject on create): https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/templates.html
+
+## Image + 3D/Holographic AI Master Instance (2026-12-28)
+Separate product instances networked into one master Singularity instance. Each normal + 2.0 + phone + accessible,
+normal database pair + 2.0 database pair, DB AI, database website, generator independent but linked.
+16 databases, 292 records. On-device procedural art / canvas hologram OBJ / fixer brand kit live;
+nano-banana-grade cloud READY FOR TAP, honestly labelled. ChatGPT actual-vs-blocked: BLOCKED, not claimed.
+- Hub: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/
+- Image Studio: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/
+- 3D/Holographic Studio: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/
+- Image Fixer + Brand Kit: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/
+- Registry (sources + weeded + ChatGPT status): https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/singularity-registry.json

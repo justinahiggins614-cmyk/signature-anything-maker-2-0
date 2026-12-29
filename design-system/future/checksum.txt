@@ -1,0 +1,1 @@
+templates=48 archetypes=12 modes=4 palettes=18 database_instances=192 records=1152 classic=12 visual_total=60 skills_sets=3782 skills_databases=15128 website_types=513

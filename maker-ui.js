@@ -44,10 +44,20 @@
   /* Visual template picker: auto-select per subject/domain, override allowed */
   var vtSel = $("f-visual-template");
   if (vtSel && T.VISUAL_TEMPLATES) {
+    var g1 = document.createElement("optgroup"); g1.label = "Classic visual templates (12)";
     T.VISUAL_TEMPLATES.forEach(function (t) {
       var o = document.createElement("option"); o.value = t.id;
-      o.textContent = t.name + " — " + t.blurb; vtSel.appendChild(o);
+      o.textContent = t.name + " — " + t.blurb; g1.appendChild(o);
     });
+    vtSel.appendChild(g1);
+    if (T.FUTURE_TEMPLATES) {
+      var g2 = document.createElement("optgroup"); g2.label = "Future Design System (48) — utilized on create";
+      T.FUTURE_TEMPLATES.forEach(function (t) {
+        var o = document.createElement("option"); o.value = t.id;
+        o.textContent = t.name + " — " + t.blurb; g2.appendChild(o);
+      });
+      vtSel.appendChild(g2);
+    }
   }
   function readForm() {
     var vt = vtSel ? vtSel.value : "auto";
@@ -94,7 +104,7 @@
     var vtw = $("visual-template-why");
     if (vtw) vtw.textContent = "Template applied: " + cfg.visualTemplateName +
       " (" + cfg.visualTemplateWhy + ") · hero " + cfg.visualHero + " · layout " + cfg.visualLayout +
-      " · normal + 2.0 + phone forms.";
+      " · future: " + (cfg.futureTemplate || "") + " · normal + 2.0 + phone + accessible forms.";
     renderStackDecision(cfg);
     var frame = $("preview");
     frame.srcdoc = current.previewHtml;
@@ -363,6 +373,13 @@
   try {
     var saved = localStorage.getItem("jah2-maker-config");
     if (saved) writeForm(M.parseConfig(saved));
+  } catch (e) {}
+  /* Deep link from Future Design hub: ?visualTemplate=Txx&subject=... */
+  try {
+    var qp = new URLSearchParams(window.location.search);
+    var qvt = qp.get("visualTemplate"), qsubj = qp.get("subject");
+    if (qvt && vtSel) vtSel.value = qvt;
+    if (qsubj) { $("f-desc").value = qsubj; descDirty = true; }
   } catch (e) {}
   render();
 })();

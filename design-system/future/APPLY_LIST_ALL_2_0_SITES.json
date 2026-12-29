@@ -1,0 +1,74 @@
+[
+  {
+    "site": "Maker 2.0 (signature-anything-maker-2-0)",
+    "form": "2.0",
+    "action": "design-system owner: ship css+router+manifest, picker UI",
+    "priority": 1
+  },
+  {
+    "site": "Singularity 2.0 (technological-singularity-2-0)",
+    "form": "2.0",
+    "action": "registry entry + router read-only, orbit palette",
+    "priority": 1
+  },
+  {
+    "site": "Signature Math 2.0 (signature-math/v2)",
+    "form": "2.0",
+    "action": "calculator archetype, math palette",
+    "priority": 1
+  },
+  {
+    "site": "ELF 2.0 legal-only (signature-case-advocate/v2)",
+    "form": "2.0",
+    "action": "legal palette + ai-chat archetype ONLY; no builder tools in ELF",
+    "priority": 1
+  },
+  {
+    "site": "Profession ELFs 2.0 (72)",
+    "form": "2.0+phone",
+    "action": "router per profession subject, jobs/health palettes",
+    "priority": 2
+  },
+  {
+    "site": "Jobs 2.0 service sites",
+    "form": "2.0+phone",
+    "action": "hero-service, real service/product only",
+    "priority": 2
+  },
+  {
+    "site": "Brain / sectors / tech / software / lessons / cool / future 2.0",
+    "form": "2.0",
+    "action": "bento-hub/dashboard per subject",
+    "priority": 2
+  },
+  {
+    "site": "Self-model system site 2.0",
+    "form": "2.0",
+    "action": "dashboard + node map",
+    "priority": 2
+  },
+  {
+    "site": "Catalog 2.0 shards",
+    "form": "2.0",
+    "action": "catalog-archive, A-Z last",
+    "priority": 2
+  },
+  {
+    "site": "Every other repo with /v2/ (discover, do not guess)",
+    "form": "2.0",
+    "action": "run tools/scan_apply_targets.py against registry/repos, apply router pick per site subject, preserve prior, verify 200",
+    "priority": 3
+  },
+  {
+    "site": "All normal sites",
+    "form": "normal",
+    "action": "same template, gradient-mesh/normal form",
+    "priority": 3
+  },
+  {
+    "site": "All phone apps",
+    "form": "phone",
+    "action": "phone-app shell, bottom nav, 48px",
+    "priority": 3
+  }
+]

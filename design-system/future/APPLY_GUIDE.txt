@@ -1,0 +1,9 @@
+# Apply guide — flagship / waves
+1. Preserve prior version (archive copy + rollback note) before any site change.
+2. Copy css/signature-future.css, js/signature-future.js, router/ into site (or shared path); no CDN.
+3. Maker 2.0: add picker UI calling SignatureTemplateRouter.pick({subject,form:'2.0'}) -> apply(); show alternates, let user override.
+4. Singularity/master AI: register manifest/master-ai-linking-manifest.json entry; router read-only on user questions (answers never rewrite Singularity).
+5. Each 2.0 site: run tools/scan_apply_targets.py on registry to enumerate /v2/ targets (do not guess), pick per subject, apply palette variables + archetype markup, keep content/service unchanged.
+6. Normal + phone forms same template id, form parameter changes mode preference / phone shell.
+7. ELF 2.0 legal-only: legal palette/ai-chat only, no builder/generator tools inside ELF.
+8. Verify: contrast pairs, reduced-motion, 48px taps, canvas perf on phone, 200 live, then links archive + Singularity patch same run. Phone verdict is proof, test counts are not.

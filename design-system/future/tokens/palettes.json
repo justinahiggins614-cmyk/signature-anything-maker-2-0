@@ -1,0 +1,380 @@
+[
+  {
+    "id": "master",
+    "name": "Master Navy Blue Gold",
+    "bg": "#07142E",
+    "bg2": "#0B1F4A",
+    "blue": "#2E7CF6",
+    "accent": "#6EE7FF",
+    "gold": "#FFC94D",
+    "text": "#F4F8FF",
+    "muted": "#C7D6F2",
+    "css": {
+      "--bg": "#07142E",
+      "--bg2": "#0B1F4A",
+      "--blue": "#2E7CF6",
+      "--accent": "#6EE7FF",
+      "--cyan": "#6EE7FF",
+      "--gold": "#FFC94D",
+      "--text": "#F4F8FF",
+      "--muted": "#C7D6F2"
+    }
+  },
+  {
+    "id": "maker",
+    "name": "Maker Aurora",
+    "bg": "#07142E",
+    "bg2": "#0D2452",
+    "blue": "#3B82F6",
+    "accent": "#A78BFA",
+    "gold": "#FFC94D",
+    "text": "#F4F8FF",
+    "muted": "#CBD8F5",
+    "css": {
+      "--bg": "#07142E",
+      "--bg2": "#0D2452",
+      "--blue": "#3B82F6",
+      "--accent": "#A78BFA",
+      "--cyan": "#A78BFA",
+      "--gold": "#FFC94D",
+      "--text": "#F4F8FF",
+      "--muted": "#CBD8F5"
+    }
+  },
+  {
+    "id": "singularity",
+    "name": "Singularity Orbit",
+    "bg": "#050E24",
+    "bg2": "#0A1E46",
+    "blue": "#2563EB",
+    "accent": "#22D3EE",
+    "gold": "#FFD166",
+    "text": "#F4F8FF",
+    "muted": "#C7D6F2",
+    "css": {
+      "--bg": "#050E24",
+      "--bg2": "#0A1E46",
+      "--blue": "#2563EB",
+      "--accent": "#22D3EE",
+      "--cyan": "#22D3EE",
+      "--gold": "#FFD166",
+      "--text": "#F4F8FF",
+      "--muted": "#C7D6F2"
+    }
+  },
+  {
+    "id": "legal",
+    "name": "Legal Shield",
+    "bg": "#07142E",
+    "bg2": "#10265A",
+    "blue": "#2E7CF6",
+    "accent": "#93C5FD",
+    "gold": "#E8C476",
+    "text": "#F8FAFF",
+    "muted": "#D3DEFF",
+    "css": {
+      "--bg": "#07142E",
+      "--bg2": "#10265A",
+      "--blue": "#2E7CF6",
+      "--accent": "#93C5FD",
+      "--cyan": "#93C5FD",
+      "--gold": "#E8C476",
+      "--text": "#F8FAFF",
+      "--muted": "#D3DEFF"
+    }
+  },
+  {
+    "id": "math",
+    "name": "Math Proof",
+    "bg": "#07142E",
+    "bg2": "#0B2A5E",
+    "blue": "#38BDF8",
+    "accent": "#A5F3FC",
+    "gold": "#FFC94D",
+    "text": "#F4F8FF",
+    "muted": "#C7D6F2",
+    "css": {
+      "--bg": "#07142E",
+      "--bg2": "#0B2A5E",
+      "--blue": "#38BDF8",
+      "--accent": "#A5F3FC",
+      "--cyan": "#A5F3FC",
+      "--gold": "#FFC94D",
+      "--text": "#F4F8FF",
+      "--muted": "#C7D6F2"
+    }
+  },
+  {
+    "id": "science",
+    "name": "Science Lab",
+    "bg": "#06182E",
+    "bg2": "#0A2E4A",
+    "blue": "#06B6D4",
+    "accent": "#5EEAD4",
+    "gold": "#FFC94D",
+    "text": "#F0FDFA",
+    "muted": "#C7E8F2",
+    "css": {
+      "--bg": "#06182E",
+      "--bg2": "#0A2E4A",
+      "--blue": "#06B6D4",
+      "--accent": "#5EEAD4",
+      "--cyan": "#5EEAD4",
+      "--gold": "#FFC94D",
+      "--text": "#F0FDFA",
+      "--muted": "#C7E8F2"
+    }
+  },
+  {
+    "id": "space",
+    "name": "Space Starfield",
+    "bg": "#040A1E",
+    "bg2": "#0A183E",
+    "blue": "#6366F1",
+    "accent": "#C4B5FD",
+    "gold": "#FFD166",
+    "text": "#F5F3FF",
+    "muted": "#D6D3F5",
+    "css": {
+      "--bg": "#040A1E",
+      "--bg2": "#0A183E",
+      "--blue": "#6366F1",
+      "--accent": "#C4B5FD",
+      "--cyan": "#C4B5FD",
+      "--gold": "#FFD166",
+      "--text": "#F5F3FF",
+      "--muted": "#D6D3F5"
+    }
+  },
+  {
+    "id": "health",
+    "name": "Health Care",
+    "bg": "#071A2E",
+    "bg2": "#0B304A",
+    "blue": "#0EA5E9",
+    "accent": "#6EE7B7",
+    "gold": "#FFC94D",
+    "text": "#F0FDF9",
+    "muted": "#CDEEDD",
+    "css": {
+      "--bg": "#071A2E",
+      "--bg2": "#0B304A",
+      "--blue": "#0EA5E9",
+      "--accent": "#6EE7B7",
+      "--cyan": "#6EE7B7",
+      "--gold": "#FFC94D",
+      "--text": "#F0FDF9",
+      "--muted": "#CDEEDD"
+    }
+  },
+  {
+    "id": "education",
+    "name": "Education Bright",
+    "bg": "#07142E",
+    "bg2": "#13295E",
+    "blue": "#F59E0B",
+    "accent": "#FDE68A",
+    "gold": "#38BDF8",
+    "text": "#FFFBEB",
+    "muted": "#E7DCC3",
+    "css": {
+      "--bg": "#07142E",
+      "--bg2": "#13295E",
+      "--blue": "#F59E0B",
+      "--accent": "#FDE68A",
+      "--cyan": "#FDE68A",
+      "--gold": "#38BDF8",
+      "--text": "#FFFBEB",
+      "--muted": "#E7DCC3"
+    }
+  },
+  {
+    "id": "jobs",
+    "name": "Jobs Service",
+    "bg": "#07142E",
+    "bg2": "#0E2A52",
+    "blue": "#22C55E",
+    "accent": "#86EFAC",
+    "gold": "#FFC94D",
+    "text": "#F0FDF4",
+    "muted": "#CDE8D6",
+    "css": {
+      "--bg": "#07142E",
+      "--bg2": "#0E2A52",
+      "--blue": "#22C55E",
+      "--accent": "#86EFAC",
+      "--cyan": "#86EFAC",
+      "--gold": "#FFC94D",
+      "--text": "#F0FDF4",
+      "--muted": "#CDE8D6"
+    }
+  },
+  {
+    "id": "dictionary",
+    "name": "Dictionary Editorial",
+    "bg": "#0A1428",
+    "bg2": "#16244A",
+    "blue": "#E8C476",
+    "accent": "#FDE68A",
+    "gold": "#6EE7FF",
+    "text": "#FFFBEB",
+    "muted": "#E5DCC3",
+    "css": {
+      "--bg": "#0A1428",
+      "--bg2": "#16244A",
+      "--blue": "#E8C476",
+      "--accent": "#FDE68A",
+      "--cyan": "#FDE68A",
+      "--gold": "#6EE7FF",
+      "--text": "#FFFBEB",
+      "--muted": "#E5DCC3"
+    }
+  },
+  {
+    "id": "patents",
+    "name": "Patents Blueprint",
+    "bg": "#06122A",
+    "bg2": "#0A2A5E",
+    "blue": "#60A5FA",
+    "accent": "#BFDBFE",
+    "gold": "#FFC94D",
+    "text": "#EFF6FF",
+    "muted": "#C7D6F2",
+    "css": {
+      "--bg": "#06122A",
+      "--bg2": "#0A2A5E",
+      "--blue": "#60A5FA",
+      "--accent": "#BFDBFE",
+      "--cyan": "#BFDBFE",
+      "--gold": "#FFC94D",
+      "--text": "#EFF6FF",
+      "--muted": "#C7D6F2"
+    }
+  },
+  {
+    "id": "databases",
+    "name": "Databases Grid",
+    "bg": "#051426",
+    "bg2": "#0A2A44",
+    "blue": "#14B8A6",
+    "accent": "#5EEAD4",
+    "gold": "#FFC94D",
+    "text": "#F0FDFA",
+    "muted": "#C7E8E2",
+    "css": {
+      "--bg": "#051426",
+      "--bg2": "#0A2A44",
+      "--blue": "#14B8A6",
+      "--accent": "#5EEAD4",
+      "--cyan": "#5EEAD4",
+      "--gold": "#FFC94D",
+      "--text": "#F0FDFA",
+      "--muted": "#C7E8E2"
+    }
+  },
+  {
+    "id": "commerce",
+    "name": "Commerce Neon",
+    "bg": "#0A102E",
+    "bg2": "#1E1B4B",
+    "blue": "#EC4899",
+    "accent": "#F9A8D4",
+    "gold": "#FFC94D",
+    "text": "#FFF1F2",
+    "muted": "#E8CDE0",
+    "css": {
+      "--bg": "#0A102E",
+      "--bg2": "#1E1B4B",
+      "--blue": "#EC4899",
+      "--accent": "#F9A8D4",
+      "--cyan": "#F9A8D4",
+      "--gold": "#FFC94D",
+      "--text": "#FFF1F2",
+      "--muted": "#E8CDE0"
+    }
+  },
+  {
+    "id": "music",
+    "name": "Music Pulse",
+    "bg": "#0D0A2E",
+    "bg2": "#24104A",
+    "blue": "#A855F7",
+    "accent": "#F0ABFC",
+    "gold": "#FFC94D",
+    "text": "#FAF5FF",
+    "muted": "#DDD0F5",
+    "css": {
+      "--bg": "#0D0A2E",
+      "--bg2": "#24104A",
+      "--blue": "#A855F7",
+      "--accent": "#F0ABFC",
+      "--cyan": "#F0ABFC",
+      "--gold": "#FFC94D",
+      "--text": "#FAF5FF",
+      "--muted": "#DDD0F5"
+    }
+  },
+  {
+    "id": "nature",
+    "name": "Nature Aurora",
+    "bg": "#061A1E",
+    "bg2": "#0A2E2A",
+    "blue": "#10B981",
+    "accent": "#6EE7B7",
+    "gold": "#FFD166",
+    "text": "#ECFDF5",
+    "muted": "#C7E8D6",
+    "css": {
+      "--bg": "#061A1E",
+      "--bg2": "#0A2E2A",
+      "--blue": "#10B981",
+      "--accent": "#6EE7B7",
+      "--cyan": "#6EE7B7",
+      "--gold": "#FFD166",
+      "--text": "#ECFDF5",
+      "--muted": "#C7E8D6"
+    }
+  },
+  {
+    "id": "history",
+    "name": "History Timeline",
+    "bg": "#14102A",
+    "bg2": "#2A1E4A",
+    "blue": "#D97706",
+    "accent": "#FCD34D",
+    "gold": "#6EE7FF",
+    "text": "#FFFBEB",
+    "muted": "#E8DCC3",
+    "css": {
+      "--bg": "#14102A",
+      "--bg2": "#2A1E4A",
+      "--blue": "#D97706",
+      "--accent": "#FCD34D",
+      "--cyan": "#FCD34D",
+      "--gold": "#6EE7FF",
+      "--text": "#FFFBEB",
+      "--muted": "#E8DCC3"
+    }
+  },
+  {
+    "id": "food",
+    "name": "Food Warm",
+    "bg": "#1A0F24",
+    "bg2": "#331A2E",
+    "blue": "#F97316",
+    "accent": "#FDBA74",
+    "gold": "#FFC94D",
+    "text": "#FFF7ED",
+    "muted": "#EEDAC7",
+    "css": {
+      "--bg": "#1A0F24",
+      "--bg2": "#331A2E",
+      "--blue": "#F97316",
+      "--accent": "#FDBA74",
+      "--cyan": "#FDBA74",
+      "--gold": "#FFC94D",
+      "--text": "#FFF7ED",
+      "--muted": "#EEDAC7"
+    }
+  }
+]

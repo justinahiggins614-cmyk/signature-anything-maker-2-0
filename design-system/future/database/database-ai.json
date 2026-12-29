@@ -1,0 +1,18 @@
+{
+ "database_ai": {
+  "name": "Future Design System Database AI",
+  "mode": "local retrieval over normal pair + 2.0 pair, cited record ids/hashes",
+  "answers_from": [
+   "database/normal-public.json",
+   "database/normal-signature.json",
+   "database/database-2-0-public.json",
+   "database/database-2-0-signature.json",
+   "router/template-router-manifest.json"
+  ],
+  "router": "SignatureTemplateRouter.pick / JAH_TEMPLATES.pickFutureTemplate",
+  "limits": "On-device retrieval only; no cloud LLM claimed. Cloud path separate, ready for tap.",
+  "templates": 48,
+  "database_instances": 192,
+  "records": 1152
+ }
+}

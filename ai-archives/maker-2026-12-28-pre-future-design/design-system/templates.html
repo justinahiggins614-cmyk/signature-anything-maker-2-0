@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Visual template gallery for the Maker 2.0 design system: 12 navy/blue/gold templates, auto-selected per subject/domain on create, normal + 2.0 + phone forms. Free to use.">
+<title>Visual Templates — Maker 2.0 Design System</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../skills-store/skills.css"></head>
+<body><a class="skip" href="#main">Skip to templates</a>
+<header class="top"><p><a href="../">← Anything Maker 2.0</a> · <a href="./">Design system</a> ·
+<a href="templates-accessible.txt">Accessible plain</a> · <a href="../skills-store/">Skills Store</a> ·
+<a href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/">Master Singularity AI</a></p>
+<h1>Visual templates <span class="grad">utilized on create</span></h1>
+<p><b>Give</b> the Maker a subject. <b>Get</b> the right visual template automatically — the router scores
+domain keywords + site type and applies palette, hero art and layout to the created site.
+Override any time in the Maker's template picker. Normal + 2.0 + phone forms, every template.
+<b>Free to use, no payment needed.</b></p>
+<canvas id="hero-art" aria-hidden="true"></canvas>
+<section class="card"><h2>Try the router</h2>
+<label for="subject">Subject / domain</label>
+<input id="subject" placeholder="e.g. satellite mission dashboard, legal handbook, bakery shop">
+<label for="type">Site type</label><select id="type">
+<option value="database">Database</option><option value="calculator">Calculator</option>
+<option value="generator">Generator</option><option value="ai">AI Chat</option>
+<option value="lab">Lab</option><option value="command" selected>Command</option>
+<option value="math">Math</option><option value="tool">Tool</option><option value="docs">Docs</option></select>
+<button class="primary" id="pick" type="button">Pick my template</button>
+<div id="pick-out" aria-live="polite"></div></section>
+</header>
+<main id="main"><h2>All 12 templates</h2><div class="grid" id="grid"></div>
+<section class="card"><h2>Utilized-on-create defaults</h2>
+<p class="muted">X4 intelligence / workability / usability defaults ship on every created site and skill:</p>
+<ul id="utilized"></ul></section>
+</main>
+<footer><p>Maker 2.0 design system · by Anonymous of Peace · Free to use ·
+<a href="../">Create a site</a> · <a href="templates-accessible.txt">accessible plain</a></p></footer>
+<script src="../templates.js"></script><script src="../skills-store/skills.js"></script>
+<script>
+"use strict";const T=window.JAH_TEMPLATES,$=id=>document.getElementById(id);
+function preview(t,form){const dark=form!=="normal";
+ return "<div style='border-radius:16px;padding:16px;min-height:130px;color:"+(dark?"#eef3ff":"#101a33")+
+ ";background:"+(dark?"linear-gradient(150deg,#061026,#0a1c44)":"#f7f9ff")+
+ ";border:1px solid "+t.accent+"'><div style='height:12px;border-radius:999px;background:linear-gradient(90deg,"+
+ t.accent+","+t.accent2+","+t.accent3+")'></div><p><b>"+SK.esc(t.name)+"</b> · "+form+"</p>"+
+ "<p class='small'>hero: "+t.hero+" · layout: "+t.layout+"</p>"+
+ "<span class='badge'>"+t.accent+"</span><span class='badge blue'>"+t.accent2+"</span><span class='badge'>"+t.accent3+"</span></div>";}
+$("grid").innerHTML=T.VISUAL_TEMPLATES.map(t=>
+ "<article class='card skill'><h3>"+SK.esc(t.name)+"</h3><p class='muted small'>"+SK.esc(t.blurb)+"</p>"+
+ preview(t,"2.0")+preview(t,"normal")+
+ "<p class='small'>Phone: same template, app-width single column, 48px targets.</p>"+
+ "<p class='small muted'>Domains: "+t.domains.join(", ")+"<br>Types: "+t.types.join(", ")+"</p>"+
+ "<a class='btn' href='../#builder'>Use in Maker</a></article>").join("");
+$("utilized").innerHTML=T.UTILIZED_ON_CREATE.map(x=>"<li>"+SK.esc(x)+"</li>").join("");
+$("pick").onclick=()=>{const r=T.pickVisualTemplate($("subject").value,$("type").value);
+ $("pick-out").innerHTML="<p><b>Router picks: "+SK.esc(r.template.name)+"</b> ("+SK.esc(r.why)+", score "+r.score+")</p>"+
+ preview(r.template,"2.0")+"<p><a class='btn primary' href='../#builder'>Create with this template</a></p>";};
+SK.heroArt();
+</script></body></html>

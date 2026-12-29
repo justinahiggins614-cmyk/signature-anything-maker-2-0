@@ -17,3 +17,4 @@ ELF 2.0 (separate, legal only): https://justinahiggins614-cmyk.github.io/signatu
 - https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/
 - https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/
 - https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/
+Future Design System live: `design-system/future/` — 48 templates utilized on create (60 selectable), 192 database instances, DB AI, independent generator.

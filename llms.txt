@@ -46,3 +46,4 @@ nano-banana-grade cloud READY FOR TAP, honestly labelled. ChatGPT actual-vs-bloc
 - 3D/Holographic Studio: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/
 - Image Fixer + Brand Kit: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/
 - Registry (sources + weeded + ChatGPT status): https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/singularity-registry.json
+Future Design System (48 templates utilized on create, 60 selectable with 12 classic): https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/future/

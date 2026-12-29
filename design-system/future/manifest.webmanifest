@@ -1,0 +1,15 @@
+{
+ "name": "Signature Future Design System",
+ "short_name": "Future Design",
+ "start_url": "app.html",
+ "display": "standalone",
+ "background_color": "#07142E",
+ "theme_color": "#07142E",
+ "icons": [
+  {
+   "src": "../../favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
