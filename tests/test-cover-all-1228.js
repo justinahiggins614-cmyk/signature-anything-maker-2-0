@@ -43,7 +43,7 @@ ok(reg.entries.length === 513, "registry 513 entries");
 ok(fresh.every(t => reg.entries.some(e => e.id === "website-type:" + t.id)), "every new type in Singularity registry");
 for (const [f, s] of [["index.html","513"],["website-types/index.html","513 website types across 40"],
   ["llms.txt","513 types, 40 categories"],["accessible.txt","513 types in 40 categories"],
-  ["website-types/accessible.txt","513/513"],["sw.js","maker-v2-future1228"]])
+  ["website-types/accessible.txt","513/513"],["sw.js","maker-v2-coverall1229"]]) /* cache name advances each cover-all wave; 1228 asserted future1228, superseded 2026-12-29 */
   ok(read(f).includes(s), f + " updated: " + s);
 const api = JSON.parse(read("api.json"));
 ok(api.website_types_count === 513 && api.website_type_categories === 40, "api.json counts");

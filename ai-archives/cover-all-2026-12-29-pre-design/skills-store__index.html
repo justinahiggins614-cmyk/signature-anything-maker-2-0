@@ -1,0 +1,101 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Skills Store 2.0: 3,782 skill sets live, each with normal + 2.0 + phone app forms, normal and 2.0 database pairs, DB AI, database website and independent linked generator. Free to use, no payment needed.">
+<title>Skills Store 2.0 — 3,782 skill sets live</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="skills.css"></head>
+<body><a class="skip" href="#main">Skip to skills</a>
+<header class="top"><p><a href="../">← Anything Maker 2.0</a> · <a href="original.html">Original store</a> ·
+<a href="accessible.txt">Accessible plain</a> · <a href="data/manifest.json">Data manifest</a> ·
+<a href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/">Master Singularity AI</a></p>
+<h1>Skills Store <span class="grad">2.0</span></h1>
+<p><b>Give</b> a task or a search. <b>Get</b> the right skills — each one a complete set you can open, use and download.
+<b>Free to use. No payment needed, no checkout, no accounts.</b></p>
+<canvas id="hero-art" aria-hidden="true"></canvas>
+<div class="bento" role="list" aria-label="Counts">
+<div class="card stat"><b>3,782</b><span>skill sets live (was 3,482, +300 new)</span></div>
+<div class="card stat"><b>15,128</b><span>databases: normal pair + 2.0 pair, every set</span></div>
+<div class="card stat"><b>181,536</b><span>records, 48 per set, hash-stamped</span></div>
+<div class="card stat"><b>9 forms</b><span>normal · 2.0 · phone app · accessible · database · database 2.0 · generator ×3</span></div>
+</div>
+<p><span class="badge">Technical 1,000</span><span class="badge">Human Experience 1,140</span>
+<span class="badge">Mission/Apex 1,600</span><span class="badge blue">Master/package/gap 42</span>
+<span class="badge">State 3 Implemented</span></p>
+<p class="muted small">Honest label: implemented = program + databases executed with proof; not mastery or certification.
+NASA/DARPA-inspired standards, not certification or approval. DB AI here is local retrieval over the published
+records with citations; no cloud backend is claimed. Generator is independent but linked to each skill's
+database, website and AI.</p></header>
+<main id="main">
+<section class="card" aria-labelledby="router-h"><h2 id="router-h">Skill Router — <span class="grad">pick for my task</span></h2>
+<p class="muted">Describe the task. The router picks the top 12 across libraries — it never loads all 3,782 into a conversation.</p>
+<label for="task">Your task</label><input id="task" placeholder="e.g. build a phone-first accessible dashboard website">
+<button class="primary" id="route-btn" type="button">Route my task</button>
+<div id="route-out" aria-live="polite"></div></section>
+
+<section class="card" aria-labelledby="dbai-h"><h2 id="dbai-h">Database AI — <span class="grad">ask the skills database</span></h2>
+<p class="muted">Ask a question; the DB AI routes to the best skill, reads its normal + 2.0 database pairs on your
+device, and answers with record citations and hashes.</p>
+<label for="ask">Your question</label><input id="ask" placeholder="e.g. how do I make offline-first pages that sync safely?">
+<button class="primary" id="ask-btn" type="button">Ask DB AI</button>
+<div id="ask-out" aria-live="polite"></div></section>
+
+<section class="card" aria-labelledby="explore-h"><h2 id="explore-h">Explore <span class="grad">all 3,782 sets</span></h2>
+<label for="q">Search skills</label><input id="q" type="search" placeholder="Search name, category, keyword…">
+<label for="lib">Library</label><select id="lib"><option value="">All libraries</option>
+<option value="technical">Technical</option><option value="ux">Human Experience</option>
+<option value="mission">Mission/Apex</option><option value="master">Master</option>
+<option value="package">Package</option><option value="gap">Gap</option></select>
+<label for="cat">Category</label><select id="cat"><option value="">All categories</option></select>
+<label for="level">Level</label><select id="level"><option value="">All levels</option>
+<option value="2">2 Professional</option><option value="3">3 Advanced</option>
+<option value="4">4 Expert</option><option value="5">5 Autonomous engineering</option></select>
+<p id="count" aria-live="polite" class="muted">Loading index…</p>
+<div class="grid" id="grid"></div>
+<button id="more" type="button">Show more</button></section>
+
+<section class="card"><h2>Every set, <span class="grad">every form</span></h2>
+<div class="stepper">
+<div class="step"><b>Normal</b>Classic page, same content.</div>
+<div class="step"><b>2.0</b>Glass navy/blue/gold, service-first.</div>
+<div class="step"><b>Phone app</b>App view + installable store app.</div>
+<div class="step"><b>Database</b>Public + Signature pair, expandable.</div>
+<div class="step"><b>Database 2.0</b>Second pair, 2.0 application records.</div>
+<div class="step"><b>Generator</b>Independent, linked, own forms.</div>
+</div>
+<p>Install: use your browser's “Add to Home Screen” on this page for the Skills Store phone app.
+Original storefront preserved: <a href="original.html">original.html</a> ·
+Checksum: <a href="checksum.txt">checksum.txt</a> ·
+Singularity registry: <a href="data/singularity-registry.json">data/singularity-registry.json</a></p>
+</section>
+</main>
+<footer><p>Skills Store 2.0 · by Anonymous of Peace · Free to use ·
+<a href="../">Anything Maker 2.0</a> · <a href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/">Master Singularity AI</a> ·
+<a href="accessible.txt">accessible.txt</a></p></footer>
+<script src="skills.js"></script>
+<script>
+"use strict";const $=id=>document.getElementById(id);let shown=60,filtered=[];
+function card(e){return '<article class="card skill"><span class="badge blue">'+SK.esc(e[2])+'</span><span class="badge">Level '+e[4]+'</span>'+
+ '<h3><a href="skill.html?slug='+e[0]+'&form=2.0">'+SK.esc(e[1])+'</a></h3><p class="muted small">'+SK.esc(e[3])+'</p>'+
+ '<p class="small"><a href="skill.html?slug='+e[0]+'&form=normal">Normal</a> · <a href="skill.html?slug='+e[0]+'&form=app">Phone app</a> · '+
+ '<a href="database.html?slug='+e[0]+'&form=2.0">Database 2.0</a> · <a href="generator.html?slug='+e[0]+'&form=2.0">Generator</a></p></article>';}
+function render(){$("grid").innerHTML=filtered.slice(0,shown).map(card).join("");
+ $("count").textContent=filtered.length.toLocaleString()+" of 3,782 sets match. Showing "+Math.min(shown,filtered.length)+".";
+ $("more").style.display=shown<filtered.length?"":"none";}
+async function apply(){const idx=await SK.loadIndex();const w=SK.words($("q").value);
+ filtered=idx.filter(e=>(!$("lib").value||e[2]===$("lib").value)&&(!$("cat").value||e[3]===$("cat").value)&&
+  (!$("level").value||String(e[4])===$("level").value)&&(!w.length||SK.score(e,w)>0));
+ if(w.length)filtered.sort((a,b)=>SK.score(b,w)-SK.score(a,w));shown=60;render();}
+$("more").onclick=()=>{shown+=60;render();};
+for(const id of["q","lib","cat","level"])$(id).addEventListener("input",apply);
+$("route-btn").onclick=async()=>{const sel=await SK.route($("task").value||"build a website");
+ $("route-out").innerHTML="<p><b>Router picked "+sel.length+"</b> for: "+SK.esc($("task").value)+"</p><div class='grid'>"+sel.map(card).join("")+"</div>";};
+$("ask-btn").onclick=async()=>{const q=$("ask").value;if(!q)return;$("ask-out").innerHTML="<p>Reading databases…</p>";
+ const sel=await SK.route(q,1);if(!sel.length){$("ask-out").innerHTML="<p>No skill matched. Try other words.</p>";return;}
+ const r=await SK.dbAI(sel[0][0],q);
+ $("ask-out").innerHTML="<p><b>DB AI via <a href='skill.html?slug="+r.set.slug+"&form=2.0'>"+SK.esc(r.set.name)+"</a></b></p><p>"+SK.esc(r.answer)+"</p>"+
+  (r.cites.length?"<p class='small muted'>Citations: "+r.cites.map(c=>c.form+" "+c.kind+" · "+c.field+" · <code>"+c.hash+"</code>").join("<br>")+"</p>":"");};
+(async()=>{SK.heroArt();const m=await SK.loadManifest();
+ $("cat").innerHTML='<option value="">All categories</option>'+m.category_list.map(c=>'<option>'+SK.esc(c)+'</option>').join("");
+ await apply();
+ if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});})();
+</script></body></html>
